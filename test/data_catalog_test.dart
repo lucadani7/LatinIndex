@@ -1,0 +1,95 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:latinindex/models/artist.dart';
+import 'package:latinindex/models/localized_text.dart';
+import 'package:latinindex/models/subgenre.dart';
+
+void _expectAllLocalesNonEmpty(LocalizedText text, String context) {
+  expect(text.ro.trim(), isNotEmpty, reason: '$context missing ro');
+  expect(text.en.trim(), isNotEmpty, reason: '$context missing en');
+  expect(text.es.trim(), isNotEmpty, reason: '$context missing es');
+  expect(text.pt.trim(), isNotEmpty, reason: '$context missing pt');
+}
+
+void main() {
+  test('subgenres.json parses 9 subgenres across all 6 regions with 4-language metadata', () {
+    final raw = File('assets/data/subgenres.json').readAsStringSync();
+    final decoded = jsonDecode(raw) as List<dynamic>;
+    final subgenres = decoded
+        .map((e) => Subgenre.fromJson(e as Map<String, dynamic>))
+        .toList();
+
+    expect(subgenres.length, 9);
+    expect(
+      subgenres.map((s) => s.id).toSet(),
+      equals({
+        'salsa',
+        'bachata',
+        'merengue',
+        'cumbia',
+        'bossa_nova',
+        'reggaeton',
+        'tango',
+        'corridos_tumbados',
+        'nuevo_flamenco',
+      }),
+    );
+    expect(
+      subgenres.map((s) => s.region).toSet(),
+      equals({
+        'caribbean',
+        'colombia',
+        'brazil',
+        'mexico',
+        'rio_de_la_plata',
+        'spain',
+      }),
+    );
+
+    for (final subgenre in subgenres) {
+      _expectAllLocalesNonEmpty(subgenre.name, '${subgenre.id}.name');
+      _expectAllLocalesNonEmpty(subgenre.regionLabel, '${subgenre.id}.regionLabel');
+      _expectAllLocalesNonEmpty(subgenre.originCountry, '${subgenre.id}.originCountry');
+      _expectAllLocalesNonEmpty(subgenre.rhythmicDna.formula, '${subgenre.id}.formula');
+      _expectAllLocalesNonEmpty(subgenre.rhythmicFeel, '${subgenre.id}.rhythmicFeel');
+      _expectAllLocalesNonEmpty(subgenre.culturalContext, '${subgenre.id}.culturalContext');
+      expect(subgenre.instruments, isNotEmpty, reason: '${subgenre.id} instruments');
+      for (final inst in subgenre.instruments) {
+        _expectAllLocalesNonEmpty(inst.name, '${subgenre.id}.${inst.id}.name');
+        _expectAllLocalesNonEmpty(inst.role, '${subgenre.id}.${inst.id}.role');
+      }
+      expect(subgenre.bpmDefault, inInclusiveRange(subgenre.bpmMin, subgenre.bpmMax));
+    }
+  });
+
+  test('artists.json parses 12 iconic artists linked to valid subgenres', () {
+    final subgenresRaw = File('assets/data/subgenres.json').readAsStringSync();
+    final subgenreIds = (jsonDecode(subgenresRaw) as List<dynamic>)
+        .map((e) => (e as Map<String, dynamic>)['id'] as String)
+        .toSet();
+
+    final raw = File('assets/data/artists.json').readAsStringSync();
+    final decoded = jsonDecode(raw) as List<dynamic>;
+    final artists = decoded
+        .map((e) => Artist.fromJson(e as Map<String, dynamic>))
+        .toList();
+
+    expect(artists.length, 12);
+    for (final artist in artists) {
+      expect(artist.name.trim(), isNotEmpty);
+      _expectAllLocalesNonEmpty(artist.originCountry, '${artist.id}.originCountry');
+      _expectAllLocalesNonEmpty(artist.editorialSummary, '${artist.id}.editorialSummary');
+      expect(artist.subgenreIds, isNotEmpty, reason: '${artist.id} subgenreIds');
+      for (final sid in artist.subgenreIds) {
+        expect(subgenreIds, contains(sid), reason: '${artist.id} unknown subgenre $sid');
+      }
+      expect(artist.essentialTracks.length, inInclusiveRange(2, 3));
+      for (final track in artist.essentialTracks) {
+        expect(track.itunesSearchQuery.trim(), isNotEmpty);
+        _expectAllLocalesNonEmpty(track.note, '${artist.id}.${track.title}.note');
+      }
+    }
+  });
+}

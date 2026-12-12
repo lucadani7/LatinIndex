@@ -1,0 +1,614 @@
+[
+  {
+    "id": "celia_cruz",
+    "name": "Celia Cruz",
+    "originCountry": {
+      "ro": "Cuba / SUA",
+      "en": "Cuba / USA",
+      "es": "Cuba / EE. UU.",
+      "pt": "Cuba / EUA"
+    },
+    "originCity": "Havana / New York",
+    "activeYears": "1948–2003",
+    "subgenreIds": ["salsa"],
+    "editorialSummary": {
+      "ro": "Supranumită „Regina Salsei”, Celia Cruz și-a început ascensiunea la Havana alături de La Sonora Matancera înainte de a deveni vocea emblematică a casei Fania Records la New York. Timbrul ei contralto inconfundabil și improvizațiile ritmice („soneos”) puteau domina orchestre întregi de alămuri și percuție afro-cubaneză. Strigătul ei legendar „¡Azúcar!” a transformat salsa într-o sărbătoare mondială a rezilienței și bucuriei caraibiene.",
+      "en": "Known worldwide as the Queen of Salsa, Celia Cruz rose to prominence in Havana with La Sonora Matancera before anchoring New York's Fania Records era. Her commanding contralto voice and razor-sharp rhythmic improvisations ('soneos') cut effortlessly through blazing brass sections and Afro-Cuban percussion. With her signature cry of '¡Azúcar!', she turned salsa into an enduring emblem of Caribbean resilience and joy.",
+      "es": "Conocida como la Reina de la Salsa, Celia Cruz deslumbró primero en La Habana con La Sonora Matancera antes de liderar la época dorada de Fania Records en Nueva York. Su voz contralto y sus veloces soneos improvisados atravesaban con autoridad las descargas de metales y la percusión afrocubana. Con su célebre grito de '¡Azúcar!', convirtió la salsa en símbolo universal de identidad y alegría caribeña.",
+      "pt": "Conhecida como a Rainha da Salsa, Celia Cruz brilhou em Havana com La Sonora Matancera antes de liderar a era de ouro da Fania Records em Nova York. Seu timbre contralto potente e seus improvisos rítmicos ('soneos') atravessavam com autoridade os metais e a percussão afro-cubana. Com seu grito icônico '¡Azúcar!', transformou a salsa em emblema global de identidade e vitalidade caribenha."
+    },
+    "essentialTracks": [
+      {
+        "title": "Quimbara",
+        "year": 1974,
+        "itunesSearchQuery": "Celia Cruz Johnny Pacheco Quimbara",
+        "externalQuery": "Celia Cruz Johnny Pacheco Quimbara",
+        "note": {
+          "ro": "Manifestul Fania alături de Johnny Pacheco, construit pe clave 2-3 și dialog extatic de percuție.",
+          "en": "Fania landmark with Johnny Pacheco, driven by a ferocious 2-3 clave and ecstatic percussion call-and-response.",
+          "es": "Hito de Fania junto a Johnny Pacheco, impulsado por una clave 2-3 implacable y un duelo vibrante de percusión.",
+          "pt": "Marco da Fania com Johnny Pacheco, movido por uma clave 2-3 intensa e diálogo percussivo arrebatador."
+        }
+      },
+      {
+        "title": "La Vida Es Un Carnaval",
+        "year": 1998,
+        "itunesSearchQuery": "Celia Cruz La Vida Es Un Carnaval",
+        "externalQuery": "Celia Cruz La Vida Es Un Carnaval",
+        "note": {
+          "ro": "Imn târziu de salsa orchestrală care îmbină optimismul filosofic cu suflători strălucitori.",
+          "en": "Late-career orchestral salsa anthem pairing philosophical warmth with jubilant brass arrangements.",
+          "es": "Himno tardío de salsa orquestal que une sabiduría optimista con arreglos luminosos de metales.",
+          "pt": "Hino tardio de salsa orquestral que combina sabedoria luminosa com arranjos vibrantes de sopros."
+        }
+      },
+      {
+        "title": "Bemba Colorá",
+        "year": 1974,
+        "itunesSearchQuery": "Celia Cruz Bemba Colora",
+        "externalQuery": "Celia Cruz Bemba Colora",
+        "note": {
+          "ro": "Descărcare clasică de montuno unde improvizația vocală dictează dinamica orchestrei.",
+          "en": "Classic montuno showcase where vocal improvisation steers the entire band's tension and release.",
+          "es": "Descarga clásica de montuno donde el soneo vocal dirige la tensión y el clímax de la orquesta.",
+          "pt": "Descarga clássica de montuno em que o improviso vocal conduz a tensão de toda a orquestra."
+        }
+      }
+    ]
+  },
+  {
+    "id": "aventura",
+    "name": "Aventura",
+    "originCountry": {
+      "ro": "SUA / Republica Dominicană",
+      "en": "USA / Dominican Republic",
+      "es": "EE. UU. / República Dominicana",
+      "pt": "EUA / República Dominicana"
+    },
+    "originCity": "The Bronx, New York",
+    "activeYears": "1993–2011",
+    "subgenreIds": ["bachata"],
+    "editorialSummary": {
+      "ro": "Formați în Bronx din rădăcini dominicane, Aventura au reinventat bachata rurală pentru generația urbană de la începutul anilor 2000. Chitaristul Lenny Santos a introdus armonii R&B și efecte moderne pe requinto, în timp ce Romeo Santos a alternat versuri bilingve în falsetto. Împreună au transformat un gen considerat cândva periferic într-un fenomen global de stadioane.",
+      "en": "Formed in the Bronx by Dominican-American youths, Aventura modernized traditional bachata for a new urban generation at the turn of the millennium. Guitarist Lenny Santos infused the requinto with R&B voicings and electric textures, framing Romeo Santos's bilingual falsetto storytelling. Their fusion lifted bachata from neighborhood cantinas onto international arena stages.",
+      "es": "Formados en el Bronx con raíces dominicanas, Aventura modernizaron la bachata tradicional para la generación urbana del cambio de siglo. El guitarrista Lenny Santos fusionó el requinto con armonías de R&B, arropando la voz en falsete y letras bilingües de Romeo Santos. Juntos llevaron el género desde los colmados de barrio hasta los estadios internacionales.",
+      "pt": "Formado no Bronx por jovens de origem dominicana, o grupo Aventura modernizou a bachata tradicional para a geração urbana da virada do milênio. O guitarrista Lenny Santos misturou o requinto a harmonias de R&B, emoldurando o falsete bilíngue de Romeo Santos. Juntos levaram o gênero dos bares populares para grandes arenas internacionais."
+    },
+    "essentialTracks": [
+      {
+        "title": "Obsesión",
+        "year": 2002,
+        "itunesSearchQuery": "Aventura Obsesion",
+        "externalQuery": "Aventura Obsesion",
+        "note": {
+          "ro": "Piesa de referință a bachatei urbane, recunoscută instantaneu după motivul introductiv de requinto.",
+          "en": "The defining breakthrough of urban bachata, anchored by an unmistakable opening requinto hook.",
+          "es": "Obra fundacional de la bachata urbana, reconocible al instante por su riff inicial de requinto.",
+          "pt": "Marco definitivo da bachata urbana, reconhecível de imediato pelo riff inicial de requinto."
+        }
+      },
+      {
+        "title": "Un Beso",
+        "year": 2005,
+        "itunesSearchQuery": "Aventura Un Beso",
+        "externalQuery": "Aventura Un Beso",
+        "note": {
+          "ro": "Demonstrează dialogul rafinat dintre arpegiile de chitară și accentele de bongo și güira.",
+          "en": "Showcases the crisp interplay between chorus-toned requinto arpeggios and bongo-güira syncopation.",
+          "es": "Destaca el diálogo nítido entre los arpegios del requinto y el pulso de bongó y güira.",
+          "pt": "Evidencia o diálogo preciso entre os arpejos de requinto e a marcação de bongô e güira."
+        }
+      },
+      {
+        "title": "Dile al Amor",
+        "year": 2009,
+        "itunesSearchQuery": "Aventura Dile al Amor",
+        "externalQuery": "Aventura Dile al Amor",
+        "note": {
+          "ro": "Baladă bachata cu producție panoramică și tranziții ritmice fluide.",
+          "en": "Widescreen bachata ballad blending melodic guitar counterpoint with lush harmonic pacing.",
+          "es": "Balada bachatera de producción amplia que combina contrapunto de guitarras y cadencia melódica.",
+          "pt": "Balada de bachata de arranjo amplo que une contraponto de guitarras e cadência envolvente."
+        }
+      }
+    ]
+  },
+  {
+    "id": "juan_luis_guerra",
+    "name": "Juan Luis Guerra",
+    "originCountry": {
+      "ro": "Republica Dominicană",
+      "en": "Dominican Republic",
+      "es": "República Dominicana",
+      "pt": "República Dominicana"
+    },
+    "originCity": "Santo Domingo",
+    "activeYears": "1984–present",
+    "subgenreIds": ["merengue", "bachata"],
+    "editorialSummary": {
+      "ro": "Instruit la Berklee College of Music, compozitorul dominican Juan Luis Guerra a ridicat merengue și bachata la nivel de artă poetică și orchestrală alături de trupa sa 4.40. Aranjamentele sale împletesc armonii vocale de jazz și suflători sofisticați peste pulsația neîntreruptă a tamborei și a güirei. Prin versuri pline de lirism social și metafore caraibiene, el a redefinit prestigiul cultural al muzicii dominicane.",
+      "en": "Trained at Berklee College of Music, Dominican composer Juan Luis Guerra elevated merengue and bachata into literary and orchestral art with his group 4.40. His arrangements weave intricate jazz vocal harmonies and polished horn charts over the relentless drive of tambora and güira. Through poetic lyrics rooted in Caribbean daily life, he reshaped the global prestige of Dominican music.",
+      "es": "Formado en Berklee College of Music, el compositor dominicano Juan Luis Guerra elevó el merengue y la bachata a arte poético y orquestal junto a su grupo 4.40. Sus arreglos entrelazan armonías vocales de jazz y metales refinados sobre el pulso incesante de la tambora y la güira. Con letras de gran lirismo caribeño y mirada social, transformó el prestigio mundial de la música dominicana.",
+      "pt": "Formado na Berklee College of Music, o compositor dominicano Juan Luis Guerra elevou o merengue e a bachata à estatura de arte poética e orquestral com o grupo 4.40. Seus arranjos entrelaçam harmonias vocais de jazz e sopros sofisticados sobre a pulsação contínua da tambora e da güira. Com versos líricos enraizados no cotidiano caribenho, redefiniu o prestígio da música dominicana."
+    },
+    "essentialTracks": [
+      {
+        "title": "La Bilirrubina",
+        "year": 1990,
+        "itunesSearchQuery": "Juan Luis Guerra La Bilirrubina",
+        "externalQuery": "Juan Luis Guerra La Bilirrubina",
+        "note": {
+          "ro": "Capodoperă de merengue cu tempo alert, suflători sclipitori și umor metaforic.",
+          "en": "High-velocity merengue masterpiece powered by razor-sharp horns and playful medical metaphors.",
+          "es": "Obra maestra de merengue veloz impulsada por metales incisivos y humor poético.",
+          "pt": "Obra-prima do merengue acelerado, movida por metais precisos e humor metafórico."
+        }
+      },
+      {
+        "title": "Ojalá Que Llueva Café",
+        "year": 1989,
+        "itunesSearchQuery": "Juan Luis Guerra Ojala Que Llueva Cafe",
+        "externalQuery": "Juan Luis Guerra Ojala Que Llueva Cafe",
+        "note": {
+          "ro": "Merengue folcloric poetic care celebrează speranța rurală prin coruri polifonice și tambora.",
+          "en": "Poetic folk-merengue hymn blending choral counterpoint with acoustic strings and tambora drive.",
+          "es": "Merengue folclórico y poético que une coros polifónicos, cuerdas acústicas y tambora.",
+          "pt": "Merengue folclórico e poético que une coros polifônicos, cordas acústicas e tambora."
+        }
+      },
+      {
+        "title": "Bachata Rosa",
+        "year": 1990,
+        "itunesSearchQuery": "Juan Luis Guerra Bachata Rosa",
+        "externalQuery": "Juan Luis Guerra Bachata Rosa",
+        "note": {
+          "ro": "Piesa care a adus bachata în atenția criticii internaționale printr-un lirism rafinat.",
+          "en": "Landmark recording that brought bachata into international critical acclaim with lyrical grace.",
+          "es": "Grabación decisiva que llevó la bachata al reconocimiento internacional gracias a su refinamiento lírico.",
+          "pt": "Gravação decisiva que levou a bachata à aclamação internacional com delicadeza lírica."
+        }
+      }
+    ]
+  },
+  {
+    "id": "toto_la_momposina",
+    "name": "Totó la Momposina",
+    "originCountry": {
+      "ro": "Columbia",
+      "en": "Colombia",
+      "es": "Colombia",
+      "pt": "Colômbia"
+    },
+    "originCity": "Talaigua Nuevo / Bogotá",
+    "activeYears": "1964–2022",
+    "subgenreIds": ["cumbia"],
+    "editorialSummary": {
+      "ro": "Născută într-o dinastie de muzicieni de pe coasta caraibiană a Columbiei, Totó la Momposina este păstrătoarea supremă a cumbiei tradiționale și a ritmurilor din bazinul Magdalenei. Vocea ei puternică, de cântătoare („cantadora”), se împletește direct cu tobele tambor alegre, llamador și flautele indigene gaita, fără artificii electronice. Cercetările și turneele sale mondiale au conservat moștenirea tri-culturală afro-indigeno-spaniolă a Columbiei.",
+      "en": "Born into a multi-generational musical family on Colombia's Caribbean coast, Totó la Momposina stands as the preeminent guardian of traditional cumbia and Magdalena River rhythms. Her commanding 'cantadora' voice locks directly with hand-carved tambor alegre, llamador drums, and indigenous gaita flutes. Through decades of fieldwork and global touring, she preserved Colombia's Afro-Indigenous-Spanish musical heritage.",
+      "es": "Nacida en una dinastía musical del Caribe colombiano, Totó la Momposina es la guardiana mayor de la cumbia tradicional y los cantos del río Magdalena. Su voz recia de cantadora dialoga directamente con el tambor alegre, el llamador y las gaitas indígenas de cardón. Gracias a su labor de investigación y giras mundiales, preservó la herencia triétnica de Colombia.",
+      "pt": "Nascida em uma linhagem musical da costa caribenha da Colômbia, Totó la Momposina é a grande guardiã da cúmbia tradicional e dos ritmos do rio Magdalena. Sua voz potente de cantadora dialoga diretamente com os tambores alegre e llamador e com as flautas gaitas indígenas. Por meio de pesquisas e turnês mundiais, preservou a herança triétnica colombiana."
+    },
+    "essentialTracks": [
+      {
+        "title": "El Pescador",
+        "year": 1993,
+        "itunesSearchQuery": "Toto la Momposina El Pescador",
+        "externalQuery": "Toto la Momposina El Pescador",
+        "note": {
+          "ro": "Cumbia emblematică a râului Magdalena, cu puls constant de llamador și armonii de suflători.",
+          "en": "Iconic Magdalena River cumbia anchored by steady llamador off-beats and earthy horn refrains.",
+          "es": "Cumbia emblemática del Magdalena sostenida por el contratiempo del llamador y vientos tradicionales.",
+          "pt": "Cúmbia emblemática do rio Magdalena sustentada pelo contratempo do llamador e sopros tradicionais."
+        }
+      },
+      {
+        "title": "La Candela Viva",
+        "year": 1993,
+        "itunesSearchQuery": "Toto la Momposina La Candela Viva",
+        "externalQuery": "Toto la Momposina La Candela Viva",
+        "note": {
+          "ro": "Demonstrație pură de dialog ritualic între voce și percuția afro-columbiană.",
+          "en": "Raw showcase of ritual call-and-response between cantadora vocals and Afro-Colombian drums.",
+          "es": "Muestra pura del diálogo ritual entre el canto de tambora y la percusión afrocolombiana.",
+          "pt": "Demonstração pura do diálogo ritual entre o canto tradicional e a percussão afro-colombiana."
+        }
+      },
+      {
+        "title": "Yo Me Llamo Cumbia",
+        "year": 1995,
+        "itunesSearchQuery": "Toto la Momposina Yo Me Llamo Cumbia",
+        "externalQuery": "Toto la Momposina Yo Me Llamo Cumbia",
+        "note": {
+          "ro": "Portret muzical al identității cumbiei, unde fiecare instrument își afirmă originea.",
+          "en": "Self-referential classic celebrating the tri-cultural soul of cumbia in song and drum.",
+          "es": "Clásico que celebra en primera persona la raíz indígena, negra y española de la cumbia.",
+          "pt": "Clássico que exalta em primeira pessoa a alma triétnica e ancestral da cúmbia."
+        }
+      }
+    ]
+  },
+  {
+    "id": "joao_gilberto",
+    "name": "João Gilberto",
+    "originCountry": {
+      "ro": "Brazilia",
+      "en": "Brazil",
+      "es": "Brasil",
+      "pt": "Brasil"
+    },
+    "originCity": "Juazeiro / Rio de Janeiro",
+    "activeYears": "1950–2019",
+    "subgenreIds": ["bossa_nova"],
+    "editorialSummary": {
+      "ro": "Chitaristul și cântărețul din Bahia João Gilberto este arhitectul bossa novei, inventând celebra „batida” ce a condensat percuția sambei pe șase corzi de nailon. Stilul său vocal intim, aproape șoptit și lipsit de vibrato, a schimbat radical estetica muzicii braziliene și a jazzului internațional. Alături de Antônio Carlos Jobim și Stan Getz, a transformat minimalismul ritmic într-un limbaj universal.",
+      "en": "Bahian guitarist and vocalist João Gilberto invented the foundational 'batida' of bossa nova, distilling an entire samba percussion section onto six nylon strings. His hushed, vibrato-free singing floated lightly across syncopated jazz harmonies, revolutionizing both Brazilian music and global cool jazz. Alongside Antônio Carlos Jobim and Stan Getz, he turned rhythmic restraint into a worldwide aesthetic.",
+      "es": "El guitarrista y cantante bahiano João Gilberto creó la 'batida' fundacional de la bossa nova al condensar la percusión de la samba en seis cuerdas de nailon. Su canto íntimo, casi susurrado y sin vibrato, flotaba con precisión sobre armonías jazzísticas y transformó la música moderna. Junto a Antônio Carlos Jobim y Stan Getz, convirtió la sutileza rítmica en lenguaje universal.",
+      "pt": "O violonista e cantor baiano João Gilberto inventou a 'batida' fundamental da bossa nova, sintetizando toda a percussão do samba em seis cordas de náilon. Seu canto intimista, quase sussurrado e sem vibrato, flutuava com precisão cirúrgica sobre harmonias sofisticadas. Ao lado de Tom Jobim e Stan Getz, transformou a contenção rítmica em estética universal."
+    },
+    "essentialTracks": [
+      {
+        "title": "Chega de Saudade",
+        "year": 1959,
+        "itunesSearchQuery": "Joao Gilberto Chega de Saudade",
+        "externalQuery": "Joao Gilberto Chega de Saudade",
+        "note": {
+          "ro": "Piesa inaugurală a bossa novei, unde batida de chitară definește noul echilibru între samba și jazz.",
+          "en": "The inaugural blueprint of bossa nova, introducing Gilberto's revolutionary thumb-and-chord batida.",
+          "es": "Pieza inaugural de la bossa nova que presentó la revolucionaria batida de guitarra.",
+          "pt": "Gravação inaugural da bossa nova que revelou a revolucionária batida de violão."
+        }
+      },
+      {
+        "title": "Desafinado",
+        "year": 1959,
+        "itunesSearchQuery": "Joao Gilberto Desafinado",
+        "externalQuery": "Joao Gilberto Desafinado",
+        "note": {
+          "ro": "Joc ironic asupra armoniilor cromatice și a cântatului minimalist, compus de Tom Jobim.",
+          "en": "Playful defense of modernist chromatic harmony and understated phrasing composed by Tom Jobim.",
+          "es": "Defensa irónica de la armonía cromática y el fraseo sutil en composición de Tom Jobim.",
+          "pt": "Defesa bem-humorada da harmonia cromática e do fraseado sutil em obra de Tom Jobim."
+        }
+      },
+      {
+        "title": "The Girl from Ipanema",
+        "year": 1964,
+        "itunesSearchQuery": "Stan Getz Joao Gilberto The Girl from Ipanema",
+        "externalQuery": "Stan Getz Joao Gilberto Garota de Ipanema",
+        "note": {
+          "ro": "Colaborarea cu Stan Getz și Astrud Gilberto ce a dus bossa nova pe scenele întregii lumi.",
+          "en": "The landmark Getz/Gilberto session that carried Rio's understated 2/4 groove to every corner of the globe.",
+          "es": "Sesión histórica junto a Stan Getz que llevó el pulso sereno de Río a todo el planeta.",
+          "pt": "Sessão histórica com Stan Getz que levou o balanço carioca em 2/4 ao mundo inteiro."
+        }
+      }
+    ]
+  },
+  {
+    "id": "tego_calderon",
+    "name": "Tego Calderón",
+    "originCountry": {
+      "ro": "Puerto Rico",
+      "en": "Puerto Rico",
+      "es": "Puerto Rico",
+      "pt": "Porto Rico"
+    },
+    "originCity": "Santurce / Loíza",
+    "activeYears": "1996–present",
+    "subgenreIds": ["reggaeton"],
+    "editorialSummary": {
+      "ro": "Tego Calderón a adus autenticitatea afro-portoricană și o conștiință lirică incisivă în centrul reggaetonului prin albumul său clasic din 2002, „El Abayarde”. Format ca percuționist în tradiția bomba și plena din Loíza, el a împletit fluența de hip-hop cu tiparul dembow și cu timbre de salsa. Fluxul său relaxat și cadențat a demonstrat că reggaetonul poate fi simultan muzică de dans și cronică culturală.",
+      "en": "Tego Calderón brought Afro-Puerto Rican pride and razor-sharp lyricism to the forefront of reggaeton with his 2002 landmark 'El Abayarde'. Trained as a percussionist in Loíza's bomba and plena traditions, he bridged classic hip-hop cadence with the dembow beat and salsa flourishes. His unhurried, gravelly delivery proved reggaeton could carry both dancefloor weight and deep cultural commentary.",
+      "es": "Tego Calderón llevó el orgullo afroboricua y una lírica aguda al centro del reguetón con su clásico de 2002 'El Abayarde'. Formado como percusionista en la bomba y plena de Loíza, unió la cadencia del hip-hop con el dembow y guiños salseros. Su fraseo pausado demostró que el reguetón podía ser a la vez pista de baile y crónica cultural.",
+      "pt": "Tego Calderón levou o orgulho afro-porto-riquenho e uma lírica afiada ao centro do reggaeton com seu clássico de 2002 'El Abayarde'. Formado como percussionista na bomba e plena de Loíza, uniu a cadência do hip-hop ao dembow e a toques de salsa. Seu fluxo cadenciado provou que o reggaeton podia unir pista de dança e crônica cultural."
+    },
+    "essentialTracks": [
+      {
+        "title": "Pa' Que Retozen",
+        "year": 2002,
+        "itunesSearchQuery": "Tego Calderon Pa Que Retozen",
+        "externalQuery": "Tego Calderon Pa Que Retozen",
+        "note": {
+          "ro": "Tipar dembow pur asociat cu un flux vocal relaxat și referințe directe la percuția caraibiană.",
+          "en": "Pure early-2000s dembow minimalism paired with Calderón's unhurried, percussive flow.",
+          "es": "Dembow minimalista de inicios de siglo unido al fraseo pausado y percusivo de Calderón.",
+          "pt": "Dembow minimalista do início dos anos 2000 combinado ao fluxo cadenciado de Calderón."
+        }
+      },
+      {
+        "title": "Métele Sazón",
+        "year": 2003,
+        "itunesSearchQuery": "Tego Calderon Metele Sazon",
+        "externalQuery": "Tego Calderon Metele Sazon",
+        "note": {
+          "ro": "Fuziune contagioasă între ritmul dembow și instrumentația de salsa și alămuri.",
+          "en": "Infectious bridge between dembow syncopation, salsa piano montunos, and tropical brass.",
+          "es": "Puente contagioso entre la síncopa del dembow, el piano montuno y los metales tropicales.",
+          "pt": "Ponte contagiante entre a síncopa do dembow, o piano montuno e metais tropicais."
+        }
+      },
+      {
+        "title": "Punto y Aparte",
+        "year": 2003,
+        "itunesSearchQuery": "Tego Calderon Punto y Aparte",
+        "externalQuery": "Tego Calderon Punto y Aparte",
+        "note": {
+          "ro": "Piesă narativă de referință pe puls 3+3+2 care îmbină povestirea urbană cu tensiunea dembow.",
+          "en": "Narrative milestone riding a crisp 3+3+2 dembow groove with sharp street storytelling.",
+          "es": "Hito narrativo sobre un dembow 3+3+2 preciso que mezcla crónica urbana y cadencia.",
+          "pt": "Marco narrativo sobre um dembow 3+3+2 preciso que une crônica urbana e cadência."
+        }
+      }
+    ]
+  },
+  {
+    "id": "carlos_gardel",
+    "name": "Carlos Gardel",
+    "originCountry": {
+      "ro": "Argentina / Uruguay",
+      "en": "Argentina / Uruguay",
+      "es": "Argentina / Uruguay",
+      "pt": "Argentina / Uruguai"
+    },
+    "originCity": "Buenos Aires",
+    "activeYears": "1912–1935",
+    "subgenreIds": ["tango"],
+    "editorialSummary": {
+      "ro": "Carlos Gardel a consacrat tangoul-cântec („tango canción”) în 1917 prin „Mi noche triste”, transformând o muzică instrumentală de dans în poezie dramatică. Timbrul său de bariton cald și frazarea rubato au stabilit canonul interpretării vocale în Río de la Plata. Prin discurile și filmele sale internaționale, el a devenit simbolul etern al epocii clasice a tangoului.",
+      "en": "Carlos Gardel pioneered the 'tango canción' in 1917 with 'Mi noche triste', turning instrumental dance music into dramatic vocal storytelling. His warm baritone timbre and expressive rubato phrasing established the enduring vocal canon of the Río de la Plata. Through recordings and international films, he became the timeless emblem of classic tango.",
+      "es": "Carlos Gardel inauguró el tango canción en 1917 con 'Mi noche triste', convirtiendo la música bailable en relato poético. Su timbre cálido de barítono y su fraseo expresivo fijaron el canon vocal del Río de la Plata. A través de sus discos y películas, se consagró como símbolo inmortal del tango clásico.",
+      "pt": "Carlos Gardel inaugurou o tango-canção em 1917 com 'Mi noche triste', transformando a música instrumental de dança em narrativa dramática. Seu timbre caloroso de barítono e seu fraseado expressivo definiram o cânone vocal do Rio da Prata. Por meio de gravações e filmes internacionais, tornou-se símbolo eterno do tango clássico."
+    },
+    "essentialTracks": [
+      {
+        "title": "Por una Cabeza",
+        "year": 1935,
+        "itunesSearchQuery": "Carlos Gardel Por una Cabeza",
+        "externalQuery": "Carlos Gardel Por una Cabeza",
+        "note": {
+          "ro": "Capodoperă de tango orchestral cu linie melodică memorabilă și eleganță dramatică.",
+          "en": "Orchestral tango jewel pairing sweeping string-and-bandoneón drama with effortless poise.",
+          "es": "Joya orquestal del tango que une lirismo dramático y elegancia melódica.",
+          "pt": "Joia orquestral do tango que une lirismo dramático e elegância melódica."
+        }
+      },
+      {
+        "title": "Volver",
+        "year": 1935,
+        "itunesSearchQuery": "Carlos Gardel Volver",
+        "externalQuery": "Carlos Gardel Volver",
+        "note": {
+          "ro": "Meditație emblematică asupra memoriei și exilului în frazarea clasică a lui Gardel.",
+          "en": "Iconic meditation on memory and return delivered in Gardel's unmistakable rubato.",
+          "es": "Meditación emblemática sobre la memoria y el regreso en el fraseo clásico de Gardel.",
+          "pt": "Meditação emblemática sobre memória e retorno no fraseado inconfundível de Gardel."
+        }
+      }
+    ]
+  },
+  {
+    "id": "astor_piazzolla",
+    "name": "Astor Piazzolla",
+    "originCountry": {
+      "ro": "Argentina",
+      "en": "Argentina",
+      "es": "Argentina",
+      "pt": "Argentina"
+    },
+    "originCity": "Mar del Plata / Buenos Aires",
+    "activeYears": "1937–1992",
+    "subgenreIds": ["tango"],
+    "editorialSummary": {
+      "ro": "Virtuoz al bandoneónului și compozitor instruit cu Nadia Boulanger la Paris, Astor Piazzolla a creat „Tango Nuevo”, îmbinând tangoul tradițional cu jazzul și contrapunctul clasic. Cvintetul său iconic a introdus chitara electrică și structuri ritmice asimetrice de tip 3-3-2 peste pulsația severă de contrabas. Deși contestat inițial de puriști, Piazzolla a redefinit tangoul drept muzică de concert a secolului XX.",
+      "en": "Bandoneón virtuoso and Paris-trained composer Astor Piazzolla forged 'Tango Nuevo' by fusing Buenos Aires roots with jazz improvisation and classical counterpoint. His landmark quintet introduced electric guitar and asymmetric 3-3-2 accents over relentless bowed contrabass. Though fiercely debated by purists, he elevated tango into a towering twentieth-century concert language.",
+      "es": "Virtuoso del bandoneón y discípulo de Nadia Boulanger en París, Astor Piazzolla creó el 'Tango Nuevo' al fundir el tango con el jazz y el contrapunto clásico. Su quinteto incorporó guitarra eléctrica y acentos asimétricos de 3-3-2 sobre el contrabajo. Pese al rechazo inicial de los puristas, llevó el tango a las grandes salas de concierto.",
+      "pt": "Virtuoso do bandoneón e compositor formado em Paris, Astor Piazzolla criou o 'Tango Nuevo' ao fundir a tradição portenha ao jazz e ao contraponto clássico. Seu quinteto introduziu guitarra elétrica e acentos assimétricos 3-3-2 sobre o contrabaixo. Apesar da resistência inicial dos puristas, elevou o tango à música de concerto do século XX."
+    },
+    "essentialTracks": [
+      {
+        "title": "Libertango",
+        "year": 1974,
+        "itunesSearchQuery": "Astor Piazzolla Libertango",
+        "externalQuery": "Astor Piazzolla Libertango",
+        "note": {
+          "ro": "Manifestul Tango Nuevo, construit pe un ostinato electric și accente 3-3-2 implacabile.",
+          "en": "The manifesto of Tango Nuevo, propelled by an electric ostinato and relentless 3-3-2 accents.",
+          "es": "Manifiesto del Tango Nuevo impulsado por un ostinato eléctrico y acentos 3-3-2 implacables.",
+          "pt": "Manifesto do Tango Nuevo movido por ostinato elétrico e acentos 3-3-2 implacáveis."
+        }
+      },
+      {
+        "title": "Adiós Nonino",
+        "year": 1959,
+        "itunesSearchQuery": "Astor Piazzolla Adios Nonino",
+        "externalQuery": "Astor Piazzolla Adios Nonino",
+        "note": {
+          "ro": "Elegie profundă pentru tatăl său, alternând cadențe dramatice cu lirism de cameră.",
+          "en": "Deeply personal elegy balancing explosive bandoneón cadenzas with chamber-music tenderness.",
+          "es": "Elegía íntima que alterna cadencias explosivas de bandoneón con ternura cameral.",
+          "pt": "Elegia profunda que equilibra cadências intensas de bandoneón com lirismo de câmara."
+        }
+      }
+    ]
+  },
+  {
+    "id": "natanael_cano",
+    "name": "Natanael Cano",
+    "originCountry": {
+      "ro": "Mexic",
+      "en": "Mexico",
+      "es": "México",
+      "pt": "México"
+    },
+    "originCity": "Hermosillo, Sonora",
+    "activeYears": "2018–present",
+    "subgenreIds": ["corridos_tumbados"],
+    "editorialSummary": {
+      "ro": "Originat din Hermosillo, Sonora, Natanael Cano este pionierul care a dat nume și formă mișcării corridos tumbados la sfârșitul anilor 2010. El a îmbinat chitara cu 12 corzi și basul tololoche din tradiția sierreño cu frazarea melancolică și ritmica de trap. Prin albumele sale de debut, a deschis ușa unei generații întregi de muzică regională mexicană pe scenele globale.",
+      "en": "Hailing from Hermosillo, Sonora, Natanael Cano pioneered and named the corridos tumbados movement in the late 2010s. He paired traditional sierreño twelve-string guitars and slapped tololoche bass with melancholic trap cadence. His early breakthrough opened the global stage for a new acoustic wave of regional Mexican music.",
+      "es": "Originario de Hermosillo, Sonora, Natanael Cano impulsó y bautizó el movimiento de los corridos tumbados a fines de los 2010. Unió la guitarra de doce cuerdas y el tololoche del sierreño con la cadencia melancólica del trap. Su irrupción abrió las puertas globales a una nueva generación de música regional mexicana.",
+      "pt": "Natural de Hermosillo, Sonora, Natanael Cano foi pioneiro e batizou o movimento dos corridos tumbados no fim dos anos 2010. Ele uniu o violão de doze cordas e o tololoche do sierreño à cadência melancólica do trap. Seu impacto abriu o cenário global para uma nova onda acústica da música regional mexicana."
+    },
+    "essentialTracks": [
+      {
+        "title": "Amor Tumbado",
+        "year": 2020,
+        "itunesSearchQuery": "Natanael Cano Amor Tumbado",
+        "externalQuery": "Natanael Cano Amor Tumbado",
+        "note": {
+          "ro": "Baladă acustică în 3/4 unde arpegiile de requinto susțin o interpretare vocală confesivă.",
+          "en": "Acoustic 3/4 ballad where shimmering requinto runs frame a confessional vocal delivery.",
+          "es": "Balada acústica en 3/4 donde el requinto enmarca una interpretación vocal confesional.",
+          "pt": "Balada acústica em 3/4 em que o requinto emoldura uma entrega vocal intimista."
+        }
+      },
+      {
+        "title": "PRC",
+        "year": 2023,
+        "itunesSearchQuery": "Peso Pluma Natanael Cano PRC",
+        "externalQuery": "Peso Pluma Natanael Cano PRC",
+        "note": {
+          "ro": "Dialog exploziv între requinto, tololoche percussiv și alămuri de suflători.",
+          "en": "High-impact collaboration driven by percussive tololoche slaps, requinto, and brass.",
+          "es": "Colaboración de alto impacto impulsada por el chicoteo del tololoche, requinto y metales.",
+          "pt": "Colaboração de alto impacto movida por tololoche percussivo, requinto e metais."
+        }
+      }
+    ]
+  },
+  {
+    "id": "peso_pluma",
+    "name": "Peso Pluma",
+    "originCountry": {
+      "ro": "Mexic",
+      "en": "Mexico",
+      "es": "México",
+      "pt": "México"
+    },
+    "originCity": "Zapopan, Jalisco",
+    "activeYears": "2020–present",
+    "subgenreIds": ["corridos_tumbados"],
+    "editorialSummary": {
+      "ro": "Hassan Emilio Kabande Laija, cunoscut ca Peso Pluma, a propulsat corridos tumbados în fruntea clasamentelor mondiale în 2023. Aranjamentele sale pun în prim-plan virtuozitatea acustică a requinto-ului cu 12 corzi, atacul percussiv al tololoche-ului și suflătorii de trombon. Fără a folosi tobe electronice, el a demonstrat forța ritmică pur acustică a muzicii mexicane contemporane.",
+      "en": "Hassan Emilio Kabande Laija, known worldwide as Peso Pluma, propelled corridos tumbados to the top of global charts in 2023. His arrangements spotlight dazzling twelve-string requinto runs, percussive tololoche basslines, and punchy trombone hooks. Without relying on electronic drums, he proved the sheer rhythmic power of acoustic Mexican ensembles.",
+      "es": "Hassan Emilio Kabande Laija, conocido como Peso Pluma, llevó los corridos tumbados a la cima de las listas globales en 2023. Sus arreglos destacan el requinto de doce cuerdas, el chicoteo del tololoche y la fuerza del trombón. Sin baterías electrónicas, demostró la potencia rítmica acústica de la música mexicana actual.",
+      "pt": "Hassan Emilio Kabande Laija, conhecido como Peso Pluma, levou os corridos tumbados ao topo das paradas globais em 2023. Seus arranjos destacam o requinto de doze cordas, o estalo do tololoche e trombones marcantes. Sem baterias eletrônicas, provou a força rítmica acústica da música mexicana contemporânea."
+    },
+    "essentialTracks": [
+      {
+        "title": "Ella Baila Sola",
+        "year": 2023,
+        "itunesSearchQuery": "Eslabon Armado Peso Pluma Ella Baila Sola",
+        "externalQuery": "Eslabon Armado Peso Pluma Ella Baila Sola",
+        "note": {
+          "ro": "Piesa istorică în 3/4 cu requinto virtuos, charcheta și tololoche care a cucerit topurile globale.",
+          "en": "Historic 3/4 sierreño hit driven by virtuosic requinto, charcheta horns, and tololoche.",
+          "es": "Éxito histórico en 3/4 impulsado por requinto virtuoso, charcheta y tololoche.",
+          "pt": "Sucesso histórico em 3/4 movido por requinto virtuoso, charcheta e tololoche."
+        }
+      },
+      {
+        "title": "Lady Gaga",
+        "year": 2023,
+        "itunesSearchQuery": "Peso Pluma Lady Gaga",
+        "externalQuery": "Peso Pluma Lady Gaga",
+        "note": {
+          "ro": "Combinație alertă de requinto rapid și linii grave de trombon sinaloan.",
+          "en": "Up-tempo showcase pairing rapid-fire requinto lines with heavy Sinaloa-style trombone.",
+          "es": "Muestra veloz que combina requintos vertiginosos con trombones de corte sinaloense.",
+          "pt": "Faixa acelerada que une requintos rápidos a trombones de estilo sinaloense."
+        }
+      }
+    ]
+  },
+  {
+    "id": "paco_de_lucia",
+    "name": "Paco de Lucía",
+    "originCountry": {
+      "ro": "Spania",
+      "en": "Spain",
+      "es": "España",
+      "pt": "Espanha"
+    },
+    "originCity": "Algeciras, Andalucía",
+    "activeYears": "1964–2014",
+    "subgenreIds": ["nuevo_flamenco"],
+    "editorialSummary": {
+      "ro": "Chitaristul andaluz Paco de Lucía este revoluționarul absolut al nuevo flamenco, deschizând tradiția spaniolă către jazz, bossa nova și percuția latino-americană. În anii '70, el a introdus cajón-ul peruvian în sextetul său, schimbând pentru totdeauna sunetul percutiv al flamencoului modern. Tehnica sa fulgerătoare de picado și armoniile cromatice au transformat chitara flamenco într-un instrument universal de concert.",
+      "en": "Andalusian guitarist Paco de Lucía revolutionized flamenco by opening Spain's acoustic tradition to jazz improvisation, bossa nova, and Latin percussion. In the late 1970s, he adopted the Afro-Peruvian cajón into his sextet, permanently reshaping flamenco's rhythmic architecture. His blistering picado technique and adventurous harmonies turned the flamenco guitar into a global concert voice.",
+      "es": "El guitarrista andaluz Paco de Lucía revolucionó el flamenco al abrir la tradición española al jazz, la bossa nova y la percusión latinoamericana. A fines de los 70 incorporó el cajón peruano a su sexteto, transformando para siempre la rítmica flamenca. Su técnica fulminante de picado y su audacia armónica hicieron universal la guitarra flamenca.",
+      "pt": "O violonista andaluz Paco de Lucía revolucionou o flamenco ao abrir a tradição espanhola ao jazz, à bossa nova e à percussão latino-americana. No fim dos anos 70, incorporou o cajón peruano ao seu sexteto, redefinindo a rítmica flamenca. Sua técnica brilhante de picado e suas harmonias ousadas tornaram o violão flamenco universal."
+    },
+    "essentialTracks": [
+      {
+        "title": "Entre Dos Aguas",
+        "year": 1973,
+        "itunesSearchQuery": "Paco de Lucia Entre Dos Aguas",
+        "externalQuery": "Paco de Lucia Entre Dos Aguas",
+        "note": {
+          "ro": "Rumba flamenco improvizată cu bas electric și bongo, piatra de temelie a nuevo flamenco.",
+          "en": "Improvised flamenco rumba with electric bass and bongos that launched the nuevo flamenco era.",
+          "es": "Rumba flamenca improvisada con bajo eléctrico y bongós que inauguró el nuevo flamenco.",
+          "pt": "Rumba flamenca improvisada com baixo elétrico e bongôs que inaugurou o nuevo flamenco."
+        }
+      },
+      {
+        "title": "Solo Quiero Caminar",
+        "year": 1981,
+        "itunesSearchQuery": "Paco de Lucia Solo Quiero Caminar",
+        "externalQuery": "Paco de Lucia Solo Quiero Caminar",
+        "note": {
+          "ro": "Tangos flamenco alături de sextetul său istoric, consacrând cajón-ul în Spania.",
+          "en": "Landmark sextet tangos recording that established the cajón at the heart of modern flamenco.",
+          "es": "Grabación histórica de tangos en sexteto que consagró el cajón en el flamenco moderno.",
+          "pt": "Gravação histórica de tangos em sexteto que consagrou o cajón no flamenco moderno."
+        }
+      }
+    ]
+  },
+  {
+    "id": "rosalia",
+    "name": "Rosalía",
+    "originCountry": {
+      "ro": "Spania",
+      "en": "Spain",
+      "es": "España",
+      "pt": "Espanha"
+    },
+    "originCity": "Sant Esteve Sesrovires / Barcelona",
+    "activeYears": "2013–present",
+    "subgenreIds": ["nuevo_flamenco"],
+    "editorialSummary": {
+      "ro": "Instruită în cântul flamenco clasic la ESMUC din Barcelona, Rosalía a reimaginat nuevo flamenco pentru era digitală prin albumul „El Mal Querer” din 2018. Ea a juxtapus bătăile autentice de palmas, cajón și melismele andaluze peste sub-bas sintetic și producție R&B experimentală. Prin sinteza dintre tradiția spaniolă și avangarda pop, a adus compás-ul flamenco în atenția publicului global.",
+      "en": "Trained in classical cante flamenco in Barcelona, Rosalía reimagined nuevo flamenco for the digital era with her 2018 landmark 'El Mal Querer'. She juxtaposed authentic palmas, cajón patterns, and Andalusian melisma against sparse synth bass and experimental R&B production. Her synthesis of Spanish heritage and avant-pop brought flamenco compás to a worldwide audience.",
+      "es": "Formada en cante flamenco en Barcelona, Rosalía reinventó el nuevo flamenco para la era digital con su disco 'El Mal Querer' de 2018. Yuxtapuso palmas auténticas, cajón y melismas andaluces con subgraves sintéticos y producción R&B experimental. Su síntesis de raíz española y pop de vanguardia llevó el compás flamenco al público global.",
+      "pt": "Formada em cante flamenco em Barcelona, Rosalía reinventou o nuevo flamenco para a era digital com o álbum 'El Mal Querer' de 2018. Ela combinou palmas autênticas, cajón e melismas andaluzes com subgraves sintéticos e produção R&B experimental. Sua síntese entre raiz espanhola e pop de vanguarda levou o compás flamenco ao público global."
+    },
+    "essentialTracks": [
+      {
+        "title": "Malamente",
+        "year": 2018,
+        "itunesSearchQuery": "Rosalia Malamente",
+        "externalQuery": "Rosalia Malamente",
+        "note": {
+          "ro": "Tangos flamenco minimalist construit pe palmas sincopate, cajón și sinteză urbană.",
+          "en": "Minimalist flamenco tangos built on razor-sharp palmas, cajón thuds, and urban bass.",
+          "es": "Tangos flamencos minimalistas construidos sobre palmas precisas, cajón y bajo urbano.",
+          "pt": "Tangos flamencos minimalistas construídos sobre palmas precisas, cajón e grave urbano."
+        }
+      },
+      {
+        "title": "Pienso en Tu Mirá",
+        "year": 2018,
+        "itunesSearchQuery": "Rosalia Pienso en Tu Mira",
+        "externalQuery": "Rosalia Pienso en Tu Mira",
+        "note": {
+          "ro": "Bulería modernizată cu palmas poliritmice și armonii vocale stratificate.",
+          "en": "Modernized bulería driven by polyrhythmic palmas and layered vocal harmonies.",
+          "es": "Bulería modernizada impulsada por palmas polirrítmicas y armonías vocales en capas.",
+          "pt": "Bulería modernizada movida por palmas polirrítmicas e harmonias vocais em camadas."
+        }
+      }
+    ]
+  }
+]

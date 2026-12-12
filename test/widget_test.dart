@@ -1,30 +1,69 @@
-// This is a basic Flutter widget test.
-//
-// To perform an interaction with a widget in your test, use the WidgetTester
-// utility in the flutter_test package. For example, you can send tap and scroll
-// gestures. You can also use WidgetTester to find child widgets in the widget
-// tree, read text, and verify that the values of widget properties are correct.
-
 import 'package:flutter_test/flutter_test.dart';
+import 'package:google_fonts/google_fonts.dart';
+import 'package:latinindex/main.dart';
+import 'package:latinindex/services/catalog_repository.dart';
 import 'package:material_ui/material_ui.dart';
 
-import 'package:latinindex/main.dart';
-
 void main() {
-  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
-    await tester.pumpWidget(const MyApp());
+  setUpAll(() {
+    GoogleFonts.config.allowRuntimeFetching = false;
+  });
 
-    // Verify that our counter starts at 0.
-    expect(find.text('0'), findsOneWidget);
-    expect(find.text('1'), findsNothing);
+  testWidgets('LatinIndex renders Atlas on mobile and navigates across tabs',
+      (WidgetTester tester) async {
+    tester.view.physicalSize = const Size(420, 860);
+    tester.view.devicePixelRatio = 1.0;
+    addTearDown(tester.view.resetPhysicalSize);
 
-    // Tap the '+' icon and trigger a frame.
-    await tester.tap(find.byIcon(Icons.add));
-    await tester.pump();
+    final repo = CatalogRepository();
+    await tester.runAsync(() => repo.loadCatalog());
 
-    // Verify that our counter has incremented.
-    expect(find.text('0'), findsNothing);
-    expect(find.text('1'), findsOneWidget);
+    await tester.pumpWidget(LatinIndexApp(repository: repo));
+    await tester.pumpAndSettle();
+
+    expect(find.text('LatinIndex'), findsOneWidget);
+    expect(find.text('Salsa'), findsOneWidget);
+    expect(find.byType(NavigationBar), findsOneWidget);
+
+    await tester.tap(find.text('Rhythm Lab'));
+    await tester.pumpAndSettle();
+    expect(find.text('Son Cubano + NY Jazz = Salsa'), findsOneWidget);
+
+    await tester.tap(find.text('Compare'));
+    await tester.pumpAndSettle();
+    expect(find.text('SUBGENRE A'), findsOneWidget);
+    expect(find.text('SUBGENRE B'), findsOneWidget);
+    expect(find.text('Test Both Rhythms'), findsOneWidget);
+
+    await tester.tap(find.text('Artists'));
+    await tester.pumpAndSettle();
+    expect(find.text('Celia Cruz'), findsOneWidget);
+  });
+
+  testWidgets('LatinIndex uses extended NavigationRail on desktop and switches language',
+      (WidgetTester tester) async {
+    tester.view.physicalSize = const Size(1280, 800);
+    tester.view.devicePixelRatio = 1.0;
+    addTearDown(tester.view.resetPhysicalSize);
+
+    final repo = CatalogRepository();
+    await tester.runAsync(() => repo.loadCatalog());
+
+    await tester.pumpWidget(LatinIndexApp(repository: repo));
+    await tester.pumpAndSettle();
+
+    final rail = tester.widget<NavigationRail>(find.byType(NavigationRail));
+    expect(rail.extended, isTrue);
+    expect(find.byType(NavigationBar), findsNothing);
+    expect(find.text('Cultural Context'), findsOneWidget);
+
+    // Switch language to Romanian via top bar switcher
+    await tester.tap(find.text('EN'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('RO • Română'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Context Cultural'), findsOneWidget);
+    expect(find.text('RO'), findsOneWidget);
   });
 }

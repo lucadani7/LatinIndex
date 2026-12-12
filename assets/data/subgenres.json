@@ -1,0 +1,1220 @@
+[
+  {
+    "id": "salsa",
+    "name": {
+      "ro": "Salsa",
+      "en": "Salsa",
+      "es": "Salsa",
+      "pt": "Salsa"
+    },
+    "region": "caribbean",
+    "regionLabel": {
+      "ro": "Caraibe",
+      "en": "Caribbean",
+      "es": "Caribe",
+      "pt": "Caribe"
+    },
+    "originCountry": {
+      "ro": "Cuba / New York (SUA)",
+      "en": "Cuba / New York (USA)",
+      "es": "Cuba / Nueva York (EE. UU.)",
+      "pt": "Cuba / Nova York (EUA)"
+    },
+    "originCity": "New York / Havana",
+    "coordinates": {
+      "lat": 40.79,
+      "lng": -73.94
+    },
+    "originDecade": 1960,
+    "eraSpan": "1960s–present",
+    "bpmMin": 160,
+    "bpmMax": 210,
+    "bpmDefault": 180,
+    "timeSignature": "4/4",
+    "rhythmicDna": {
+      "ingredients": [
+        {
+          "ro": "Son Cubano",
+          "en": "Son Cubano",
+          "es": "Son Cubano",
+          "pt": "Son Cubano"
+        },
+        {
+          "ro": "Jazz din New York",
+          "en": "NY Jazz",
+          "es": "Jazz de Nueva York",
+          "pt": "Jazz de Nova York"
+        },
+        {
+          "ro": "Mambo și Guaracha",
+          "en": "Mambo & Guaracha",
+          "es": "Mambo y Guaracha",
+          "pt": "Mambo e Guaracha"
+        }
+      ],
+      "formula": {
+        "ro": "Son Cubano + Jazz din NY = Salsa",
+        "en": "Son Cubano + NY Jazz = Salsa",
+        "es": "Son Cubano + Jazz de NY = Salsa",
+        "pt": "Son Cubano + Jazz de NY = Salsa"
+      }
+    },
+    "beatPattern": {
+      "steps": 8,
+      "label": "1-2-3 [pause] 5-6-7",
+      "accents": [1, 2, 3, 5, 6, 7],
+      "pauseBeats": [4, 8]
+    },
+    "rhythmicFeel": {
+      "ro": "Tensiune sincronizată în jurul clavei 2-3 sau 3-2, cu pauze respiratorii pe timpii 4 și 8 și secțiuni de alămuri explozive.",
+      "en": "Forward-driving syncopation anchored by the 2-3 or 3-2 clave, breathing on beats 4 and 8 beneath fiery brass shouts.",
+      "es": "Síncopa impetuosa anclada en la clave 2-3 o 3-2, con respiro en los tiempos 4 y 8 y descargas vibrantes de metales.",
+      "pt": "Síncopa pulsante ancorada na clave 2-3 ou 3-2, respirando nos tempos 4 e 8 sob arranjos vigorosos de metais."
+    },
+    "culturalContext": {
+      "ro": "Cristalizată în cartierele latino din New York de muzicieni cubanezi și portoricani, salsa a unit tradiția afro-caraibiană cu energia urbană a anilor '60 și '70.",
+      "en": "Forged in New York's Latino barrios by Cuban and Puerto Rican musicians, salsa fused Afro-Caribbean percussion roots with 1960s–70s urban brass.",
+      "es": "Forjada en los barrios latinos de Nueva York por músicos cubanos y puertorriqueños, la salsa unió la raíz afrocaribeña con el pulso urbano de los años 60 y 70.",
+      "pt": "Forjada nos bairros latinos de Nova York por músicos cubanos e porto-riquenhos, a salsa uniu a percussão afro-caribenha à energia urbana dos anos 60 e 70."
+    },
+    "instruments": [
+      {
+        "id": "clave",
+        "name": {
+          "ro": "Clave",
+          "en": "Clave",
+          "es": "Clave",
+          "pt": "Clave"
+        },
+        "role": {
+          "ro": "Tipar asimetric de două măsuri (3-2 sau 2-3) care dictează întreaga arhitectură ritmică.",
+          "en": "Two-measure asymmetric timeline (3-2 or 2-3) governing every phrase and accent.",
+          "es": "Patrón asimétrico de dos compases (3-2 o 2-3) que organiza toda la estructura rítmica.",
+          "pt": "Padrão assimétrico de dois compassos (3-2 ou 2-3) que rege toda a arquitetura rítmica."
+        },
+        "isCore": true
+      },
+      {
+        "id": "congas",
+        "name": {
+          "ro": "Congas (Tumbadora)",
+          "en": "Congas",
+          "es": "Congas",
+          "pt": "Congas"
+        },
+        "role": {
+          "ro": "Mențin pulsul continuu prin tehnica tumbao, accentuând timpul 4 și 4-și.",
+          "en": "Sustains the continuous tumbao groove with open tones locking onto beat 4 and the 'and' of 4.",
+          "es": "Sostiene el tumbao continuo con golpes abiertos que marcan el tiempo 4 y su contratiempo.",
+          "pt": "Sustenta o tumbao contínuo com toques abertos que marcam o tempo 4 e seu contratempo."
+        },
+        "isCore": true
+      },
+      {
+        "id": "timbales",
+        "name": {
+          "ro": "Timbales",
+          "en": "Timbales",
+          "es": "Timbales",
+          "pt": "Tímpanos (Timbales)"
+        },
+        "role": {
+          "ro": "Execută ritmul cascara pe carcasă și tranzițiile către secțiunea de montuno pe talangă.",
+          "en": "Drives the cascara shell pattern in verses and shifts to cowbell during high-energy montuno peaks.",
+          "es": "Marca la cáscara sobre el casco y pasa al cencerro para impulsar el clímax del montuno.",
+          "pt": "Conduz a cáscara no casco e alterna para o sino (campana) nos auges do montuno."
+        },
+        "isCore": true
+      },
+      {
+        "id": "piano_montuno",
+        "name": {
+          "ro": "Pian (Montuno)",
+          "en": "Montuno Piano",
+          "es": "Piano (Montuno)",
+          "pt": "Piano (Montuno)"
+        },
+        "role": {
+          "ro": "Leagă armonia de percuție prin figuri sincopate repetate (guajeo).",
+          "en": "Bridges harmony and percussion through interlocking syncopated guajeo ostinatos.",
+          "es": "Conecta armonía y percusión mediante figuras sincopadas repetitivas llamadas guajeos.",
+          "pt": "Conecta harmonia e percussão por meio de ostinatos sincopados chamados guajeos."
+        },
+        "isCore": false
+      }
+    ],
+    "featuredArtistIds": ["celia_cruz"]
+  },
+  {
+    "id": "bachata",
+    "name": {
+      "ro": "Bachata",
+      "en": "Bachata",
+      "es": "Bachata",
+      "pt": "Bachata"
+    },
+    "region": "caribbean",
+    "regionLabel": {
+      "ro": "Caraibe",
+      "en": "Caribbean",
+      "es": "Caribe",
+      "pt": "Caribe"
+    },
+    "originCountry": {
+      "ro": "Republica Dominicană",
+      "en": "Dominican Republic",
+      "es": "República Dominicana",
+      "pt": "República Dominicana"
+    },
+    "originCity": "Santo Domingo",
+    "coordinates": {
+      "lat": 18.49,
+      "lng": -69.93
+    },
+    "originDecade": 1960,
+    "eraSpan": "1960s–present",
+    "bpmMin": 120,
+    "bpmMax": 145,
+    "bpmDefault": 130,
+    "timeSignature": "4/4",
+    "rhythmicDna": {
+      "ingredients": [
+        {
+          "ro": "Bolero",
+          "en": "Bolero",
+          "es": "Bolero",
+          "pt": "Bolero"
+        },
+        {
+          "ro": "Son Dominican",
+          "en": "Dominican Son",
+          "es": "Son Dominicano",
+          "pt": "Son Dominicano"
+        },
+        {
+          "ro": "Ritm de Merengue",
+          "en": "Merengue Pulse",
+          "es": "Pulso de Merengue",
+          "pt": "Pulso de Merengue"
+        }
+      ],
+      "formula": {
+        "ro": "Bolero + Son + Merengue = Bachata",
+        "en": "Bolero + Son + Merengue = Bachata",
+        "es": "Bolero + Son + Merengue = Bachata",
+        "pt": "Bolero + Son + Merengue = Bachata"
+      }
+    },
+    "beatPattern": {
+      "steps": 8,
+      "label": "1-2-3 [tap] 5-6-7 [tap]",
+      "accents": [1, 2, 3, 5, 6, 7],
+      "pauseBeats": [4, 8]
+    },
+    "rhythmicFeel": {
+      "ro": "Balanț intim în patru timpi, cu arpegii cristaline de chitară și o lovitură distinctă de bongo pe al patrulea timp.",
+      "en": "Intimate four-beat sway led by bright guitar arpeggios and a signature bongo snap on beats 4 and 8.",
+      "es": "Vaivén íntimo de cuatro tiempos guiado por arpegios cristalinos de requinto y un repique de bongó en el 4 y 8.",
+      "pt": "Balanço íntimo em quatro tempos conduzido por arpejos cristalinos de guitarra e acento de bongô nos tempos 4 e 8."
+    },
+    "culturalContext": {
+      "ro": "Născută în comunitățile rurale și periferiile din Santo Domingo drept muzică a dorului („amargue”), bachata a evoluat dintr-un gen marginalizat într-un fenomen global.",
+      "en": "Born in rural barrios of Santo Domingo as 'música de amargue' (bittersweet guitar song), bachata evolved from marginalized roots into a global staple.",
+      "es": "Nacida en barrios rurales de Santo Domingo como 'música de amargue', la bachata pasó de los márgenes sociales a conquistar escenarios globales.",
+      "pt": "Nascida em bairros populares de Santo Domingo como 'música de amargue', a bachata saiu das margens para os palcos mundiais."
+    },
+    "instruments": [
+      {
+        "id": "requinto",
+        "name": {
+          "ro": "Requinto (Chitară Solo)",
+          "en": "Requinto",
+          "es": "Requinto",
+          "pt": "Requinto"
+        },
+        "role": {
+          "ro": "Chitară acută amplificată cu corzi metalice care interpretează arpegii melismatice și fraze de răspuns.",
+          "en": "High-pitched lead guitar weaving crisp, chorus-drenched arpeggios and lyrical counter-melodies.",
+          "es": "Guitarra líder aguda que teje arpegios brillantes y contramelodías expresivas.",
+          "pt": "Guitarra solo aguda que entrelaça arpejos brilhantes e contramelodias líricas."
+        },
+        "isCore": true
+      },
+      {
+        "id": "bongos",
+        "name": {
+          "ro": "Bongos",
+          "en": "Bongos",
+          "es": "Bongos",
+          "pt": "Bongôs"
+        },
+        "role": {
+          "ro": "Punctează timpul 4 și timpul 8 printr-o lovitură clară care ghidează pasul de dans.",
+          "en": "Marks beats 4 and 8 with a crisp double-hit accent that signals the dancer's hip tap.",
+          "es": "Marca los tiempos 4 y 8 con un golpe nítido que guía la pausa del baile.",
+          "pt": "Marca os tempos 4 e 8 com um toque nítido que orienta o passo da dança."
+        },
+        "isCore": true
+      },
+      {
+        "id": "guira",
+        "name": {
+          "ro": "Güira",
+          "en": "Güira",
+          "es": "Güira",
+          "pt": "Güira"
+        },
+        "role": {
+          "ro": "Cilindru metalic percutat care țese subdiviziuni continue de șaisprezecimi.",
+          "en": "Brushed steel scraper providing a shimmering sixteenth-note pulse.",
+          "es": "Cilindro metálico raspado que aporta un pulso constante de semicorcheas.",
+          "pt": "Raspador metálico que fornece uma pulsação contínua em semicolcheias."
+        },
+        "isCore": true
+      },
+      {
+        "id": "segunda_guitar",
+        "name": {
+          "ro": "Chitară Ritmică (Segunda)",
+          "en": "Segunda Guitar",
+          "es": "Guitarra Segunda",
+          "pt": "Segunda Guitarra"
+        },
+        "role": {
+          "ro": "Asigură acompaniamentul sincopat de acorduri cu muting scurt.",
+          "en": "Lays down muted syncopated chordal strums beneath the requinto.",
+          "es": "Aporta el acompañamiento sincopado de acordes con apagado rítmico.",
+          "pt": "Fornece a base harmônica sincopada com abafamento rítmico."
+        },
+        "isCore": false
+      }
+    ],
+    "featuredArtistIds": ["aventura", "juan_luis_guerra"]
+  },
+  {
+    "id": "merengue",
+    "name": {
+      "ro": "Merengue",
+      "en": "Merengue",
+      "es": "Merengue",
+      "pt": "Merengue"
+    },
+    "region": "caribbean",
+    "regionLabel": {
+      "ro": "Caraibe",
+      "en": "Caribbean",
+      "es": "Caribe",
+      "pt": "Caribe"
+    },
+    "originCountry": {
+      "ro": "Republica Dominicană",
+      "en": "Dominican Republic",
+      "es": "República Dominicana",
+      "pt": "República Dominicana"
+    },
+    "originCity": "Santiago de los Caballeros",
+    "coordinates": {
+      "lat": 19.45,
+      "lng": -70.70
+    },
+    "originDecade": 1930,
+    "eraSpan": "1930s–present",
+    "bpmMin": 120,
+    "bpmMax": 165,
+    "bpmDefault": 138,
+    "timeSignature": "2/4",
+    "rhythmicDna": {
+      "ingredients": [
+        {
+          "ro": "Contradanza Europeană",
+          "en": "European Contradanza",
+          "es": "Contradanza Europea",
+          "pt": "Contradança Europeia"
+        },
+        {
+          "ro": "Poliritmie Afro-Dominicană",
+          "en": "Afro-Dominican Polyrhythm",
+          "es": "Polirritmia Afrodominicana",
+          "pt": "Polirritmia Afro-Dominicana"
+        },
+        {
+          "ro": "Acordeon Cibao",
+          "en": "Cibao Accordion",
+          "es": "Acordeón del Cibao",
+          "pt": "Acordeão do Cibao"
+        }
+      ],
+      "formula": {
+        "ro": "Contradanza + Tambora + Güira = Merengue",
+        "en": "Contradanza + Tambora + Güira = Merengue",
+        "es": "Contradanza + Tambora + Güira = Merengue",
+        "pt": "Contradança + Tambora + Güira = Merengue"
+      }
+    },
+    "beatPattern": {
+      "steps": 4,
+      "label": "1-2-3-4 (Marching Pulse)",
+      "accents": [1, 2, 3, 4],
+      "pauseBeats": []
+    },
+    "rhythmicFeel": {
+      "ro": "Puls binar energic și direct, construit pe dialogul neobosit dintre tambora cu două fețe și güira metalică.",
+      "en": "Relentless, joyful duple-meter drive powered by the rapid dialogue between double-headed tambora and steel güira.",
+      "es": "Pulso binario veloz y festivo impulsado por el diálogo constante entre la tambora de dos parches y la güira metálica.",
+      "pt": "Pulso binário vibrante e direto movido pelo diálogo incessante entre a tambora de duas peles e a güira metálica."
+    },
+    "culturalContext": {
+      "ro": "Simbol național al Republicii Dominicane, merengue a trecut de la trio-ul rustic „perico ripiao” cu acordeon la orchestrele spectaculoase cu suflători din secolul XX.",
+      "en": "National emblem of the Dominican Republic, merengue grew from rural 'perico ripiao' accordion trios into horn-charged twentieth-century big bands.",
+      "es": "Emblema nacional dominicano, el merengue evolucionó del trío rural 'perico ripiao' con acordeón hacia grandes orquestas de metales.",
+      "pt": "Símbolo nacional da República Dominicana, o merengue evoluiu dos trios rurais de acordeão ('perico ripiao') para grandes orquestras de sopros."
+    },
+    "instruments": [
+      {
+        "id": "tambora",
+        "name": {
+          "ro": "Tambora",
+          "en": "Tambora",
+          "es": "Tambora",
+          "pt": "Tambora"
+        },
+        "role": {
+          "ro": "Tobă cu două membrane (mână și băț) care definește mersul caracteristic al merengue-ului.",
+          "en": "Two-headed drum played with hand and stick, anchoring the galloping merengue cadence.",
+          "es": "Tambor de dos parches tocado con mano y palo que fija la cadencia del merengue.",
+          "pt": "Tambor de duas peles tocado com mão e baqueta, ancorando a cadência do merengue."
+        },
+        "isCore": true
+      },
+      {
+        "id": "guira",
+        "name": {
+          "ro": "Güira",
+          "en": "Güira",
+          "es": "Güira",
+          "pt": "Güira"
+        },
+        "role": {
+          "ro": "Creează textura metalică rapidă (caballito / jaleo) peste fiecare timp.",
+          "en": "Locks in relentless metallic brush strokes that propel the tempo forward.",
+          "es": "Genera un tejido metálico continuo que acelera la sensación del tempo.",
+          "pt": "Cria uma textura metálica contínua que impulsiona o andamento."
+        },
+        "isCore": true
+      },
+      {
+        "id": "accordion",
+        "name": {
+          "ro": "Acordeon / Saxofon",
+          "en": "Accordion / Saxophone",
+          "es": "Acordeón / Saxofón",
+          "pt": "Acordeão / Saxofone"
+        },
+        "role": {
+          "ro": "Conduce linia melodică principală și secțiunile circulare de jaleo.",
+          "en": "Carries the lead melodies and infectious call-and-response jaleo riffs.",
+          "es": "Lleva las melodías principales y los riffs repetitivos del jaleo.",
+          "pt": "Conduz as melodias principais e os riffs contagiantes do jaleo."
+        },
+        "isCore": true
+      }
+    ],
+    "featuredArtistIds": ["juan_luis_guerra"]
+  },
+  {
+    "id": "cumbia",
+    "name": {
+      "ro": "Cumbia",
+      "en": "Cumbia",
+      "es": "Cumbia",
+      "pt": "Cúmbia"
+    },
+    "region": "colombia",
+    "regionLabel": {
+      "ro": "Columbia",
+      "en": "Colombia",
+      "es": "Colombia",
+      "pt": "Colômbia"
+    },
+    "originCountry": {
+      "ro": "Columbia",
+      "en": "Colombia",
+      "es": "Colombia",
+      "pt": "Colômbia"
+    },
+    "originCity": "Barranquilla / Cartagena",
+    "coordinates": {
+      "lat": 10.96,
+      "lng": -74.80
+    },
+    "originDecade": 1940,
+    "eraSpan": "1940s–present",
+    "bpmMin": 85,
+    "bpmMax": 115,
+    "bpmDefault": 98,
+    "timeSignature": "2/4",
+    "rhythmicDna": {
+      "ingredients": [
+        {
+          "ro": "Tobe Africane",
+          "en": "African Hand Drums",
+          "es": "Tambores Africanos",
+          "pt": "Tambores Africanos"
+        },
+        {
+          "ro": "Flaut Indigen Gaita",
+          "en": "Indigenous Gaita Flute",
+          "es": "Gaita Indígena",
+          "pt": "Flauta Gaita Indígena"
+        },
+        {
+          "ro": "Cadență Spaniolă",
+          "en": "Spanish Strophic Melody",
+          "es": "Melodía Española",
+          "pt": "Melodia Espanhola"
+        }
+      ],
+      "formula": {
+        "ro": "Tambor African + Gaita Indigenă + Melodie Spaniolă = Cumbia",
+        "en": "African Drums + Indigenous Gaita + Spanish Melody = Cumbia",
+        "es": "Tambores Africanos + Gaita Indígena + Melodía Española = Cumbia",
+        "pt": "Tambores Africanos + Gaita Indígena + Melodia Espanhola = Cúmbia"
+      }
+    },
+    "beatPattern": {
+      "steps": 4,
+      "label": "1 [and] 2 [and]",
+      "accents": [1, 3],
+      "pauseBeats": []
+    },
+    "rhythmicFeel": {
+      "ro": "Balans hipnotic pe contratimp („llamador” pe timpul slab), cu pași târșâiți pe pământ și flaute de trestie sau acordeon.",
+      "en": "Hypnotic off-beat lilt anchored by the llamador drum on the upbeat, pairing earthy gaita flutes or accordion with shuffling steps.",
+      "es": "Cadencia hipnótica a contratiempo marcada por el tambor llamador, uniendo gaitas de cardón o acordeón con pasos arrastrados.",
+      "pt": "Cadência hipnótica em contratempo marcada pelo tambor llamador, unindo flautas gaitas ou acordeão a passos rasteiros."
+    },
+    "culturalContext": {
+      "ro": "Întâlnire tri-culturală pe coasta caraibiană a Columbiei, cumbia a devenit în secolul XX limba muzicală comună a Americii Latine, din Mexic până în Argentina.",
+      "en": "A tri-cultural encounter along Colombia's Caribbean coast, cumbia spread in the 20th century to become Latin America's shared vernacular dance music.",
+      "es": "Encuentro triétnico en el Caribe colombiano, la cumbia se expandió en el siglo XX hasta convertirse en idioma musical común de América Latina.",
+      "pt": "Encontro triétnico na costa caribenha da Colômbia, a cúmbia espalhou-se no século XX como linguagem musical comum da América Latina."
+    },
+    "instruments": [
+      {
+        "id": "llamador",
+        "name": {
+          "ro": "Tambor Llamador",
+          "en": "Llamador Drum",
+          "es": "Tambor Llamador",
+          "pt": "Tambor Llamador"
+        },
+        "role": {
+          "ro": "Bate constant pe contratimp, acționând ca metronomul gravitațional al cumbiei.",
+          "en": "Strikes steadily on every off-beat, acting as the rhythmic anchor of traditional cumbia.",
+          "es": "Golpea sin tregua a contratiempo, funcionando como ancla rítmica de la cumbia.",
+          "pt": "Marca firmemente cada contratempo, servindo de âncora rítmica da cúmbia."
+        },
+        "isCore": true
+      },
+      {
+        "id": "tambor_alegre",
+        "name": {
+          "ro": "Tambor Alegre",
+          "en": "Tambor Alegre",
+          "es": "Tambor Alegre",
+          "pt": "Tambor Alegre"
+        },
+        "role": {
+          "ro": "Dialoghează liber și improvizează fraze sincopate peste pulsul llamador-ului.",
+          "en": "Converses melodically with the vocalist and improvises syncopated fills over the llamador.",
+          "es": "Dialoga e improvisa frases sincopadas en respuesta al canto y al llamador.",
+          "pt": "Dialoga e improvisa frases sincopadas sobre a base do llamador."
+        },
+        "isCore": true
+      },
+      {
+        "id": "gaita",
+        "name": {
+          "ro": "Gaita / Acordeon",
+          "en": "Gaita Flute / Accordion",
+          "es": "Gaita / Acordeón",
+          "pt": "Flauta Gaita / Acordeão"
+        },
+        "role": {
+          "ro": "Poartă melodiile ancestrale din trestie de cactus (gaita) sau versiunile urbane pe acordeon.",
+          "en": "Voiced by ancestral cactus-stem gaita flutes in folk ensembles or diatonic accordion in coastal bands.",
+          "es": "Interpreta las melodías en gaitas ancestrales de cardón o en acordeón diatónico.",
+          "pt": "Traz as melodias em flautas gaitas ancestrais ou no acordeão diatônico."
+        },
+        "isCore": true
+      },
+      {
+        "id": "guache",
+        "name": {
+          "ro": "Guache / Maracas",
+          "en": "Guache Shaker",
+          "es": "Guache",
+          "pt": "Guache"
+        },
+        "role": {
+          "ro": "Completează spectrul înalt cu un foșnet continuu ce imită pașii de dans.",
+          "en": "Adds crisp percussive shimmer mirroring the dancers' shuffling footwork.",
+          "es": "Aporta un brillo continuo que evoca el roce de los pies al bailar.",
+          "pt": "Acrescenta um brilho contínuo que acompanha o arrastar dos passos."
+        },
+        "isCore": false
+      }
+    ],
+    "featuredArtistIds": ["toto_la_momposina"]
+  },
+  {
+    "id": "bossa_nova",
+    "name": {
+      "ro": "Bossa Nova",
+      "en": "Bossa Nova",
+      "es": "Bossa Nova",
+      "pt": "Bossa Nova"
+    },
+    "region": "brazil",
+    "regionLabel": {
+      "ro": "Brazilia",
+      "en": "Brazil",
+      "es": "Brasil",
+      "pt": "Brasil"
+    },
+    "originCountry": {
+      "ro": "Brazilia",
+      "en": "Brazil",
+      "es": "Brasil",
+      "pt": "Brasil"
+    },
+    "originCity": "Rio de Janeiro",
+    "coordinates": {
+      "lat": -22.97,
+      "lng": -43.19
+    },
+    "originDecade": 1950,
+    "eraSpan": "1958–1960s",
+    "bpmMin": 105,
+    "bpmMax": 140,
+    "bpmDefault": 124,
+    "timeSignature": "2/4",
+    "rhythmicDna": {
+      "ingredients": [
+        {
+          "ro": "Samba Carioca",
+          "en": "Carioca Samba",
+          "es": "Samba Carioca",
+          "pt": "Samba Carioca"
+        },
+        {
+          "ro": "Cool Jazz",
+          "en": "Cool Jazz Harmony",
+          "es": "Armonía Cool Jazz",
+          "pt": "Harmonia Cool Jazz"
+        },
+        {
+          "ro": "Batida de Chitară",
+          "en": "Violão Batida",
+          "es": "Batida de Guitarra",
+          "pt": "Batida de Violão"
+        }
+      ],
+      "formula": {
+        "ro": "Samba + Cool Jazz = Bossa Nova",
+        "en": "Samba + Cool Jazz = Bossa Nova",
+        "es": "Samba + Cool Jazz = Bossa Nova",
+        "pt": "Samba + Cool Jazz = Bossa Nova"
+      }
+    },
+    "beatPattern": {
+      "steps": 4,
+      "label": "1 - [and] - 2 - [and]",
+      "accents": [1, 3],
+      "pauseBeats": [2]
+    },
+    "rhythmicFeel": {
+      "ro": "Sincopă subtilă și șoptită, în care degetul mare al chitaristului imită toba surdo, iar acordurile plutesc înaintea timpului.",
+      "en": "Whispered, understated syncopation where the guitarist's thumb emulates a samba surdo while extended jazz chords anticipate the beat.",
+      "es": "Síncopa sutil y susurrada donde el pulgar del guitarrista imita al surdo de samba mientras los acordes jazzísticos se anticipan al pulso.",
+      "pt": "Síncopa sutil e intimista em que o polegar do violonista emula o surdo do samba enquanto acordes sofisticados antecipam o tempo."
+    },
+    "culturalContext": {
+      "ro": "Apărută în apartamentele din Copacabana și Ipanema la finalul anilor '50, bossa nova a condensat întreaga școală de percuție a sambei pe o singură chitară clasică.",
+      "en": "Emerging from Copacabana and Ipanema apartments in the late 1950s, bossa nova distilled an entire samba percussion section onto a single nylon-string guitar.",
+      "es": "Nacida en apartamentos de Copacabana e Ipanema a fines de los 50, la bossa nova destiló toda una batería de samba en una sola guitarra clásica.",
+      "pt": "Nascida em apartamentos de Copacabana e Ipanema no fim dos anos 50, a bossa nova condensou toda a batucada do samba em um único violão."
+    },
+    "instruments": [
+      {
+        "id": "nylon_guitar",
+        "name": {
+          "ro": "Chitară Clasică (Violão)",
+          "en": "Nylon-String Guitar",
+          "es": "Guitarra Clásica",
+          "pt": "Violão"
+        },
+        "role": {
+          "ro": "Îmbină basul binar al sambei (degetul mare) cu acorduri sincopate de septimă și nonă.",
+          "en": "Combines a steady thumb bass pulse with syncopated ninth and thirteenth chord voicings.",
+          "es": "Combina el bajo constante del pulgar con acordes sincopados de séptima y novena.",
+          "pt": "Une o baixo firme do polegar a acordes sincopados com sétimas e nonas."
+        },
+        "isCore": true
+      },
+      {
+        "id": "brushes",
+        "name": {
+          "ro": "Tobe cu Mături (Vassourinhas)",
+          "en": "Brushed Snare & Rim",
+          "es": "Batería con Escobillas",
+          "pt": "Bateria com Vassourinhas"
+        },
+        "role": {
+          "ro": "Bate un tipar de clave braziliană pe ramă (aro) cu o delicatețe aerisită.",
+          "en": "Traces a feather-light samba rim-click pattern with delicate snare brushes.",
+          "es": "Traza un patrón de samba sutil en el aro y la caja con escobillas.",
+          "pt": "Desenha uma levada leve de samba no aro e na caixa com vassourinhas."
+        },
+        "isCore": true
+      },
+      {
+        "id": "upright_bass",
+        "name": {
+          "ro": "Contrabas",
+          "en": "Upright Bass",
+          "es": "Contrabajo",
+          "pt": "Contrabaixo"
+        },
+        "role": {
+          "ro": "Întărește pulsația calmă de 2/4 în registrul grav fără a încărca spațiul.",
+          "en": "Grounds the relaxed 2/4 heartbeat with warm, minimalist root-fifth motion.",
+          "es": "Sostiene el latido sereno de 2/4 en el registro grave sin recargar el espacio.",
+          "pt": "Sustenta a pulsação serena em 2/4 no registro grave com leveza."
+        },
+        "isCore": false
+      }
+    ],
+    "featuredArtistIds": ["joao_gilberto"]
+  },
+  {
+    "id": "reggaeton",
+    "name": {
+      "ro": "Reggaeton",
+      "en": "Reggaeton",
+      "es": "Reguetón",
+      "pt": "Reggaeton"
+    },
+    "region": "caribbean",
+    "regionLabel": {
+      "ro": "Caraibe",
+      "en": "Caribbean",
+      "es": "Caribe",
+      "pt": "Caribe"
+    },
+    "originCountry": {
+      "ro": "Puerto Rico / Panama",
+      "en": "Puerto Rico / Panama",
+      "es": "Puerto Rico / Panamá",
+      "pt": "Porto Rico / Panamá"
+    },
+    "originCity": "San Juan",
+    "coordinates": {
+      "lat": 18.47,
+      "lng": -66.11
+    },
+    "originDecade": 1990,
+    "eraSpan": "1990s–present",
+    "bpmMin": 86,
+    "bpmMax": 104,
+    "bpmDefault": 95,
+    "timeSignature": "4/4",
+    "rhythmicDna": {
+      "ingredients": [
+        {
+          "ro": "Dancehall Dem Bow",
+          "en": "Jamaican Dancehall",
+          "es": "Dancehall Jamaicano",
+          "pt": "Dancehall Jamaicano"
+        },
+        {
+          "ro": "Hip-Hop",
+          "en": "Hip-Hop Cadence",
+          "es": "Cadencia Hip-Hop",
+          "pt": "Cadência Hip-Hop"
+        },
+        {
+          "ro": "Bomba și Plena",
+          "en": "Puerto Rican Bomba",
+          "es": "Bomba y Plena",
+          "pt": "Bomba e Plena"
+        }
+      ],
+      "formula": {
+        "ro": "Dancehall Dem Bow + Hip-Hop + Bomba = Reggaeton",
+        "en": "Dancehall Dem Bow + Hip-Hop + Bomba = Reggaeton",
+        "es": "Dancehall Dem Bow + Hip-Hop + Bomba = Reguetón",
+        "pt": "Dancehall Dem Bow + Hip-Hop + Bomba = Reggaeton"
+      }
+    },
+    "beatPattern": {
+      "steps": 8,
+      "label": "1 [.] . [a] 2 [.] & [.] (Dembow 3+3+2)",
+      "accents": [1, 4, 5, 7],
+      "pauseBeats": []
+    },
+    "rhythmicFeel": {
+      "ro": "Tiparul „dembow” (3+3+2) îmbină toba mare pe fiecare timp cu o lovitură de premier sincopată, creând un balans gravitațional imediat recunoscut.",
+      "en": "The iconic 3+3+2 dembow groove locks a four-on-the-floor kick against a sharp, off-grid snare snap.",
+      "es": "El patrón dembow (3+3+2) cruza un bombo constante a negras con un golpe sincopado de caja inconfundible.",
+      "pt": "O padrão dembow (3+3+2) cruza um bumbo constante nos tempos fortes com uma caixa sincopada inconfundível."
+    },
+    "culturalContext": {
+      "ro": "Evoluat din reggae-ul în spaniolă din Panama și scena underground din San Juan a anilor '90, reggaetonul a transformat ritmul dembow într-un limbaj pop planetar.",
+      "en": "Evolving from Panamanian reggae en español and 1990s San Juan underground tapes, reggaeton turned the dembow rhythm into a global pop force.",
+      "es": "Nacido del reggae en español panameño y los casetes underground de San Juan en los 90, el reguetón convirtió el dembow en fuerza pop global.",
+      "pt": "Nascido do reggae em espanhol do Panamá e da cena underground de San Juan nos anos 90, o reggaeton transformou o dembow em potência pop global."
+    },
+    "instruments": [
+      {
+        "id": "dembow_kick",
+        "name": {
+          "ro": "Tobă Mare (Kick Dembow)",
+          "en": "Dembow Kick",
+          "es": "Bombo Dembow",
+          "pt": "Bumbo Dembow"
+        },
+        "role": {
+          "ro": "Bate ferm pe fiecare pătrime, furnizând greutatea constantă a ritmului.",
+          "en": "Strikes solidly on every quarter note, providing the relentless physical pulse.",
+          "es": "Golpea con firmeza en cada negra, sosteniendo el peso constante del ritmo.",
+          "pt": "Marca firmemente cada semínima, garantindo o peso constante do ritmo."
+        },
+        "isCore": true
+      },
+      {
+        "id": "dembow_snare",
+        "name": {
+          "ro": "Premier Sincopat (Snare 3+3+2)",
+          "en": "Syncopated Dembow Snare",
+          "es": "Caja Sincopada (3+3+2)",
+          "pt": "Caixa Sincopada (3+3+2)"
+        },
+        "role": {
+          "ro": "Plasează loviturile pe subdiviziunile 4 și 7 (din 8), generând tensiunea tresillo.",
+          "en": "Hits the asymmetric tresillo subdivisions against the steady kick to create the dembow bounce.",
+          "es": "Coloca los golpes sobre la subdivisión tresillo frente al bombo recto.",
+          "pt": "Posiciona os ataques na subdivisão tresillo em contraste com o bumbo reto."
+        },
+        "isCore": true
+      },
+      {
+        "id": "synth_bass",
+        "name": {
+          "ro": "Sub-bas Sintetic",
+          "en": "Sub-Synth Bass",
+          "es": "Bajo Sintético",
+          "pt": "Subgrave Sintético"
+        },
+        "role": {
+          "ro": "Întărește accentele dembow prin note grave scurte și melodii minimale.",
+          "en": "Reinforces the dembow accents with deep sub-frequency stabs.",
+          "es": "Refuerza los acentos del dembow con líneas graves profundas y minimalistas.",
+          "pt": "Reforça os acentos do dembow com linhas graves profundas e diretas."
+        },
+        "isCore": false
+      }
+    ],
+    "featuredArtistIds": ["tego_calderon"]
+  },
+  {
+    "id": "tango",
+    "name": {
+      "ro": "Tango",
+      "en": "Tango",
+      "es": "Tango",
+      "pt": "Tango"
+    },
+    "region": "rio_de_la_plata",
+    "regionLabel": {
+      "ro": "Río de la Plata",
+      "en": "Río de la Plata",
+      "es": "Río de la Plata",
+      "pt": "Rio da Prata"
+    },
+    "originCountry": {
+      "ro": "Argentina / Uruguay",
+      "en": "Argentina / Uruguay",
+      "es": "Argentina / Uruguay",
+      "pt": "Argentina / Uruguai"
+    },
+    "originCity": "Buenos Aires / Montevideo",
+    "coordinates": {
+      "lat": -34.60,
+      "lng": -58.38
+    },
+    "originDecade": 1880,
+    "eraSpan": "1880s–present",
+    "bpmMin": 108,
+    "bpmMax": 136,
+    "bpmDefault": 120,
+    "timeSignature": "4/4",
+    "rhythmicDna": {
+      "ingredients": [
+        {
+          "ro": "Milonga și Candombe",
+          "en": "Milonga & Candombe",
+          "es": "Milonga y Candombe",
+          "pt": "Milonga e Candombe"
+        },
+        {
+          "ro": "Habanera",
+          "en": "Cuban Habanera",
+          "es": "Habanera",
+          "pt": "Habanera"
+        },
+        {
+          "ro": "Polifonie Europeană",
+          "en": "European Chamber Harmony",
+          "es": "Armonía de Cámara Europea",
+          "pt": "Harmonia de Câmara Europeia"
+        }
+      ],
+      "formula": {
+        "ro": "Milonga + Habanera + Bandoneón = Tango",
+        "en": "Milonga + Habanera + Bandoneón = Tango",
+        "es": "Milonga + Habanera + Bandoneón = Tango",
+        "pt": "Milonga + Habanera + Bandoneón = Tango"
+      }
+    },
+    "beatPattern": {
+      "steps": 4,
+      "label": "1 - 2 - 3 - 4 (Marcato en 4)",
+      "accents": [1, 3],
+      "pauseBeats": []
+    },
+    "rhythmicFeel": {
+      "ro": "Mers dramatic „marcato” pe patru timpi cu suspensii expresive, accente tăioase de bandoneón și linii grave de contrabas.",
+      "en": "Dramatic four-beat marcato drive punctuated by rubato phrasing, razor-sharp bandoneón bellows, and bowed contrabass.",
+      "es": "Pulso dramático en marcato de cuatro tiempos con rubatos expresivos, fuelle cortante de bandoneón y arrastre de contrabajo.",
+      "pt": "Pulso dramático em marcato de quatro tempos com rubatos expressivos, fole cortante de bandoneón e contrabaixo."
+    },
+    "culturalContext": {
+      "ro": "Născut în porturile și cartierele muncitorești din Buenos Aires și Montevideo la sfârșitul secolului al XIX-lea, tangoul a transformat melancolia imigrației într-o artă orchestrală rafinată.",
+      "en": "Born in the port tenements of Buenos Aires and Montevideo in the 1880s, tango distilled working-class longing and Afro-Rioplatense syncopation into chamber-level drama.",
+      "es": "Nacido en los barrios portuarios de Buenos Aires y Montevideo a fines del siglo XIX, el tango transformó la nostalgia inmigrante en drama orquestal.",
+      "pt": "Nascido nos bairros portuários de Buenos Aires e Montevidéu no fim do século XIX, o tango transformou a nostalgia imigrante em drama orquestral."
+    },
+    "instruments": [
+      {
+        "id": "bandoneon",
+        "name": {
+          "ro": "Bandoneón",
+          "en": "Bandoneón",
+          "es": "Bandoneón",
+          "pt": "Bandoneón"
+        },
+        "role": {
+          "ro": "Vocea respiratorie a tangoului, capabilă atât de atacuri staccato, cât și de fraze melancolice legato.",
+          "en": "The breathing soul of tango, shifting instantaneously from percussive staccato stabs to weeping legato lines.",
+          "es": "La voz respiratoria del tango, capaz de pasar del staccato percusivo al fraseo melancólico.",
+          "pt": "A voz respiratória do tango, alternando entre ataques staccato percussivos e frases líricas."
+        },
+        "isCore": true
+      },
+      {
+        "id": "upright_bass",
+        "name": {
+          "ro": "Contrabas",
+          "en": "Contrabass",
+          "es": "Contrabajo",
+          "pt": "Contrabaixo"
+        },
+        "role": {
+          "ro": "Execută marcato-ul grav și glissando-ul caracteristic („arrastre”) înaintea timpului 1.",
+          "en": "Anchors the marcato pulse and delivers the signature 'arrastre' slide into beat one.",
+          "es": "Sostiene el marcato grave y ejecuta el arrastre característico hacia el primer tiempo.",
+          "pt": "Sustenta o marcato grave e executa o arrasto característico antes do primeiro tempo."
+        },
+        "isCore": true
+      },
+      {
+        "id": "piano_montuno",
+        "name": {
+          "ro": "Pian",
+          "en": "Tango Piano",
+          "es": "Piano",
+          "pt": "Piano"
+        },
+        "role": {
+          "ro": "Articulează accentele ritmice sincopate (3-3-2) și susține structura armonică.",
+          "en": "Drives crisp 3-3-2 rhythmic accents and dramatic harmonic punctuation.",
+          "es": "Articula acentos rítmicos sincopados (3-3-2) y sostiene el armazón armónico.",
+          "pt": "Articula acentos rítmicos sincopados (3-3-2) e sustenta a estrutura harmônica."
+        },
+        "isCore": false
+      }
+    ],
+    "featuredArtistIds": ["carlos_gardel", "astor_piazzolla"]
+  },
+  {
+    "id": "corridos_tumbados",
+    "name": {
+      "ro": "Corridos Tumbados",
+      "en": "Corridos Tumbados",
+      "es": "Corridos Tumbados",
+      "pt": "Corridos Tumbados"
+    },
+    "region": "mexico",
+    "regionLabel": {
+      "ro": "Mexic",
+      "en": "Mexico",
+      "es": "México",
+      "pt": "México"
+    },
+    "originCountry": {
+      "ro": "Mexic",
+      "en": "Mexico",
+      "es": "México",
+      "pt": "México"
+    },
+    "originCity": "Hermosillo / Culiacán",
+    "coordinates": {
+      "lat": 24.81,
+      "lng": -107.39
+    },
+    "originDecade": 2010,
+    "eraSpan": "2010s–present",
+    "bpmMin": 80,
+    "bpmMax": 132,
+    "bpmDefault": 108,
+    "timeSignature": "3/4",
+    "rhythmicDna": {
+      "ingredients": [
+        {
+          "ro": "Sierreño / Corrido Clasic",
+          "en": "Sierreño & Corrido",
+          "es": "Sierreño y Corrido",
+          "pt": "Sierreño e Corrido"
+        },
+        {
+          "ro": "Trap / Hip-Hop",
+          "en": "Trap Cadence",
+          "es": "Cadencia Trap",
+          "pt": "Cadência Trap"
+        },
+        {
+          "ro": "Alămuri Banda",
+          "en": "Banda Brass",
+          "es": "Metales de Banda",
+          "pt": "Metais de Banda"
+        }
+      ],
+      "formula": {
+        "ro": "Sierreño + Trap + Tololoche = Corridos Tumbados",
+        "en": "Sierreño + Trap + Tololoche = Corridos Tumbados",
+        "es": "Sierreño + Trap + Tololoche = Corridos Tumbados",
+        "pt": "Sierreño + Trap + Tololoche = Corridos Tumbados"
+      }
+    },
+    "beatPattern": {
+      "steps": 6,
+      "label": "1 - [2] - 3 - 4 - [5] - 6 (Vals 3/4 & 6/8)",
+      "accents": [1, 3, 5],
+      "pauseBeats": [2]
+    },
+    "rhythmicFeel": {
+      "ro": "Balans ternar (3/4 și 6/8) unde basul acustic tololoche și virtuozitatea pe requinto cu 12 corzi întâlnesc frazarea relaxată de trap.",
+      "en": "Acoustic 3/4 and 6/8 waltz-corrido swing pairing rapid twelve-string requinto runs and slapped tololoche bass with laid-back trap phrasing.",
+      "es": "Vaivén ternario en 3/4 y 6/8 donde el chicoteo del tololoche y el requinto de doce cuerdas se cruzan con el fraseo trap.",
+      "pt": "Balanço ternário em 3/4 e 6/8 onde o contrabaixo tololoche e o requinto de doze cordas encontram o fraseado trap."
+    },
+    "culturalContext": {
+      "ro": "Apărute la sfârșitul anilor 2010 între nordul Mexicului și diaspora din California, corridos tumbados au reactualizat balada narativă mexicană fără percuție electronică, mizând pe instrumente acustice.",
+      "en": "Emerging in the late 2010s between northern Mexico and California, corridos tumbados reinvented the Mexican narrative ballad by fusing urban swagger with purely acoustic sierreño strings.",
+      "es": "Surgidos a fines de los 2010 entre el norte de México y California, los corridos tumbados renovaron la balada mexicana con estética urbana e instrumentación acústica.",
+      "pt": "Surgidos no fim dos anos 2010 entre o norte do México e a Califórnia, os corridos tumbados reinventaram a balada mexicana com estética urbana e cordas acústicas."
+    },
+    "instruments": [
+      {
+        "id": "requinto",
+        "name": {
+          "ro": "Requinto (12 Corzi)",
+          "en": "12-String Requinto",
+          "es": "Requinto Docerola",
+          "pt": "Requinto de 12 Cordas"
+        },
+        "role": {
+          "ro": "Execută pasaje melodice rapide, ornamente și riff-uri introductive strălucitoare.",
+          "en": "Plays agile, double-coursed melodic runs and shimmering intro hooks.",
+          "es": "Interpreta escalas ágiles y adornos brillantes con sus doce cuerdas.",
+          "pt": "Executa escalas rápidas e ornamentos brilhantes em doze cordas."
+        },
+        "isCore": true
+      },
+      {
+        "id": "tololoche",
+        "name": {
+          "ro": "Tololoche",
+          "en": "Tololoche Bass",
+          "es": "Tololoche",
+          "pt": "Tololoche"
+        },
+        "role": {
+          "ro": "Contrabas acustic ciupit și lovit percussiv („chicoteo”) pe primul și al treilea timp.",
+          "en": "Acoustic upright bass plucked and percussively slapped ('chicoteo') to drive the 3/4 bounce.",
+          "es": "Contrabajo acústico pulsado y chicoteado que impulsa el ritmo ternario.",
+          "pt": "Contrabaixo acústico tocado com estalo percussivo que conduz o pulso ternário."
+        },
+        "isCore": true
+      },
+      {
+        "id": "accordion",
+        "name": {
+          "ro": "Trombon / Charcheta",
+          "en": "Trombone / Charcheta",
+          "es": "Trombón / Charcheta",
+          "pt": "Trombone / Charcheta"
+        },
+        "role": {
+          "ro": "Adaugă răspunsuri grave de suflători inspirate din tradiția banda sinaloense.",
+          "en": "Delivers punchy brass counter-lines rooted in Sinaloa's banda tradition.",
+          "es": "Aporta respuestas contundentes de alientos propias de la banda sinaloense.",
+          "pt": "Acrescenta respostas graves de sopros herdadas da banda sinaloense."
+        },
+        "isCore": false
+      }
+    ],
+    "featuredArtistIds": ["natanael_cano", "peso_pluma"]
+  },
+  {
+    "id": "nuevo_flamenco",
+    "name": {
+      "ro": "Nuevo Flamenco",
+      "en": "Nuevo Flamenco",
+      "es": "Nuevo Flamenco",
+      "pt": "Nuevo Flamenco"
+    },
+    "region": "spain",
+    "regionLabel": {
+      "ro": "Spania",
+      "en": "Spain",
+      "es": "España",
+      "pt": "Espanha"
+    },
+    "originCountry": {
+      "ro": "Spania",
+      "en": "Spain",
+      "es": "España",
+      "pt": "Espanha"
+    },
+    "originCity": "Andalucía / Madrid",
+    "coordinates": {
+      "lat": 37.39,
+      "lng": -5.98
+    },
+    "originDecade": 1970,
+    "eraSpan": "1970s–2010s",
+    "bpmMin": 95,
+    "bpmMax": 148,
+    "bpmDefault": 116,
+    "timeSignature": "4/4",
+    "rhythmicDna": {
+      "ingredients": [
+        {
+          "ro": "Compás Andaluz",
+          "en": "Andalusian Compás",
+          "es": "Compás Andaluz",
+          "pt": "Compás Andaluz"
+        },
+        {
+          "ro": "Cajón Afro-Peruvian",
+          "en": "Afro-Peruvian Cajón",
+          "es": "Cajón Afroperuano",
+          "pt": "Cajón Afro-Peruano"
+        },
+        {
+          "ro": "Jazz și Pop Urban",
+          "en": "Jazz & Urban Pop",
+          "es": "Jazz y Pop Urbano",
+          "pt": "Jazz e Pop Urbano"
+        }
+      ],
+      "formula": {
+        "ro": "Chitară Flamenco + Cajón + Palmas = Nuevo Flamenco",
+        "en": "Flamenco Guitar + Cajón + Palmas = Nuevo Flamenco",
+        "es": "Guitarra Flamenca + Cajón + Palmas = Nuevo Flamenco",
+        "pt": "Violão Flamenco + Cajón + Palmas = Nuevo Flamenco"
+      }
+    },
+    "beatPattern": {
+      "steps": 8,
+      "label": "1 - 2 - [3] - 4 - 5 - [6] - 7 - 8 (Tangos / Rumba)",
+      "accents": [1, 4, 5, 7],
+      "pauseBeats": [3, 6]
+    },
+    "rhythmicFeel": {
+      "ro": "Fuziune între compás-ul andaluz, bătăile syncopate de palmas și cutia de rezonanță a cajón-ului adus din Peru de Paco de Lucía.",
+      "en": "Interlocking Andalusian compás driven by crisp handclaps (palmas), wooden cajón bass-slap grooves, and virtuosic rasgueado guitar.",
+      "es": "Compás andaluz en diálogo con palmas sincopadas, el golpe seco del cajón peruano y el rasgueo virtuoso de la guitarra.",
+      "pt": "Compás andaluz em diálogo com palmas sincopadas, a batida seca do cajón e o rasgueado virtuoso da guitarra flamenca."
+    },
+    "culturalContext": {
+      "ro": "Inaugurat în anii '70 de Paco de Lucía și Camarón de la Isla prin integrarea cajón-ului peruvian și a jazzului, nuevo flamenco a cunoscut o nouă renaștere globală în anii 2010.",
+      "en": "Pioneered in the 1970s by Paco de Lucía and Camarón de la Isla—who adopted the Peruvian cajón and jazz harmony—nuevo flamenco surged again in the 2010s through avant-garde pop.",
+      "es": "Inaugurado en los 70 por Paco de Lucía y Camarón al incorporar el cajón peruano y el jazz, el nuevo flamenco vivió un nuevo auge global en los 2010.",
+      "pt": "Inaugurado nos anos 70 por Paco de Lucía e Camarón ao incorporar o cajón peruano e o jazz, o nuevo flamenco ganhou nova onda global nos anos 2010."
+    },
+    "instruments": [
+      {
+        "id": "cajon",
+        "name": {
+          "ro": "Cajón Flamenco",
+          "en": "Cajón",
+          "es": "Cajón",
+          "pt": "Cajón"
+        },
+        "role": {
+          "ro": "Cutie de lemn percutată care separă lovitura gravă centrală de pocnetul metalic al marginii.",
+          "en": "Wooden box drum separating deep central bass thumps from crisp upper-edge snare slaps.",
+          "es": "Caja de madera que distingue el grave central del chasquido agudo en el borde.",
+          "pt": "Caixa percussiva de madeira que alterna grave central e estalo agudo na borda."
+        },
+        "isCore": true
+      },
+      {
+        "id": "palmas",
+        "name": {
+          "ro": "Palmas (Aplauze Ritmice)",
+          "en": "Palmas",
+          "es": "Palmas",
+          "pt": "Palmas"
+        },
+        "role": {
+          "ro": "Aplauze sincronizate (secas sau sordas) ce marchează contratimpii compás-ului.",
+          "en": "Interlocking rhythmic handclaps accenting the off-beats and phrase turnarounds.",
+          "es": "Palmas secas o sordas que marcan los acentos y contratiempos del compás.",
+          "pt": "Palmas secas ou abafadas que acentuam os contratempos do compás."
+        },
+        "isCore": true
+      },
+      {
+        "id": "nylon_guitar",
+        "name": {
+          "ro": "Chitară Flamenco",
+          "en": "Flamenco Guitar",
+          "es": "Guitarra Flamenca",
+          "pt": "Guitarra Flamenca"
+        },
+        "role": {
+          "ro": "Combină tehnici de rasgueado percutiv cu picado rapid și armonii modale frigiâne.",
+          "en": "Blends percussive rasgueado strums with rapid picado lines and Phrygian harmonies.",
+          "es": "Combina rasgueos percusivos con picados veloces y armonías modales.",
+          "pt": "Combina rasgueados percussivos com picados ágeis e harmonias modais."
+        },
+        "isCore": true
+      }
+    ],
+    "featuredArtistIds": ["paco_de_lucia", "rosalia"]
+  }
+]
