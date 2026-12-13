@@ -22,7 +22,7 @@ void main() {
         .map((e) => Subgenre.fromJson(e as Map<String, dynamic>))
         .toList();
 
-    expect(subgenres.length, 10);
+    expect(subgenres.length, 35);
     expect(
       subgenres.map((s) => s.id).toSet(),
       equals({
@@ -36,6 +36,31 @@ void main() {
         'tango',
         'corridos_tumbados',
         'nuevo_flamenco',
+        'son_cubano',
+        'samba',
+        'funk_carioca',
+        'mariachi_ranchera',
+        'vallenato',
+        'latin_trap',
+        'bolero',
+        'mambo_cha_cha_cha',
+        'mpb',
+        'forro',
+        'flamenco_puro',
+        'nueva_cancion',
+        'champeta',
+        'cumbia_villera',
+        'banda_sinaloense',
+        'rumba_catalana',
+        'urban_latino',
+        'dembow',
+        'timba',
+        'bomba_plena',
+        'cumbia_peruana',
+        'currulao',
+        'pagode',
+        'axe',
+        'chacarera_zamba',
       }),
     );
     expect(
