@@ -83,10 +83,41 @@ class ArtistsScreen extends StatelessWidget {
 
         final masterList = ListView.separated(
           padding: const EdgeInsets.all(16),
-          itemCount: catalog.artists.length,
+          itemCount: catalog.artists.length + 1,
           separatorBuilder: (_, _) => const SizedBox(height: 12),
           itemBuilder: (context, index) {
-            final artist = catalog.artists[index];
+            if (index == 0) {
+              final theme = Theme.of(context);
+              return Container(
+                padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+                decoration: BoxDecoration(
+                  color: theme.colorScheme.surfaceContainerHighest.withValues(alpha: 0.45),
+                  borderRadius: BorderRadius.circular(10),
+                  border: Border.all(
+                    color: (theme.dividerTheme.color ?? Colors.grey).withValues(alpha: 0.5),
+                  ),
+                ),
+                child: Row(
+                  children: [
+                    Icon(
+                      Icons.info_outline,
+                      size: 16,
+                      color: theme.colorScheme.primary,
+                    ),
+                    const SizedBox(width: 8),
+                    Expanded(
+                      child: Text(
+                        l10n.artistsYearsNote,
+                        style: theme.textTheme.bodySmall?.copyWith(
+                          color: theme.colorScheme.onSurfaceVariant,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              );
+            }
+            final artist = catalog.artists[index - 1];
             final isSelected = !isCompact && selectedArtist?.id == artist.id;
             return _ArtistListTileCard(
               artist: artist,

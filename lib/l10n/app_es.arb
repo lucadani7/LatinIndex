@@ -53,5 +53,6 @@
   "languageLabel": "Idioma",
   "toggleThemeTooltip": "Cambiar Papel de Archivo / Carbón Cálido",
   "testBothRhythms": "Probar Ambos Ritmos",
-  "stopRhythm": "Detener Ritmo"
+  "stopRhythm": "Detener Ritmo",
+  "artistsYearsNote": "Los años indican el debut musical (y el año de fallecimiento, si corresponde), no el nacimiento."
 }

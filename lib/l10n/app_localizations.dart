@@ -5,10 +5,18 @@ import 'package:flutter/widgets.dart';
 import 'package:material_ui/material_ui.dart' show GlobalMaterialLocalizations;
 import 'package:intl/intl.dart' as intl;
 
+import 'app_localizations_de.dart';
 import 'app_localizations_en.dart';
 import 'app_localizations_es.dart';
+import 'app_localizations_fr.dart';
+import 'app_localizations_hu.dart';
+import 'app_localizations_it.dart';
+import 'app_localizations_nb.dart';
 import 'app_localizations_pt.dart';
 import 'app_localizations_ro.dart';
+import 'app_localizations_ru.dart';
+import 'app_localizations_tr.dart';
+import 'app_localizations_uk.dart';
 
 // ignore_for_file: type=lint
 
@@ -93,10 +101,18 @@ abstract class AppLocalizations {
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[
+    Locale('de'),
     Locale('en'),
     Locale('es'),
+    Locale('fr'),
+    Locale('hu'),
+    Locale('it'),
+    Locale('nb'),
     Locale('pt'),
     Locale('ro'),
+    Locale('ru'),
+    Locale('tr'),
+    Locale('uk'),
   ];
 
   /// No description provided for @appTitle.
@@ -422,6 +438,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Stop Rhythm'**
   String get stopRhythm;
+
+  /// No description provided for @artistsYearsNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Years indicate career debut (and year of passing, where applicable), not birth year.'**
+  String get artistsYearsNote;
 }
 
 class _AppLocalizationsDelegate
@@ -434,8 +456,20 @@ class _AppLocalizationsDelegate
   }
 
   @override
-  bool isSupported(Locale locale) =>
-      <String>['en', 'es', 'pt', 'ro'].contains(locale.languageCode);
+  bool isSupported(Locale locale) => <String>[
+    'de',
+    'en',
+    'es',
+    'fr',
+    'hu',
+    'it',
+    'nb',
+    'pt',
+    'ro',
+    'ru',
+    'tr',
+    'uk',
+  ].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
@@ -444,14 +478,30 @@ class _AppLocalizationsDelegate
 AppLocalizations lookupAppLocalizations(Locale locale) {
   // Lookup logic when only language code is specified.
   switch (locale.languageCode) {
+    case 'de':
+      return AppLocalizationsDe();
     case 'en':
       return AppLocalizationsEn();
     case 'es':
       return AppLocalizationsEs();
+    case 'fr':
+      return AppLocalizationsFr();
+    case 'hu':
+      return AppLocalizationsHu();
+    case 'it':
+      return AppLocalizationsIt();
+    case 'nb':
+      return AppLocalizationsNb();
     case 'pt':
       return AppLocalizationsPt();
     case 'ro':
       return AppLocalizationsRo();
+    case 'ru':
+      return AppLocalizationsRu();
+    case 'tr':
+      return AppLocalizationsTr();
+    case 'uk':
+      return AppLocalizationsUk();
   }
 
   throw FlutterError(

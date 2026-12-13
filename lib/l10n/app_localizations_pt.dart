@@ -174,4 +174,8 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get stopRhythm => 'Parar Ritmo';
+
+  @override
+  String get artistsYearsNote =>
+      'Os anos indicam a estreia musical (e o ano de falecimento, quando aplicável), não o nascimento.';
 }

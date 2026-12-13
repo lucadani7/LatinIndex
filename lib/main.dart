@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import 'l10n/app_localizations.dart';
 import 'services/audio_preview_controller.dart';
@@ -31,6 +32,9 @@ class LatinIndexApp extends StatefulWidget {
 }
 
 class _LatinIndexAppState extends State<LatinIndexApp> {
+  static const _prefsLocaleKey = 'latinindex_locale';
+  static const _prefsThemeKey = 'latinindex_theme_mode';
+
   late final CatalogRepository _repository;
   late final AudioPreviewController _audioController;
   late final RhythmEngineController _rhythmEngine;
@@ -59,6 +63,56 @@ class _LatinIndexAppState extends State<LatinIndexApp> {
     };
 
     _catalogFuture = _repository.loadCatalog();
+    unawaited(_restorePreferences());
+  }
+
+  Future<void> _restorePreferences() async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      final savedCode = prefs.getString(_prefsLocaleKey);
+      final savedTheme = prefs.getString(_prefsThemeKey);
+
+      Locale? nextLocale;
+      if (savedCode != null &&
+          AppLocalizations.supportedLocales
+              .any((l) => l.languageCode == savedCode)) {
+        nextLocale = Locale(savedCode);
+      }
+
+      ThemeMode? nextTheme;
+      if (savedTheme == 'dark') {
+        nextTheme = ThemeMode.dark;
+      } else if (savedTheme == 'light') {
+        nextTheme = ThemeMode.light;
+      }
+
+      if (!mounted) return;
+      if (nextLocale != null || nextTheme != null) {
+        setState(() {
+          if (nextLocale != null) _locale = nextLocale;
+          if (nextTheme != null) _themeMode = nextTheme;
+        });
+      }
+    } catch (_) {
+      // Fallback sigur la valorile implicite dacă stocarea nu este disponibilă.
+    }
+  }
+
+  Future<void> _persistLocale(Locale locale) async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setString(_prefsLocaleKey, locale.languageCode);
+    } catch (_) {}
+  }
+
+  Future<void> _persistTheme(ThemeMode mode) async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setString(
+        _prefsThemeKey,
+        mode == ThemeMode.dark ? 'dark' : 'light',
+      );
+    } catch (_) {}
   }
 
   @override
@@ -72,11 +126,16 @@ class _LatinIndexAppState extends State<LatinIndexApp> {
     super.dispose();
   }
 
+  void _handleLocaleChanged(Locale newLocale) {
+    setState(() => _locale = newLocale);
+    unawaited(_persistLocale(newLocale));
+  }
+
   void _toggleTheme() {
-    setState(() {
-      _themeMode =
-          _themeMode == ThemeMode.light ? ThemeMode.dark : ThemeMode.light;
-    });
+    final next =
+        _themeMode == ThemeMode.light ? ThemeMode.dark : ThemeMode.light;
+    setState(() => _themeMode = next);
+    unawaited(_persistTheme(next));
   }
 
   @override
@@ -116,7 +175,7 @@ class _LatinIndexAppState extends State<LatinIndexApp> {
             audioController: _audioController,
             rhythmEngine: _rhythmEngine,
             currentLocale: _locale,
-            onLocaleChanged: (newLocale) => setState(() => _locale = newLocale),
+            onLocaleChanged: _handleLocaleChanged,
             themeMode: _themeMode,
             onToggleTheme: _toggleTheme,
           );

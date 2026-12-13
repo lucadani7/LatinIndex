@@ -7,21 +7,22 @@ import 'package:latinindex/models/localized_text.dart';
 import 'package:latinindex/models/subgenre.dart';
 
 void _expectAllLocalesNonEmpty(LocalizedText text, String context) {
-  expect(text.ro.trim(), isNotEmpty, reason: '$context missing ro');
-  expect(text.en.trim(), isNotEmpty, reason: '$context missing en');
-  expect(text.es.trim(), isNotEmpty, reason: '$context missing es');
-  expect(text.pt.trim(), isNotEmpty, reason: '$context missing pt');
+  const locales = ['ro', 'en', 'es', 'pt', 'fr', 'de', 'it', 'ru', 'uk', 'tr', 'hu', 'nb'];
+  for (final code in locales) {
+    expect(text.resolve(code).trim(), isNotEmpty, reason: '$context missing $code');
+    expect(text.translations[code]?.trim(), isNotEmpty, reason: '$context empty $code');
+  }
 }
 
 void main() {
-  test('subgenres.json parses 9 subgenres across all 6 regions with 4-language metadata', () {
+  test('subgenres.json parses 10 subgenres across all 6 regions with 4-language metadata', () {
     final raw = File('assets/data/subgenres.json').readAsStringSync();
     final decoded = jsonDecode(raw) as List<dynamic>;
     final subgenres = decoded
         .map((e) => Subgenre.fromJson(e as Map<String, dynamic>))
         .toList();
 
-    expect(subgenres.length, 9);
+    expect(subgenres.length, 10);
     expect(
       subgenres.map((s) => s.id).toSet(),
       equals({
@@ -30,6 +31,7 @@ void main() {
         'merengue',
         'cumbia',
         'bossa_nova',
+        'sertanejo',
         'reggaeton',
         'tango',
         'corridos_tumbados',
@@ -76,7 +78,7 @@ void main() {
         .map((e) => Artist.fromJson(e as Map<String, dynamic>))
         .toList();
 
-    expect(artists.length, 12);
+    expect(artists.length, 23);
     for (final artist in artists) {
       expect(artist.name.trim(), isNotEmpty);
       _expectAllLocalesNonEmpty(artist.originCountry, '${artist.id}.originCountry');

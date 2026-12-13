@@ -116,7 +116,7 @@ void main() {
       year: 1974,
       itunesSearchQuery: 'Celia Cruz Quimbara',
       externalQuery: 'Celia Cruz Quimbara',
-      note: LocalizedText(ro: 'n', en: 'n', es: 'n', pt: 'n'),
+      note: LocalizedText({'ro': 'n', 'en': 'n', 'es': 'n', 'pt': 'n'}),
     );
 
     await previewController.playOrToggleTrack(track, 'Celia Cruz');
@@ -125,5 +125,28 @@ void main() {
 
     previewController.dispose();
     rhythmEngine.dispose();
+  });
+
+  test('LocalizedText resolves all 12 languages and falls back to English', () {
+    const sample = LocalizedText({
+      'en': 'Caribbean',
+      'es': 'Caribe',
+      'pt': 'Caribe',
+      'ro': 'Caraibe',
+      'fr': 'Caraïbes',
+      'de': 'Karibik',
+      'it': 'Caraibi',
+      'ru': 'Карибы',
+      'uk': 'Кариби',
+      'tr': 'Karayipler',
+      'hu': 'Karib-térség',
+      'nb': 'Karibia',
+    });
+
+    expect(sample.resolve('fr'), 'Caraïbes');
+    expect(sample.resolve('DE'), 'Karibik');
+    expect(sample.resolve('uk'), 'Кариби');
+    expect(sample.resolve('nb'), 'Karibia');
+    expect(sample.resolve('ja'), 'Caribbean'); // fallback la EN
   });
 }

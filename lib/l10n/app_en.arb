@@ -53,5 +53,6 @@
   "languageLabel": "Language",
   "toggleThemeTooltip": "Switch Archival Paper / Warm Charcoal",
   "testBothRhythms": "Test Both Rhythms",
-  "stopRhythm": "Stop Rhythm"
+  "stopRhythm": "Stop Rhythm",
+  "artistsYearsNote": "Years indicate career debut (and year of passing, where applicable), not birth year."
 }

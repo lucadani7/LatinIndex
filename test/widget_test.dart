@@ -2,11 +2,24 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:latinindex/main.dart';
 import 'package:latinindex/services/catalog_repository.dart';
+import 'package:latinindex/theme/app_theme.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
-  setUpAll(() {
+  final binding = TestWidgetsFlutterBinding.ensureInitialized();
+
+  setUpAll(() async {
     GoogleFonts.config.allowRuntimeFetching = false;
+    await binding.runAsync(() async {
+      LatinIndexTheme.light();
+      LatinIndexTheme.dark();
+      await GoogleFonts.pendingFonts();
+    });
+  });
+
+  setUp(() {
+    SharedPreferences.setMockInitialValues({});
   });
 
   testWidgets('LatinIndex renders Atlas on mobile and navigates across tabs',
@@ -38,6 +51,9 @@ void main() {
     await tester.tap(find.text('Artists'));
     await tester.pumpAndSettle();
     expect(find.text('Celia Cruz'), findsOneWidget);
+
+    await tester.runAsync(() => GoogleFonts.pendingFonts());
+    await tester.pumpAndSettle();
   });
 
   testWidgets('LatinIndex uses extended NavigationRail on desktop and switches language',
@@ -60,10 +76,34 @@ void main() {
     // Switch language to Romanian via top bar switcher
     await tester.tap(find.text('EN'));
     await tester.pumpAndSettle();
-    await tester.tap(find.text('RO • Română'));
+    await tester.tap(find.text('Română'));
     await tester.pumpAndSettle();
 
     expect(find.text('Context Cultural'), findsOneWidget);
     expect(find.text('RO'), findsOneWidget);
+  });
+
+  testWidgets('LatinIndex restores persisted locale and dark theme on restart',
+      (WidgetTester tester) async {
+    SharedPreferences.setMockInitialValues({
+      'latinindex_locale': 'ro',
+      'latinindex_theme_mode': 'dark',
+    });
+
+    tester.view.physicalSize = const Size(1280, 800);
+    tester.view.devicePixelRatio = 1.0;
+    addTearDown(tester.view.resetPhysicalSize);
+
+    final repo = CatalogRepository();
+    await tester.runAsync(() => repo.loadCatalog());
+
+    await tester.pumpWidget(LatinIndexApp(repository: repo));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Context Cultural'), findsOneWidget);
+    expect(find.text('RO'), findsOneWidget);
+
+    final app = tester.widget<MaterialApp>(find.byType(MaterialApp));
+    expect(app.themeMode, ThemeMode.dark);
   });
 }

@@ -1,46 +1,42 @@
-/// Represents a localized string across the four supported app languages:
-/// Romanian (`ro`), English (`en`), Spanish (`es`), and Portuguese (`pt`).
+/// Represents a localized string across all 12 supported app languages:
+/// `en`, `es`, `pt`, `ro`, `fr`, `de`, `it`, `ru`, `uk`, `tr`, `hu`, and `nb`.
 class LocalizedText {
-  const LocalizedText({
-    required this.ro,
-    required this.en,
-    required this.es,
-    required this.pt,
-  });
+  const LocalizedText(this.translations);
 
-  final String ro;
-  final String en;
-  final String es;
-  final String pt;
+  final Map<String, String> translations;
+
+  String get ro => translations['ro'] ?? '';
+  String get en => translations['en'] ?? '';
+  String get es => translations['es'] ?? '';
+  String get pt => translations['pt'] ?? '';
+  String get fr => translations['fr'] ?? '';
+  String get de => translations['de'] ?? '';
+  String get it => translations['it'] ?? '';
+  String get ru => translations['ru'] ?? '';
+  String get uk => translations['uk'] ?? '';
+  String get tr => translations['tr'] ?? '';
+  String get hu => translations['hu'] ?? '';
+  String get nb => translations['nb'] ?? '';
 
   factory LocalizedText.fromJson(Map<String, dynamic> json) {
-    return LocalizedText(
-      ro: json['ro'] as String? ?? '',
-      en: json['en'] as String? ?? '',
-      es: json['es'] as String? ?? '',
-      pt: json['pt'] as String? ?? '',
-    );
+    final map = <String, String>{};
+    for (final entry in json.entries) {
+      if (entry.value is String) {
+        map[entry.key.toLowerCase()] = entry.value as String;
+      }
+    }
+    return LocalizedText(Map.unmodifiable(map));
   }
 
-  Map<String, dynamic> toJson() => {
-        'ro': ro,
-        'en': en,
-        'es': es,
-        'pt': pt,
-      };
+  Map<String, dynamic> toJson() => Map<String, dynamic>.from(translations);
 
   /// Returns the translation matching [languageCode], falling back to English.
   String resolve(String languageCode) {
-    switch (languageCode.toLowerCase()) {
-      case 'ro':
-        return ro.isNotEmpty ? ro : en;
-      case 'es':
-        return es.isNotEmpty ? es : en;
-      case 'pt':
-        return pt.isNotEmpty ? pt : en;
-      case 'en':
-      default:
-        return en;
+    final code = languageCode.toLowerCase();
+    final value = translations[code];
+    if (value != null && value.isNotEmpty) {
+      return value;
     }
+    return translations['en'] ?? '';
   }
 }

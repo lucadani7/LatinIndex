@@ -174,4 +174,8 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get stopRhythm => 'Oprește Ritmul';
+
+  @override
+  String get artistsYearsNote =>
+      'Anii indică debutul muzical (și anul decesului, unde este cazul), nu anul nașterii.';
 }

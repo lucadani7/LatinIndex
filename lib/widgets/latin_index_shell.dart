@@ -40,11 +40,19 @@ class LatinIndexShell extends StatefulWidget {
 }
 
 class _LatinIndexShellState extends State<LatinIndexShell> {
-  static const List<Locale> _supportedLocales = [
-    Locale('ro'),
-    Locale('en'),
-    Locale('es'),
-    Locale('pt'),
+  static const List<({String code, String nativeName})> _languageOptions = [
+    (code: 'en', nativeName: 'English'),
+    (code: 'es', nativeName: 'Español'),
+    (code: 'pt', nativeName: 'Português'),
+    (code: 'ro', nativeName: 'Română'),
+    (code: 'fr', nativeName: 'Français'),
+    (code: 'de', nativeName: 'Deutsch'),
+    (code: 'it', nativeName: 'Italiano'),
+    (code: 'ru', nativeName: 'Русский'),
+    (code: 'uk', nativeName: 'Українська'),
+    (code: 'tr', nativeName: 'Türkçe'),
+    (code: 'hu', nativeName: 'Magyar'),
+    (code: 'nb', nativeName: 'Norsk Bokmål'),
   ];
 
   int _tabIndex = 0;
@@ -76,18 +84,113 @@ class _LatinIndexShellState extends State<LatinIndexShell> {
     });
   }
 
-  String _localeDisplayLabel(String code) {
-    switch (code) {
-      case 'ro':
-        return 'RO • Română';
-      case 'es':
-        return 'ES • Español';
-      case 'pt':
-        return 'PT • Português';
-      case 'en':
-      default:
-        return 'EN • English';
-    }
+  void _showLanguagePicker(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final theme = Theme.of(context);
+    final currentCode = widget.currentLocale.languageCode;
+
+    showModalBottomSheet<void>(
+      context: context,
+      showDragHandle: true,
+      isScrollControlled: true,
+      constraints: const BoxConstraints(maxWidth: 520),
+      builder: (sheetContext) {
+        return SafeArea(
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 20),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Padding(
+                  padding: const EdgeInsets.only(left: 4, bottom: 12),
+                  child: Text(
+                    l10n.languageLabel,
+                    style: theme.textTheme.titleMedium?.copyWith(
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
+                ),
+                GridView.builder(
+                  shrinkWrap: true,
+                  physics: const NeverScrollableScrollPhysics(),
+                  itemCount: _languageOptions.length,
+                  gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+                    crossAxisCount: 2,
+                    mainAxisSpacing: 8,
+                    crossAxisSpacing: 8,
+                    childAspectRatio: 3.2,
+                  ),
+                  itemBuilder: (ctx, index) {
+                    final lang = _languageOptions[index];
+                    final isSelected = lang.code == currentCode;
+
+                    return InkWell(
+                      borderRadius: BorderRadius.circular(10),
+                      onTap: () {
+                        widget.onLocaleChanged(Locale(lang.code));
+                        Navigator.of(sheetContext).pop();
+                      },
+                      child: Container(
+                        padding: const EdgeInsets.symmetric(horizontal: 12),
+                        decoration: BoxDecoration(
+                          color: isSelected
+                              ? theme.colorScheme.primary.withValues(alpha: 0.14)
+                              : theme.colorScheme.surfaceContainerHighest
+                              .withValues(alpha: 0.45),
+                          borderRadius: BorderRadius.circular(10),
+                          border: Border.all(
+                            color: isSelected
+                                ? theme.colorScheme.primary
+                                : (theme.dividerTheme.color ?? Colors.grey)
+                                .withValues(alpha: 0.5),
+                            width: isSelected ? 1.5 : 1,
+                          ),
+                        ),
+                        child: Row(
+                          children: [
+                            Text(
+                              lang.code.toUpperCase(),
+                              style: LatinIndexTheme.monoData(
+                                ctx,
+                                fontSize: 12,
+                                fontWeight: FontWeight.w700,
+                              ).copyWith(
+                                color: isSelected
+                                    ? theme.colorScheme.primary
+                                    : theme.colorScheme.onSurfaceVariant,
+                              ),
+                            ),
+                            const SizedBox(width: 8),
+                            Expanded(
+                              child: Text(
+                                lang.nativeName,
+                                overflow: TextOverflow.ellipsis,
+                                style: theme.textTheme.bodyMedium?.copyWith(
+                                  fontWeight: isSelected
+                                      ? FontWeight.w700
+                                      : FontWeight.w500,
+                                ),
+                              ),
+                            ),
+                            if (isSelected)
+                              Icon(
+                                Icons.check_circle,
+                                size: 16,
+                                color: theme.colorScheme.primary,
+                              ),
+                          ],
+                        ),
+                      ),
+                    );
+                  },
+                ),
+              ],
+            ),
+          ),
+        );
+      },
+    );
   }
 
   @override
@@ -96,21 +199,25 @@ class _LatinIndexShellState extends State<LatinIndexShell> {
     final theme = Theme.of(context);
 
     final destinations = [
-      (icon: Icons.public_outlined, activeIcon: Icons.public, label: l10n.navAtlas),
       (
-        icon: Icons.graphic_eq_outlined,
-        activeIcon: Icons.graphic_eq,
-        label: l10n.navRhythmLab
+      icon: Icons.public_outlined,
+      activeIcon: Icons.public,
+      label: l10n.navAtlas,
       ),
       (
-        icon: Icons.compare_arrows_outlined,
-        activeIcon: Icons.compare_arrows,
-        label: l10n.navCompare
+      icon: Icons.graphic_eq_outlined,
+      activeIcon: Icons.graphic_eq,
+      label: l10n.navRhythmLab,
       ),
       (
-        icon: Icons.record_voice_over_outlined,
-        activeIcon: Icons.record_voice_over,
-        label: l10n.navArtists
+      icon: Icons.compare_arrows_outlined,
+      activeIcon: Icons.compare_arrows,
+      label: l10n.navCompare,
+      ),
+      (
+      icon: Icons.record_voice_over_outlined,
+      activeIcon: Icons.record_voice_over,
+      label: l10n.navArtists,
       ),
     ];
 
@@ -191,21 +298,14 @@ class _LatinIndexShellState extends State<LatinIndexShell> {
             ),
             onPressed: widget.onToggleTheme,
           ),
-          PopupMenuButton<Locale>(
-            tooltip: l10n.languageLabel,
-            initialValue: widget.currentLocale,
-            onSelected: widget.onLocaleChanged,
-            itemBuilder: (ctx) => _supportedLocales.map((loc) {
-              return PopupMenuItem<Locale>(
-                value: loc,
-                child: Text(_localeDisplayLabel(loc.languageCode)),
-              );
-            }).toList(),
-            child: Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+            child: InkWell(
+              borderRadius: BorderRadius.circular(8),
+              onTap: () => _showLanguagePicker(context),
               child: Container(
                 padding:
-                    const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+                const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
                 decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(8),
                   border: Border.all(
@@ -263,11 +363,11 @@ class _LatinIndexShellState extends State<LatinIndexShell> {
                 destinations: destinations
                     .map(
                       (d) => NavigationRailDestination(
-                        icon: Icon(d.icon),
-                        selectedIcon: Icon(d.activeIcon),
-                        label: Text(d.label),
-                      ),
-                    )
+                    icon: Icon(d.icon),
+                    selectedIcon: Icon(d.activeIcon),
+                    label: Text(d.label),
+                  ),
+                )
                     .toList(),
               ),
               VerticalDivider(
@@ -289,18 +389,18 @@ class _LatinIndexShellState extends State<LatinIndexShell> {
       ),
       bottomNavigationBar: MediaQuery.sizeOf(context).width < 600
           ? NavigationBar(
-              selectedIndex: _tabIndex,
-              onDestinationSelected: (i) => setState(() => _tabIndex = i),
-              destinations: destinations
-                  .map(
-                    (d) => NavigationDestination(
-                      icon: Icon(d.icon),
-                      selectedIcon: Icon(d.activeIcon),
-                      label: d.label,
-                    ),
-                  )
-                  .toList(),
-            )
+        selectedIndex: _tabIndex,
+        onDestinationSelected: (i) => setState(() => _tabIndex = i),
+        destinations: destinations
+            .map(
+              (d) => NavigationDestination(
+            icon: Icon(d.icon),
+            selectedIcon: Icon(d.activeIcon),
+            label: d.label,
+          ),
+        )
+            .toList(),
+      )
           : null,
     );
   }

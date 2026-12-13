@@ -5,20 +5,44 @@
       "ro": "Salsa",
       "en": "Salsa",
       "es": "Salsa",
-      "pt": "Salsa"
+      "pt": "Salsa",
+      "fr": "Salsa",
+      "de": "Salsa",
+      "it": "Salsa",
+      "ru": "Сальса",
+      "uk": "Сальса",
+      "tr": "Salsa",
+      "hu": "Salsa",
+      "nb": "Salsa"
     },
     "region": "caribbean",
     "regionLabel": {
       "ro": "Caraibe",
       "en": "Caribbean",
       "es": "Caribe",
-      "pt": "Caribe"
+      "pt": "Caribe",
+      "fr": "Caraïbes",
+      "de": "Karibik",
+      "it": "caraibico",
+      "ru": "Карибский бассейн",
+      "uk": "Карибський басейн",
+      "tr": "Karayipler",
+      "hu": "Karib-térség",
+      "nb": "Karibien"
     },
     "originCountry": {
       "ro": "Cuba / New York (SUA)",
       "en": "Cuba / New York (USA)",
       "es": "Cuba / Nueva York (EE. UU.)",
-      "pt": "Cuba / Nova York (EUA)"
+      "pt": "Cuba / Nova York (EUA)",
+      "fr": "Cuba / New York (États-Unis)",
+      "de": "Kuba / New York (USA)",
+      "it": "Cuba/New York (Stati Uniti)",
+      "ru": "Куба/Нью-Йорк (США)",
+      "uk": "Куба / Нью-Йорк (США)",
+      "tr": "Küba / New York (ABD)",
+      "hu": "Kuba / New York (USA)",
+      "nb": "Cuba / New York (USA)"
     },
     "originCity": "New York / Havana",
     "coordinates": {
@@ -37,45 +61,103 @@
           "ro": "Son Cubano",
           "en": "Son Cubano",
           "es": "Son Cubano",
-          "pt": "Son Cubano"
+          "pt": "Son Cubano",
+          "fr": "Fils Cubano",
+          "de": "Sohn Cubano",
+          "it": "Figlio Cubano",
+          "ru": "Сон Кубано",
+          "uk": "Син Кубано",
+          "tr": "Oğul Cubano",
+          "hu": "Cubano fia",
+          "nb": "Sønnen Cubano"
         },
         {
           "ro": "Jazz din New York",
           "en": "NY Jazz",
           "es": "Jazz de Nueva York",
-          "pt": "Jazz de Nova York"
+          "pt": "Jazz de Nova York",
+          "fr": "Jazz de New York",
+          "de": "New Yorker Jazz",
+          "it": "New York Jazz",
+          "ru": "Нью-Йорк Джаз",
+          "uk": "Нью-Йоркський джаз",
+          "tr": "New York Caz",
+          "hu": "NY Jazz",
+          "nb": "NY Jazz"
         },
         {
           "ro": "Mambo și Guaracha",
           "en": "Mambo & Guaracha",
           "es": "Mambo y Guaracha",
-          "pt": "Mambo e Guaracha"
+          "pt": "Mambo e Guaracha",
+          "fr": "Mambo et Guaracha",
+          "de": "Mambo & Guaracha",
+          "it": "Mambo e Guaracha",
+          "ru": "Мамбо и Гуарача",
+          "uk": "Мамбо і Гуарача",
+          "tr": "Mambo ve Guaracha",
+          "hu": "Mambo és Guaracha",
+          "nb": "Mambo og Guaracha"
         }
       ],
       "formula": {
         "ro": "Son Cubano + Jazz din NY = Salsa",
         "en": "Son Cubano + NY Jazz = Salsa",
         "es": "Son Cubano + Jazz de NY = Salsa",
-        "pt": "Son Cubano + Jazz de NY = Salsa"
+        "pt": "Son Cubano + Jazz de NY = Salsa",
+        "fr": "Son Cubano + NY Jazz = Salsa",
+        "de": "Son Cubano + NY Jazz = Salsa",
+        "it": "Son Cubano + NY Jazz = Salsa",
+        "ru": "Сон Кубано + Нью-Йорк Джаз = Сальса",
+        "uk": "Son Cubano + NY Jazz = Salsa",
+        "tr": "Son Cubano + NY Caz = Salsa",
+        "hu": "Son Cubano + NY Jazz = Salsa",
+        "nb": "Son Cubano + NY Jazz = Salsa"
       }
     },
     "beatPattern": {
       "steps": 8,
       "label": "1-2-3 [pause] 5-6-7",
-      "accents": [1, 2, 3, 5, 6, 7],
-      "pauseBeats": [4, 8]
+      "accents": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "pauseBeats": [
+        4,
+        8
+      ]
     },
     "rhythmicFeel": {
       "ro": "Tensiune sincronizată în jurul clavei 2-3 sau 3-2, cu pauze respiratorii pe timpii 4 și 8 și secțiuni de alămuri explozive.",
       "en": "Forward-driving syncopation anchored by the 2-3 or 3-2 clave, breathing on beats 4 and 8 beneath fiery brass shouts.",
       "es": "Síncopa impetuosa anclada en la clave 2-3 o 3-2, con respiro en los tiempos 4 y 8 y descargas vibrantes de metales.",
-      "pt": "Síncopa pulsante ancorada na clave 2-3 ou 3-2, respirando nos tempos 4 e 8 sob arranjos vigorosos de metais."
+      "pt": "Síncopa pulsante ancorada na clave 2-3 ou 3-2, respirando nos tempos 4 e 8 sob arranjos vigorosos de metais.",
+      "fr": "Syncope vers l'avant ancrée par la clave 2-3 ou 3-2, respirant sur les temps 4 et 8 sous des cris de cuivres enflammés.",
+      "de": "Vorwärtstreibende Synkopen, verankert im 2-3- oder 3-2-Clave, atmet auf den Schlägen 4 und 8 unter feurigen Bläserschreien.",
+      "it": "Sincope in avanti ancorata alla clave 2-3 o 3-2, respiro sui tempi 4 e 8 sotto infuocate grida di ottoni.",
+      "ru": "Движущая вперед синкопа, закрепленная клавой 2-3 или 3-2, дыхание на счетах 4 и 8 под огненные медные крики.",
+      "uk": "Синкопа вперед, закріплена клавом 2-3 або 3-2, дихання на дотах 4 і 8 під вогняні духові крики.",
+      "tr": "2-3 veya 3-2 clave tarafından sabitlenen, ateşli pirinç bağırışların altında 4 ve 8. vuruşlarda nefes alan, ileriye doğru giden senkop.",
+      "hu": "A 2-3 vagy 3-2 klave által lehorgonyzott előre-vezetés szinkronizálás, a 4-es és 8-as ütemre lélegzés a tüzes rézkiáltások alatt.",
+      "nb": "Fremoverdrivende synkopasjon forankret av 2-3 eller 3-2-klaven, puster på takt 4 og 8 under brennende messingrop."
     },
     "culturalContext": {
       "ro": "Cristalizată în cartierele latino din New York de muzicieni cubanezi și portoricani, salsa a unit tradiția afro-caraibiană cu energia urbană a anilor '60 și '70.",
       "en": "Forged in New York's Latino barrios by Cuban and Puerto Rican musicians, salsa fused Afro-Caribbean percussion roots with 1960s–70s urban brass.",
       "es": "Forjada en los barrios latinos de Nueva York por músicos cubanos y puertorriqueños, la salsa unió la raíz afrocaribeña con el pulso urbano de los años 60 y 70.",
-      "pt": "Forjada nos bairros latinos de Nova York por músicos cubanos e porto-riquenhos, a salsa uniu a percussão afro-caribenha à energia urbana dos anos 60 e 70."
+      "pt": "Forjada nos bairros latinos de Nova York por músicos cubanos e porto-riquenhos, a salsa uniu a percussão afro-caribenha à energia urbana dos anos 60 e 70.",
+      "fr": "Forgée dans les quartiers latinos de New York par des musiciens cubains et portoricains, la salsa fusionne les racines des percussions afro-caribéennes avec les cuivres urbains des années 1960 et 1970.",
+      "de": "Salsa wurde in New Yorks Latino-Barrios von kubanischen und puerto-ricanischen Musikern gegründet und vereinte afro-karibische Percussion-Wurzeln mit urbanen Blechbläsern der 1960er und 1970er Jahre.",
+      "it": "Forgiata nei barrios latini di New York da musicisti cubani e portoricani, la salsa fonde le radici delle percussioni afro-caraibiche con gli ottoni urbani degli anni '60 -'70.",
+      "ru": "Созданная в латиноамериканских кварталах Нью-Йорка кубинскими и пуэрториканскими музыкантами, сальса соединила афро-карибские корни ударных инструментов с городскими духовыми инструментами 1960–70-х годов.",
+      "uk": "Сальса, створена в латиноамериканських кварталах Нью-Йорка кубинськими та пуерто-риканськими музикантами, поєднала коріння афро-карибської перкусії з міськими духовими інструментами 1960–70-х років.",
+      "tr": "Kübalı ve Porto Rikolu müzisyenler tarafından New York'un Latin mahallelerinde dövülen salsa, Afro-Karayip perküsyon köklerini 1960'lar ve 70'lerin kentsel nefesli çalgılarıyla birleştirdi.",
+      "hu": "A New York-i Latino Barriosban kubai és Puerto Ricó-i zenészek által kovácsolt salsa az afro-karibi ütőhangszerek gyökereit ötvözte az 1960-as és 70-es évek városi rézfúvóival.",
+      "nb": "Smidd i New Yorks Latino-barrios av cubanske og Puerto Ricanske musikere, smeltet salsa sammen afro-karibiske perkusjonsrøtter med urban messing fra 1960-70-tallet."
     },
     "instruments": [
       {
@@ -84,13 +166,29 @@
           "ro": "Clave",
           "en": "Clave",
           "es": "Clave",
-          "pt": "Clave"
+          "pt": "Clave",
+          "fr": "Clé",
+          "de": "Clave",
+          "it": "Clavo",
+          "ru": "клава",
+          "uk": "Клава",
+          "tr": "Clave",
+          "hu": "Clave",
+          "nb": "Clave"
         },
         "role": {
           "ro": "Tipar asimetric de două măsuri (3-2 sau 2-3) care dictează întreaga arhitectură ritmică.",
           "en": "Two-measure asymmetric timeline (3-2 or 2-3) governing every phrase and accent.",
           "es": "Patrón asimétrico de dos compases (3-2 o 2-3) que organiza toda la estructura rítmica.",
-          "pt": "Padrão assimétrico de dois compassos (3-2 ou 2-3) que rege toda a arquitetura rítmica."
+          "pt": "Padrão assimétrico de dois compassos (3-2 ou 2-3) que rege toda a arquitetura rítmica.",
+          "fr": "Chronologie asymétrique à deux mesures (3-2 ou 2-3) régissant chaque phrase et chaque accent.",
+          "de": "Asymmetrische Zeitleiste mit zwei Takten (3-2 oder 2-3), die jede Phrase und jeden Akzent bestimmt.",
+          "it": "Linea temporale asimmetrica di due misure (3-2 o 2-3) che governa ogni frase e accento.",
+          "ru": "Двухтактная асимметричная временная шкала (3-2 или 2-3), управляющая каждой фразой и акцентом.",
+          "uk": "Двотактна асиметрична хронологія (3-2 або 2-3), що керує кожною фразою та акцентом.",
+          "tr": "Her cümleyi ve aksanı yöneten iki ölçülü asimetrik zaman çizelgesi (3-2 veya 2-3).",
+          "hu": "Kétmértékes aszimmetrikus idővonal (3-2 vagy 2-3), amely minden frázist és hangsúlyt szabályoz.",
+          "nb": "To-måls asymmetrisk tidslinje (3-2 eller 2-3) som styrer hver setning og aksent."
         },
         "isCore": true
       },
@@ -100,13 +198,29 @@
           "ro": "Congas (Tumbadora)",
           "en": "Congas",
           "es": "Congas",
-          "pt": "Congas"
+          "pt": "Congas",
+          "fr": "Congas",
+          "de": "Congas",
+          "it": "Conga",
+          "ru": "Конга",
+          "uk": "Конгас",
+          "tr": "Konga",
+          "hu": "Congas",
+          "nb": "Congas"
         },
         "role": {
           "ro": "Mențin pulsul continuu prin tehnica tumbao, accentuând timpul 4 și 4-și.",
           "en": "Sustains the continuous tumbao groove with open tones locking onto beat 4 and the 'and' of 4.",
           "es": "Sostiene el tumbao continuo con golpes abiertos que marcan el tiempo 4 y su contratiempo.",
-          "pt": "Sustenta o tumbao contínuo com toques abertos que marcam o tempo 4 e seu contratempo."
+          "pt": "Sustenta o tumbao contínuo com toques abertos que marcam o tempo 4 e seu contratempo.",
+          "fr": "Maintient le groove continu du tumbao avec des tons ouverts verrouillés sur le temps 4 et le « et » de 4.",
+          "de": "Hält den kontinuierlichen Tumbao-Groove mit offenen Tönen aufrecht, die auf Schlag 4 und dem „Und“ von Takt 4 einrasten.",
+          "it": "Sostiene il groove continuo del tumbao con toni aperti che si agganciano al battito 4 e alla \"e\" di 4.",
+          "ru": "Поддерживает непрерывный грув тумбао с открытыми тонами, фиксирующими долю 4 и «и» в 4.",
+          "uk": "Підтримує безперервний грув тумбао з відкритими тонами, що фіксуються на долі 4 і «і» 4.",
+          "tr": "Vuruş 4'e ve 4'ün 've'sine kilitlenen açık tonlarla sürekli tumbao ritmini sürdürür.",
+          "hu": "Fenntartja a folytonos tumbao groove-ot nyitott hangokkal, amelyek a 4-es ütemre és a 4-es \"és\"-re rögzülnek.",
+          "nb": "Opprettholder det kontinuerlige tumbao-sporet med åpne toner som låser seg på takt 4 og 'og' til 4."
         },
         "isCore": true
       },
@@ -116,13 +230,29 @@
           "ro": "Timbales",
           "en": "Timbales",
           "es": "Timbales",
-          "pt": "Tímpanos (Timbales)"
+          "pt": "Tímpanos (Timbales)",
+          "fr": "Timbales",
+          "de": "Timbales",
+          "it": "Timballi",
+          "ru": "Тимбалес",
+          "uk": "Тимбали",
+          "tr": "Timbales",
+          "hu": "Timbales",
+          "nb": "Timbales"
         },
         "role": {
           "ro": "Execută ritmul cascara pe carcasă și tranzițiile către secțiunea de montuno pe talangă.",
           "en": "Drives the cascara shell pattern in verses and shifts to cowbell during high-energy montuno peaks.",
           "es": "Marca la cáscara sobre el casco y pasa al cencerro para impulsar el clímax del montuno.",
-          "pt": "Conduz a cáscara no casco e alterna para o sino (campana) nos auges do montuno."
+          "pt": "Conduz a cáscara no casco e alterna para o sino (campana) nos auges do montuno.",
+          "fr": "Entraîne le motif de la coquille de cascara dans les vers et passe à la cloche pendant les pics de montuno à haute énergie.",
+          "de": "Treibt das Cascara-Muschelmuster in Versen voran und wechselt bei hochenergetischen Montuno-Peaks zur Kuhglocke.",
+          "it": "Guida il modello della conchiglia della cascara nei versi e si trasforma in campanaccio durante i picchi montuno ad alta energia.",
+          "ru": "В стихах используется узор раковины каскара, а во время высокоэнергетических пиков Монтуно он переходит в колокольчик.",
+          "uk": "Створює візерунок мушлі cascara у віршах і переходить у коров’ячий дзвін під час високоенергетичних піків монтуно.",
+          "tr": "Yüksek enerjili montuno zirveleri sırasında kaskara kabuğu desenini dizelerde çalıştırır ve çıngırağa geçiş yapar.",
+          "hu": "Meghajtja a cascara kagylómintát versekben, és tehéncsengőre vált a nagy energiájú montuno csúcsok idején.",
+          "nb": "Driver cascara-skallmønsteret i vers og skifter til kubjelle under høyenergi-montuno-topper."
         },
         "isCore": true
       },
@@ -132,18 +262,38 @@
           "ro": "Pian (Montuno)",
           "en": "Montuno Piano",
           "es": "Piano (Montuno)",
-          "pt": "Piano (Montuno)"
+          "pt": "Piano (Montuno)",
+          "fr": "Piano Montuno",
+          "de": "Montuno Klavier",
+          "it": "Montuno Piano",
+          "ru": "Монтуно Фортепиано",
+          "uk": "Фортепіано Монтуно",
+          "tr": "Montuno Piyano",
+          "hu": "Montuno zongora",
+          "nb": "Montuno Piano"
         },
         "role": {
           "ro": "Leagă armonia de percuție prin figuri sincopate repetate (guajeo).",
           "en": "Bridges harmony and percussion through interlocking syncopated guajeo ostinatos.",
           "es": "Conecta armonía y percusión mediante figuras sincopadas repetitivas llamadas guajeos.",
-          "pt": "Conecta harmonia e percussão por meio de ostinatos sincopados chamados guajeos."
+          "pt": "Conecta harmonia e percussão por meio de ostinatos sincopados chamados guajeos.",
+          "fr": "Relie l’harmonie et les percussions à travers des ostinatos guajeo syncopés imbriqués.",
+          "de": "Überbrückt Harmonie und Percussion durch ineinandergreifende synkopierte Guajeo-Ostinatos.",
+          "it": "Collega armonia e percussioni attraverso guajeo ostinati sincopati intrecciati.",
+          "ru": "Соединяет гармонию и перкуссию через переплетающиеся синкопированные гуахео остинато.",
+          "uk": "Поєднує гармонію та перкусію через взаємозв’язані синкоповані остинато guajeo.",
+          "tr": "Birbirine kenetlenen senkoplu guajeo ostinatolar aracılığıyla armoni ve perküsyon arasında köprü kurar.",
+          "hu": "Áthidalja a harmóniát és az ütőhangszereket az egymásba fonódó szinkronizált guajeo ostinatók révén.",
+          "nb": "Bygger bro mellom harmoni og perkusjon gjennom sammenlåsende synkoperte guajeo ostinatos."
         },
         "isCore": false
       }
     ],
-    "featuredArtistIds": ["celia_cruz"]
+    "featuredArtistIds": [
+      "celia_cruz",
+      "marc_anthony",
+      "maluma"
+    ]
   },
   {
     "id": "bachata",
@@ -151,20 +301,44 @@
       "ro": "Bachata",
       "en": "Bachata",
       "es": "Bachata",
-      "pt": "Bachata"
+      "pt": "Bachata",
+      "fr": "Bachata",
+      "de": "Bachata",
+      "it": "Bachata",
+      "ru": "Бачата",
+      "uk": "Бачата",
+      "tr": "Bachata",
+      "hu": "Bachata",
+      "nb": "Bachata"
     },
     "region": "caribbean",
     "regionLabel": {
       "ro": "Caraibe",
       "en": "Caribbean",
       "es": "Caribe",
-      "pt": "Caribe"
+      "pt": "Caribe",
+      "fr": "Caraïbes",
+      "de": "Karibik",
+      "it": "caraibico",
+      "ru": "Карибский бассейн",
+      "uk": "Карибський басейн",
+      "tr": "Karayipler",
+      "hu": "Karib-térség",
+      "nb": "Karibien"
     },
     "originCountry": {
       "ro": "Republica Dominicană",
       "en": "Dominican Republic",
       "es": "República Dominicana",
-      "pt": "República Dominicana"
+      "pt": "República Dominicana",
+      "fr": "République dominicaine",
+      "de": "Dominikanische Republik",
+      "it": "Repubblica Dominicana",
+      "ru": "Доминиканская Республика",
+      "uk": "Домініканська Республіка",
+      "tr": "Dominik Cumhuriyeti",
+      "hu": "Dominikai Köztársaság",
+      "nb": "Den dominikanske republikk"
     },
     "originCity": "Santo Domingo",
     "coordinates": {
@@ -183,45 +357,103 @@
           "ro": "Bolero",
           "en": "Bolero",
           "es": "Bolero",
-          "pt": "Bolero"
+          "pt": "Bolero",
+          "fr": "Boléro",
+          "de": "Bolero",
+          "it": "Bolero",
+          "ru": "Болеро",
+          "uk": "Болеро",
+          "tr": "Bolero",
+          "hu": "Boleró",
+          "nb": "Bolero"
         },
         {
           "ro": "Son Dominican",
           "en": "Dominican Son",
           "es": "Son Dominicano",
-          "pt": "Son Dominicano"
+          "pt": "Son Dominicano",
+          "fr": "Fils dominicain",
+          "de": "Dominikanischer Sohn",
+          "it": "Figlio domenicano",
+          "ru": "Доминиканский сын",
+          "uk": "Домініканський син",
+          "tr": "Dominikli Oğul",
+          "hu": "Dominikai fia",
+          "nb": "Dominikanske sønn"
         },
         {
           "ro": "Ritm de Merengue",
           "en": "Merengue Pulse",
           "es": "Pulso de Merengue",
-          "pt": "Pulso de Merengue"
+          "pt": "Pulso de Merengue",
+          "fr": "Merengue Pulse",
+          "de": "Merengue-Puls",
+          "it": "Merengue Pulse",
+          "ru": "Меренге Пульс",
+          "uk": "Бобовий меренге",
+          "tr": "Merengue Nabzı",
+          "hu": "Merengue Pulse",
+          "nb": "Merengue puls"
         }
       ],
       "formula": {
         "ro": "Bolero + Son + Merengue = Bachata",
         "en": "Bolero + Son + Merengue = Bachata",
         "es": "Bolero + Son + Merengue = Bachata",
-        "pt": "Bolero + Son + Merengue = Bachata"
+        "pt": "Bolero + Son + Merengue = Bachata",
+        "fr": "Boléro + Fils + Merengue = Bachata",
+        "de": "Bolero + Son + Merengue = Bachata",
+        "it": "Bolero + Son + Merengue = Bachata",
+        "ru": "Болеро + Сон + Меренге = Бачата",
+        "uk": "Болеро + Сон + Меренга = Бачата",
+        "tr": "Bolero + Oğul + Merengue = Bachata",
+        "hu": "Bolero + Fiú + Merengue = Bachata",
+        "nb": "Bolero + Son + Merengue = Bachata"
       }
     },
     "beatPattern": {
       "steps": 8,
       "label": "1-2-3 [tap] 5-6-7 [tap]",
-      "accents": [1, 2, 3, 5, 6, 7],
-      "pauseBeats": [4, 8]
+      "accents": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "pauseBeats": [
+        4,
+        8
+      ]
     },
     "rhythmicFeel": {
       "ro": "Balanț intim în patru timpi, cu arpegii cristaline de chitară și o lovitură distinctă de bongo pe al patrulea timp.",
       "en": "Intimate four-beat sway led by bright guitar arpeggios and a signature bongo snap on beats 4 and 8.",
       "es": "Vaivén íntimo de cuatro tiempos guiado por arpegios cristalinos de requinto y un repique de bongó en el 4 y 8.",
-      "pt": "Balanço íntimo em quatro tempos conduzido por arpejos cristalinos de guitarra e acento de bongô nos tempos 4 e 8."
+      "pt": "Balanço íntimo em quatro tempos conduzido por arpejos cristalinos de guitarra e acento de bongô nos tempos 4 e 8.",
+      "fr": "Un balancement intime à quatre temps mené par des arpèges de guitare brillants et un claquement de bongo caractéristique sur les temps 4 et 8.",
+      "de": "Intimer Vier-Takt-Sway, angeführt von hellen Gitarren-Arpeggios und einem charakteristischen Bongo-Snap auf den Schlägen 4 und 8.",
+      "it": "Intimo ondeggiamento in quattro battute guidato da luminosi arpeggi di chitarra e un caratteristico schiocco di bongo sui movimenti 4 e 8.",
+      "ru": "Интимное четырехдольное звучание, сопровождаемое яркими гитарными арпеджио и фирменным скрежетом бонго на четвертой и восьмой долях.",
+      "uk": "Інтимне чотиритактне коливання на чолі з яскравим гітарним арпеджіо та фірмовим ударом бонго на дотах 4 і 8.",
+      "tr": "Parlak gitar arpejleri ve 4. ve 8. ritimlerde imza niteliğindeki bongo snap'lerinin önderlik ettiği samimi dört vuruşlu salınım.",
+      "hu": "Meghitt, négy ütemű swing fényes gitárarpeggiók és jellegzetes bongó-pattanás a 4-es és 8-as ütemben.",
+      "nb": "Intimt svai med fire takter ledet av klare gitararpeggioer og en signatur bongo-snap på takt 4 og 8."
     },
     "culturalContext": {
       "ro": "Născută în comunitățile rurale și periferiile din Santo Domingo drept muzică a dorului („amargue”), bachata a evoluat dintr-un gen marginalizat într-un fenomen global.",
       "en": "Born in rural barrios of Santo Domingo as 'música de amargue' (bittersweet guitar song), bachata evolved from marginalized roots into a global staple.",
       "es": "Nacida en barrios rurales de Santo Domingo como 'música de amargue', la bachata pasó de los márgenes sociales a conquistar escenarios globales.",
-      "pt": "Nascida em bairros populares de Santo Domingo como 'música de amargue', a bachata saiu das margens para os palcos mundiais."
+      "pt": "Nascida em bairros populares de Santo Domingo como 'música de amargue', a bachata saiu das margens para os palcos mundiais.",
+      "fr": "Née dans les quartiers ruraux de Saint-Domingue sous le nom de « música de amargue » (chanson de guitare douce-amère), la bachata a évolué de racines marginalisées pour devenir un incontournable mondial.",
+      "de": "Bachata wurde in ländlichen Barrios von Santo Domingo als „Música de Amargue“ (bittersüßer Gitarrengesang) geboren und entwickelte sich von marginalisierten Wurzeln zu einem weltweiten Klassiker.",
+      "it": "Nata nei barrios rurali di Santo Domingo come \"música de amargue\" (canzone agrodolce della chitarra), la bachata si è evoluta da radici emarginate in un punto fermo globale.",
+      "ru": "Бачата, зародившаяся в сельских районах Санто-Доминго как «música de amargue» (горько-сладкая гитарная песня), превратилась из маргинальных корней в глобальный продукт.",
+      "uk": "Народившись у сільських районах Санто-Домінго як «música de amargue» (гірко-солодка пісня під гітару), бачата перетворилася з маргіналізованих коренів у глобальну основну страву.",
+      "tr": "Santo Domingo'nun kırsal barriolarında 'música de amargue' (acı-tatlı gitar şarkısı) olarak doğan bachata, marjinal köklerden küresel bir temele dönüştü.",
+      "hu": "A Santo Domingo vidéki barrióiban született bachata „música de amargue” (keserűédes gitárdal) néven, a marginalizált gyökerekből globálisan alaptermékké fejlődött.",
+      "nb": "Født i landlige barrios i Santo Domingo som 'música de amargue' (bittersøt gitarsang), utviklet bachata seg fra marginaliserte røtter til en global stift."
     },
     "instruments": [
       {
@@ -230,13 +462,29 @@
           "ro": "Requinto (Chitară Solo)",
           "en": "Requinto",
           "es": "Requinto",
-          "pt": "Requinto"
+          "pt": "Requinto",
+          "fr": "Requinto",
+          "de": "Requinto",
+          "it": "Requinto",
+          "ru": "Рекинто",
+          "uk": "Реквінто",
+          "tr": "Requinto",
+          "hu": "Requinto",
+          "nb": "Requinto"
         },
         "role": {
           "ro": "Chitară acută amplificată cu corzi metalice care interpretează arpegii melismatice și fraze de răspuns.",
           "en": "High-pitched lead guitar weaving crisp, chorus-drenched arpeggios and lyrical counter-melodies.",
           "es": "Guitarra líder aguda que teje arpegios brillantes y contramelodías expresivas.",
-          "pt": "Guitarra solo aguda que entrelaça arpejos brilhantes e contramelodias líricas."
+          "pt": "Guitarra solo aguda que entrelaça arpejos brilhantes e contramelodias líricas.",
+          "fr": "Guitare solo aiguë tissant des arpèges nets et saturés de refrains et des contre-mélodies lyriques.",
+          "de": "Hohe Leadgitarre mit knackigen, vom Refrain durchtränkten Arpeggien und lyrischen Gegenmelodien.",
+          "it": "Chitarra solista acuta che intreccia arpeggi croccanti, intrisi di ritornello e contromelodie liriche.",
+          "ru": "Высокая соло-гитара, сочетающая четкие, насыщенные припевами арпеджио и лирические контрмелодии.",
+          "uk": "Висока соло-гітара переплітає чіткі арпеджіо, просочені приспівом, і ліричні контрмелодії.",
+          "tr": "Yüksek perdeli lead gitar, canlı, koro ağırlıklı arpejler ve lirik karşı melodiler örüyor.",
+          "hu": "Magas hangú szólógitár, amely éles, kórussal átitatott arpeggiókat és lírai ellendallamokat sző.",
+          "nb": "Høystemt leadgitar som vever skarpe, refrengfylte arpeggioer og lyriske motmelodier."
         },
         "isCore": true
       },
@@ -246,13 +494,29 @@
           "ro": "Bongos",
           "en": "Bongos",
           "es": "Bongos",
-          "pt": "Bongôs"
+          "pt": "Bongôs",
+          "fr": "Bongos",
+          "de": "Bongos",
+          "it": "Bongo",
+          "ru": "Бонго",
+          "uk": "Бонго",
+          "tr": "Bongolar",
+          "hu": "Bongos",
+          "nb": "Bongoer"
         },
         "role": {
           "ro": "Punctează timpul 4 și timpul 8 printr-o lovitură clară care ghidează pasul de dans.",
           "en": "Marks beats 4 and 8 with a crisp double-hit accent that signals the dancer's hip tap.",
           "es": "Marca los tiempos 4 y 8 con un golpe nítido que guía la pausa del baile.",
-          "pt": "Marca os tempos 4 e 8 com um toque nítido que orienta o passo da dança."
+          "pt": "Marca os tempos 4 e 8 com um toque nítido que orienta o passo da dança.",
+          "fr": "Marks bat les 4 et 8 avec un accent net à double frappe qui signale le coup de hanche du danseur.",
+          "de": "Marks schlägt 4 und 8 mit einem klaren Double-Hit-Akzent, der das Hüftklopfen des Tänzers signalisiert.",
+          "it": "Marks batte 4 e 8 con un accento deciso a doppio colpo che segnala il tocco dell'anca del ballerino.",
+          "ru": "Маркс бьет 4 и 8 с четким акцентом двойного удара, который сигнализирует о постукивании бедрами танцора.",
+          "uk": "Marks дорівнює 4 і 8 із чітким акцентом подвійного удару, який сигналізує про теп танцюриста.",
+          "tr": "Marks, dansçının kalça vuruşunu işaret eden net bir çift vuruş vurgusuyla 4 ve 8'i yener.",
+          "hu": "Marks 4-et és 8-at üt egy éles dupla ütéses akcentussal, amely jelzi a táncos csípőcsapását.",
+          "nb": "Marks slår 4 og 8 med en skarp dobbel aksent som signaliserer danserens hoftetrykk."
         },
         "isCore": true
       },
@@ -262,13 +526,29 @@
           "ro": "Güira",
           "en": "Güira",
           "es": "Güira",
-          "pt": "Güira"
+          "pt": "Güira",
+          "fr": "Guira",
+          "de": "Güira",
+          "it": "Guiira",
+          "ru": "Гуйра",
+          "uk": "Гуйра",
+          "tr": "Güira",
+          "hu": "Güira",
+          "nb": "Güira"
         },
         "role": {
           "ro": "Cilindru metalic percutat care țese subdiviziuni continue de șaisprezecimi.",
           "en": "Brushed steel scraper providing a shimmering sixteenth-note pulse.",
           "es": "Cilindro metálico raspado que aporta un pulso constante de semicorcheas.",
-          "pt": "Raspador metálico que fornece uma pulsação contínua em semicolcheias."
+          "pt": "Raspador metálico que fornece uma pulsação contínua em semicolcheias.",
+          "fr": "Grattoir en acier brossé offrant une impulsion chatoyante en double-croche.",
+          "de": "Schaber aus gebürstetem Stahl, der einen schimmernden Sechzehntelnoten-Impuls erzeugt.",
+          "it": "Raschietto in acciaio spazzolato che fornisce un impulso scintillante di sedicesimi.",
+          "ru": "Скребок из матовой стали, обеспечивающий мерцающую пульсацию шестнадцатых нот.",
+          "uk": "Скребок зі шліфованої сталі забезпечує мерехтливий пульс шістнадцятої ноти.",
+          "tr": "Parıltılı bir on altıncı nota nabzı sağlayan fırçalanmış çelik kazıyıcı.",
+          "hu": "Csiszolt acél kaparó, amely csillogó tizenhatodik hang impulzust biztosít.",
+          "nb": "Skrape i børstet stål gir en glitrende sekstendetonepuls."
         },
         "isCore": true
       },
@@ -278,18 +558,39 @@
           "ro": "Chitară Ritmică (Segunda)",
           "en": "Segunda Guitar",
           "es": "Guitarra Segunda",
-          "pt": "Segunda Guitarra"
+          "pt": "Segunda Guitarra",
+          "fr": "Guitare Segunda",
+          "de": "Segunda-Gitarre",
+          "it": "Seconda chitarra",
+          "ru": "Сегунда Гитара",
+          "uk": "Сегунда гітара",
+          "tr": "Segunda Gitar",
+          "hu": "Segunda gitár",
+          "nb": "Segunda gitar"
         },
         "role": {
           "ro": "Asigură acompaniamentul sincopat de acorduri cu muting scurt.",
           "en": "Lays down muted syncopated chordal strums beneath the requinto.",
           "es": "Aporta el acompañamiento sincopado de acordes con apagado rítmico.",
-          "pt": "Fornece a base harmônica sincopada com abafamento rítmico."
+          "pt": "Fornece a base harmônica sincopada com abafamento rítmico.",
+          "fr": "Dépose des accords syncopés sourds sous le requinto.",
+          "de": "Legt gedämpfte synkopierte Akkordklänge unter das Requinto.",
+          "it": "Depone strimpellate accordali sincopate in sordina sotto il requinto.",
+          "ru": "Закладывает приглушенные синкопированные аккордовые звуки под реквинто.",
+          "uk": "Покладає приглушені синкоповані акордові бринькання під реквінто.",
+          "tr": "Requinto'nun altına sessiz senkoplu akor tıngırdamaları bırakır.",
+          "hu": "Elnémított szinkronhangokat helyez el a requinó alatt.",
+          "nb": "Legger ned dempede synkoperte akkordstrømmer under requintoen."
         },
         "isCore": false
       }
     ],
-    "featuredArtistIds": ["aventura", "juan_luis_guerra"]
+    "featuredArtistIds": [
+      "aventura",
+      "juan_luis_guerra",
+      "romeo_santos",
+      "prince_royce"
+    ]
   },
   {
     "id": "merengue",
@@ -297,25 +598,49 @@
       "ro": "Merengue",
       "en": "Merengue",
       "es": "Merengue",
-      "pt": "Merengue"
+      "pt": "Merengue",
+      "fr": "Merengue",
+      "de": "Merengue",
+      "it": "Merengue",
+      "ru": "Меренге",
+      "uk": "безе",
+      "tr": "Merengue",
+      "hu": "Merengue",
+      "nb": "Merengue"
     },
     "region": "caribbean",
     "regionLabel": {
       "ro": "Caraibe",
       "en": "Caribbean",
       "es": "Caribe",
-      "pt": "Caribe"
+      "pt": "Caribe",
+      "fr": "Caraïbes",
+      "de": "Karibik",
+      "it": "caraibico",
+      "ru": "Карибский бассейн",
+      "uk": "Карибський басейн",
+      "tr": "Karayipler",
+      "hu": "Karib-térség",
+      "nb": "Karibien"
     },
     "originCountry": {
       "ro": "Republica Dominicană",
       "en": "Dominican Republic",
       "es": "República Dominicana",
-      "pt": "República Dominicana"
+      "pt": "República Dominicana",
+      "fr": "République dominicaine",
+      "de": "Dominikanische Republik",
+      "it": "Repubblica Dominicana",
+      "ru": "Доминиканская Республика",
+      "uk": "Домініканська Республіка",
+      "tr": "Dominik Cumhuriyeti",
+      "hu": "Dominikai Köztársaság",
+      "nb": "Den dominikanske republikk"
     },
     "originCity": "Santiago de los Caballeros",
     "coordinates": {
       "lat": 19.45,
-      "lng": -70.70
+      "lng": -70.7
     },
     "originDecade": 1930,
     "eraSpan": "1930s–present",
@@ -329,45 +654,98 @@
           "ro": "Contradanza Europeană",
           "en": "European Contradanza",
           "es": "Contradanza Europea",
-          "pt": "Contradança Europeia"
+          "pt": "Contradança Europeia",
+          "fr": "Contradance européenne",
+          "de": "Europäische Contradanza",
+          "it": "Contradanza europea",
+          "ru": "Европейская контраданца",
+          "uk": "Європейська контраданса",
+          "tr": "Avrupa Kontradanzası",
+          "hu": "Európai Contradanza",
+          "nb": "Europeisk kontradanza"
         },
         {
           "ro": "Poliritmie Afro-Dominicană",
           "en": "Afro-Dominican Polyrhythm",
           "es": "Polirritmia Afrodominicana",
-          "pt": "Polirritmia Afro-Dominicana"
+          "pt": "Polirritmia Afro-Dominicana",
+          "fr": "Polyrythmie afro-dominicaine",
+          "de": "Afro-dominikanische Polyrhythmik",
+          "it": "Poliritmo afro-dominicano",
+          "ru": "Афро-доминиканская полиритмия",
+          "uk": "Афро-домініканська поліритмія",
+          "tr": "Afro-Dominik Poliritmi",
+          "hu": "Afro-dominikai poliritmus",
+          "nb": "Afro-dominikansk polyrytme"
         },
         {
           "ro": "Acordeon Cibao",
           "en": "Cibao Accordion",
           "es": "Acordeón del Cibao",
-          "pt": "Acordeão do Cibao"
+          "pt": "Acordeão do Cibao",
+          "fr": "Accordéon Cibao",
+          "de": "Cibao-Akkordeon",
+          "it": "Fisarmonica Cibao",
+          "ru": "Сибао Аккордеон",
+          "uk": "Акордеон Cibao",
+          "tr": "Cibao Akordeon",
+          "hu": "Cibao harmonika",
+          "nb": "Cibao trekkspill"
         }
       ],
       "formula": {
         "ro": "Contradanza + Tambora + Güira = Merengue",
         "en": "Contradanza + Tambora + Güira = Merengue",
         "es": "Contradanza + Tambora + Güira = Merengue",
-        "pt": "Contradança + Tambora + Güira = Merengue"
+        "pt": "Contradança + Tambora + Güira = Merengue",
+        "fr": "Contradanza + Tambora + Güira = Merengue",
+        "de": "Contradanza + Tambora + Güira = Merengue",
+        "it": "Contradanza + Tambora + Güira = Merengue",
+        "ru": "Контраданца + Тамбора + Гуйра = Меренге",
+        "uk": "Контраданса + Тамбора + Гуйра = Меренга",
+        "tr": "Contradanza + Tambora + Güira = Merengue",
+        "hu": "Contradanza + Tambora + Güira = Merengue",
+        "nb": "Contradanza + Tambora + Güira = Merengue"
       }
     },
     "beatPattern": {
       "steps": 4,
       "label": "1-2-3-4 (Marching Pulse)",
-      "accents": [1, 2, 3, 4],
+      "accents": [
+        1,
+        2,
+        3,
+        4
+      ],
       "pauseBeats": []
     },
     "rhythmicFeel": {
       "ro": "Puls binar energic și direct, construit pe dialogul neobosit dintre tambora cu două fețe și güira metalică.",
       "en": "Relentless, joyful duple-meter drive powered by the rapid dialogue between double-headed tambora and steel güira.",
       "es": "Pulso binario veloz y festivo impulsado por el diálogo constante entre la tambora de dos parches y la güira metálica.",
-      "pt": "Pulso binário vibrante e direto movido pelo diálogo incessante entre a tambora de duas peles e a güira metálica."
+      "pt": "Pulso binário vibrante e direto movido pelo diálogo incessante entre a tambora de duas peles e a güira metálica.",
+      "fr": "Entraînement implacable et joyeux à double mètre alimenté par le dialogue rapide entre la tambora à deux têtes et la güira en acier.",
+      "de": "Unerbittlicher, freudiger Doppeltakt-Antrieb, angetrieben durch den schnellen Dialog zwischen doppelköpfiger Tambora und stählerner Güira.",
+      "it": "Drive implacabile e gioioso a doppio metro alimentato dal rapido dialogo tra tambora a due teste e güira d'acciaio.",
+      "ru": "Неустанный, веселый двухметровый драйв, основанный на быстром диалоге двуглавой тамборы и стальной гуйры.",
+      "uk": "Невпинний, радісний подвійний драйв, який живиться швидким діалогом між двоголовою тамборою та сталевою ґюйрою.",
+      "tr": "Çift başlı tambora ve çelik güira arasındaki hızlı diyalogdan güç alan amansız, neşeli çift metrelik sürüş.",
+      "hu": "Könyörtelen, örömteli kétméteres hajtás, amelyet a kétfejű tambora és az acél güira gyors párbeszéde hajt.",
+      "nb": "Nådeløs, gledelig to-meters kjøring drevet av den raske dialogen mellom dobbelthodet tambora og stålgüira."
     },
     "culturalContext": {
       "ro": "Simbol național al Republicii Dominicane, merengue a trecut de la trio-ul rustic „perico ripiao” cu acordeon la orchestrele spectaculoase cu suflători din secolul XX.",
       "en": "National emblem of the Dominican Republic, merengue grew from rural 'perico ripiao' accordion trios into horn-charged twentieth-century big bands.",
       "es": "Emblema nacional dominicano, el merengue evolucionó del trío rural 'perico ripiao' con acordeón hacia grandes orquestas de metales.",
-      "pt": "Símbolo nacional da República Dominicana, o merengue evoluiu dos trios rurais de acordeão ('perico ripiao') para grandes orquestras de sopros."
+      "pt": "Símbolo nacional da República Dominicana, o merengue evoluiu dos trios rurais de acordeão ('perico ripiao') para grandes orquestras de sopros.",
+      "fr": "Emblème national de la République Dominicaine, le merengue est passé de trios d'accordéons ruraux « perico ripiao » à des big bands chargés de cors du XXe siècle.",
+      "de": "Merengue, das nationale Wahrzeichen der Dominikanischen Republik, entwickelte sich von ländlichen „Perico Ripiao“-Akkordeontrios zu hornbetonten Big Bands des 20. Jahrhunderts.",
+      "it": "Emblema nazionale della Repubblica Dominicana, il merengue si è evoluto dai trii di fisarmoniche rurali \"perico ripiao\" alle big band del XX secolo caricate di fiati.",
+      "ru": "Национальная эмблема Доминиканской Республики, меренге превратилась из сельских аккордеонных трио «perico ripiao» в рожковые биг-бэнды двадцатого века.",
+      "uk": "Державна емблема Домініканської Республіки меренге виросла з сільських акордеонних тріо \"perico ripiao\" у біг-бенди двадцятого сторіччя з валторнами.",
+      "tr": "Dominik Cumhuriyeti'nin ulusal amblemi olan merengue, kırsal 'perico ripiao' akordeon üçlüsünden, korna yüklü yirminci yüzyılın büyük gruplarına dönüştü.",
+      "hu": "A Dominikai Köztársaság nemzeti jelképe, a merengue a vidéki „perico ripiao” harmonikatriókból kürtös huszadik századi nagyzenekarokká fejlődött.",
+      "nb": "Den dominikanske republikkens nasjonale emblem, merengue vokste fra landlige 'perico ripiao' trekkspilltrioer til hornladede storband fra det tjuende århundre."
     },
     "instruments": [
       {
@@ -376,13 +754,29 @@
           "ro": "Tambora",
           "en": "Tambora",
           "es": "Tambora",
-          "pt": "Tambora"
+          "pt": "Tambora",
+          "fr": "Tambora",
+          "de": "Tambora",
+          "it": "Tambora",
+          "ru": "Тамбора",
+          "uk": "Тамбора",
+          "tr": "Tambora",
+          "hu": "Tambora",
+          "nb": "Tambora"
         },
         "role": {
           "ro": "Tobă cu două membrane (mână și băț) care definește mersul caracteristic al merengue-ului.",
           "en": "Two-headed drum played with hand and stick, anchoring the galloping merengue cadence.",
           "es": "Tambor de dos parches tocado con mano y palo que fija la cadencia del merengue.",
-          "pt": "Tambor de duas peles tocado com mão e baqueta, ancorando a cadência do merengue."
+          "pt": "Tambor de duas peles tocado com mão e baqueta, ancorando a cadência do merengue.",
+          "fr": "Tambour à deux têtes joué avec la main et le bâton, ancrant la cadence galopante du merengue.",
+          "de": "Mit Hand und Stock gespielte zweifellige Trommel, die den galoppierenden Merengue-Kadenz verankert.",
+          "it": "Tamburo a due teste suonato con mani e bacchette, ancorando la cadenza galoppante del merengue.",
+          "ru": "Двуглавый барабан, на котором играют рукой и палкой, закрепляя ритм скачущего меренге.",
+          "uk": "Двоголовий барабан грає рукою та палицею, закріплюючи галопуючий ритм меренге.",
+          "tr": "El ve sopayla çalınan iki başlı davul, dört nala koşan merengue ritmini sağlamlaştırıyordu.",
+          "hu": "Kétfejű dob kézzel és bottal játszott, rögzítve a vágtató merengue ütemet.",
+          "nb": "Tohodet tromme spilte med hånd og stokk, forankret den galopperende merengue-kadensen."
         },
         "isCore": true
       },
@@ -392,13 +786,29 @@
           "ro": "Güira",
           "en": "Güira",
           "es": "Güira",
-          "pt": "Güira"
+          "pt": "Güira",
+          "fr": "Guira",
+          "de": "Güira",
+          "it": "Guiira",
+          "ru": "Гуйра",
+          "uk": "Гуйра",
+          "tr": "Güira",
+          "hu": "Güira",
+          "nb": "Güira"
         },
         "role": {
           "ro": "Creează textura metalică rapidă (caballito / jaleo) peste fiecare timp.",
           "en": "Locks in relentless metallic brush strokes that propel the tempo forward.",
           "es": "Genera un tejido metálico continuo que acelera la sensación del tempo.",
-          "pt": "Cria uma textura metálica contínua que impulsiona o andamento."
+          "pt": "Cria uma textura metálica contínua que impulsiona o andamento.",
+          "fr": "Verrouille des coups de pinceau métalliques incessants qui propulsent le tempo vers l'avant.",
+          "de": "Schließt unerbittliche metallische Pinselstriche ein, die das Tempo vorantreiben.",
+          "it": "Si blocca in implacabili pennellate metalliche che spingono il tempo in avanti.",
+          "ru": "Запечатлевает неустанные металлические мазки кисти, ускоряя темп.",
+          "uk": "Фіксує невпинні металеві мазки пензлем, які рухають вперед темп.",
+          "tr": "Tempoyu ileriye taşıyan amansız metalik fırça darbelerini kilitler.",
+          "hu": "Könyörtelen fémes ecsetvonásokba zár, amelyek előremozdítják a tempót.",
+          "nb": "Låser på nådeløse metalliske penselstrøk som driver tempoet fremover."
         },
         "isCore": true
       },
@@ -408,18 +818,36 @@
           "ro": "Acordeon / Saxofon",
           "en": "Accordion / Saxophone",
           "es": "Acordeón / Saxofón",
-          "pt": "Acordeão / Saxofone"
+          "pt": "Acordeão / Saxofone",
+          "fr": "Accordéon / Saxophone",
+          "de": "Akkordeon / Saxophon",
+          "it": "Fisarmonica/Sassofono",
+          "ru": "Аккордеон / Саксофон",
+          "uk": "Акордеон / Саксофон",
+          "tr": "Akordeon / Saksafon",
+          "hu": "Harmonika / szaxofon",
+          "nb": "Trekkspill / saksofon"
         },
         "role": {
           "ro": "Conduce linia melodică principală și secțiunile circulare de jaleo.",
           "en": "Carries the lead melodies and infectious call-and-response jaleo riffs.",
           "es": "Lleva las melodías principales y los riffs repetitivos del jaleo.",
-          "pt": "Conduz as melodias principais e os riffs contagiantes do jaleo."
+          "pt": "Conduz as melodias principais e os riffs contagiantes do jaleo.",
+          "fr": "Transporte les mélodies principales et les riffs jaleo d'appel et de réponse contagieux.",
+          "de": "Trägt die Leadmelodien und ansteckende Call-and-Response-Jaleo-Riffs.",
+          "it": "Porta le melodie principali e i contagiosi riff jaleo call-and-response.",
+          "ru": "Содержит ведущие мелодии и заразительные риффы Джалео.",
+          "uk": "Містить провідні мелодії та заразливі рифи jaleo, що викликають і відповідають.",
+          "tr": "Baş melodileri ve bulaşıcı çağrı ve yanıt jaleo rifflerini taşır.",
+          "hu": "Viszi a vezető dallamokat és a ragadós call-and-response jaleo riffeket.",
+          "nb": "Bærer hovedmelodiene og smittende call-and-response jaleo-riff."
         },
         "isCore": true
       }
     ],
-    "featuredArtistIds": ["juan_luis_guerra"]
+    "featuredArtistIds": [
+      "juan_luis_guerra"
+    ]
   },
   {
     "id": "cumbia",
@@ -427,25 +855,49 @@
       "ro": "Cumbia",
       "en": "Cumbia",
       "es": "Cumbia",
-      "pt": "Cúmbia"
+      "pt": "Cúmbia",
+      "fr": "Cumbia",
+      "de": "Cumbia",
+      "it": "Cumbia",
+      "ru": "Кумбия",
+      "uk": "Кумбія",
+      "tr": "Cumbia",
+      "hu": "Cumbia",
+      "nb": "Cumbia"
     },
     "region": "colombia",
     "regionLabel": {
       "ro": "Columbia",
       "en": "Colombia",
       "es": "Colombia",
-      "pt": "Colômbia"
+      "pt": "Colômbia",
+      "fr": "Colombie",
+      "de": "Kolumbien",
+      "it": "Colombia",
+      "ru": "Колумбия",
+      "uk": "Колумбія",
+      "tr": "Kolombiya",
+      "hu": "Colombia",
+      "nb": "Colombia"
     },
     "originCountry": {
       "ro": "Columbia",
       "en": "Colombia",
       "es": "Colombia",
-      "pt": "Colômbia"
+      "pt": "Colômbia",
+      "fr": "Colombie",
+      "de": "Kolumbien",
+      "it": "Colombia",
+      "ru": "Колумбия",
+      "uk": "Колумбія",
+      "tr": "Kolombiya",
+      "hu": "Colombia",
+      "nb": "Colombia"
     },
     "originCity": "Barranquilla / Cartagena",
     "coordinates": {
       "lat": 10.96,
-      "lng": -74.80
+      "lng": -74.8
     },
     "originDecade": 1940,
     "eraSpan": "1940s–present",
@@ -459,45 +911,96 @@
           "ro": "Tobe Africane",
           "en": "African Hand Drums",
           "es": "Tambores Africanos",
-          "pt": "Tambores Africanos"
+          "pt": "Tambores Africanos",
+          "fr": "Tambours à main africains",
+          "de": "Afrikanische Handtrommeln",
+          "it": "Tamburi africani",
+          "ru": "Африканские ручные барабаны",
+          "uk": "Африканські ручні барабани",
+          "tr": "Afrika El Davulları",
+          "hu": "Afrikai kézi dobok",
+          "nb": "Afrikanske håndtrommer"
         },
         {
           "ro": "Flaut Indigen Gaita",
           "en": "Indigenous Gaita Flute",
           "es": "Gaita Indígena",
-          "pt": "Flauta Gaita Indígena"
+          "pt": "Flauta Gaita Indígena",
+          "fr": "Flûte Gaita autochtone",
+          "de": "Indigene Gaita-Flöte",
+          "it": "Flauto Gaita indigeno",
+          "ru": "Местная флейта Гаита",
+          "uk": "Місцева флейта Гайта",
+          "tr": "Yerli Gaita Flütü",
+          "hu": "Őslakos Gaita fuvola",
+          "nb": "Urfolk Gaita-fløyte"
         },
         {
           "ro": "Cadență Spaniolă",
           "en": "Spanish Strophic Melody",
           "es": "Melodía Española",
-          "pt": "Melodia Espanhola"
+          "pt": "Melodia Espanhola",
+          "fr": "Mélodie Strophique Espagnole",
+          "de": "Spanische Strophenmelodie",
+          "it": "Melodia strofica spagnola",
+          "ru": "Испанская строфическая мелодия",
+          "uk": "Іспанська строфічна мелодія",
+          "tr": "İspanyol Strofik Melodi",
+          "hu": "Spanyol trofikus dallam",
+          "nb": "Spansk strofisk melodi"
         }
       ],
       "formula": {
         "ro": "Tambor African + Gaita Indigenă + Melodie Spaniolă = Cumbia",
         "en": "African Drums + Indigenous Gaita + Spanish Melody = Cumbia",
         "es": "Tambores Africanos + Gaita Indígena + Melodía Española = Cumbia",
-        "pt": "Tambores Africanos + Gaita Indígena + Melodia Espanhola = Cúmbia"
+        "pt": "Tambores Africanos + Flauta Gaita Indígena + Melodia Espanhola = Cúmbia",
+        "fr": "Tambours africains + Gaita indigène + Mélodie espagnole = Cumbia",
+        "de": "Afrikanische Trommeln + indigene Gaita + spanische Melodie = Cumbia",
+        "it": "Tamburi africani + Gaita indigena + Melodia spagnola = Cumbia",
+        "ru": "Африканские барабаны + Гаита коренных народов + Испанская мелодия = Кумбия",
+        "uk": "Африканські барабани + місцева гайта + іспанська мелодія = кумбія",
+        "tr": "Afrika Davulları + Yerli Gaita + İspanyol Melodisi = Cumbia",
+        "hu": "Afrikai dob + bennszülött Gaita + spanyol dallam = Cumbia",
+        "nb": "Afrikanske trommer + urfolk Gaita + spansk melodi = Cumbia"
       }
     },
     "beatPattern": {
       "steps": 4,
       "label": "1 [and] 2 [and]",
-      "accents": [1, 3],
+      "accents": [
+        1,
+        3
+      ],
       "pauseBeats": []
     },
     "rhythmicFeel": {
       "ro": "Balans hipnotic pe contratimp („llamador” pe timpul slab), cu pași târșâiți pe pământ și flaute de trestie sau acordeon.",
       "en": "Hypnotic off-beat lilt anchored by the llamador drum on the upbeat, pairing earthy gaita flutes or accordion with shuffling steps.",
       "es": "Cadencia hipnótica a contratiempo marcada por el tambor llamador, uniendo gaitas de cardón o acordeón con pasos arrastrados.",
-      "pt": "Cadência hipnótica em contratempo marcada pelo tambor llamador, unindo flautas gaitas ou acordeão a passos rasteiros."
+      "pt": "Cadência hipnótica em contratempo marcada pelo tambor llamador, unindo flautas gaitas ou acordeão a passos rasteiros.",
+      "fr": "Rythme décalé hypnotique ancré par le tambour llamador sur le rythme optimiste, associant des flûtes gaita terreuses ou un accordéon à des pas traînants.",
+      "de": "Hypnotischer Off-Beat-Sound, verankert durch die Llamador-Trommel im Auftakt, gepaart mit erdigen Gaita-Flöten oder Akkordeon mit schlurfenden Schritten.",
+      "it": "Caduta ipnotica e fuori tempo ancorata al tamburo llamador sul levare, abbinando gaita terrosa o fisarmonica a passi strascicati.",
+      "ru": "Гипнотический необычный ритм, закрепленный барабаном ламадора в оптимистичной части, сочетающим землистую походку флейты или аккордеона с шаркающими шагами.",
+      "uk": "Гіпнотичний звук у ритмі, підкріплений барабаном ламадора в оптимістичному ритмі, що поєднує земні флейти чи акордеон із перетасуванням кроків.",
+      "tr": "Lamador davulunun iyimser tempoya sabitlediği hipnotik sıra dışı ritim, dünyevi gaita flütlerini veya akordeonunu karışık adımlarla eşleştiriyor.",
+      "hu": "Hipnotikus off-beat lilt, amelyet a lámadordob horgonyoz le a lendületes hangon, földes gaita fuvolákat vagy harmonikát párosítva csoszogó lépésekkel.",
+      "nb": "Hypnotisk off-beat lilt forankret av llamador-trommen på upbeat, parer jordnære gaita-fløyter eller trekkspill med stokkende trinn."
     },
     "culturalContext": {
       "ro": "Întâlnire tri-culturală pe coasta caraibiană a Columbiei, cumbia a devenit în secolul XX limba muzicală comună a Americii Latine, din Mexic până în Argentina.",
       "en": "A tri-cultural encounter along Colombia's Caribbean coast, cumbia spread in the 20th century to become Latin America's shared vernacular dance music.",
       "es": "Encuentro triétnico en el Caribe colombiano, la cumbia se expandió en el siglo XX hasta convertirse en idioma musical común de América Latina.",
-      "pt": "Encontro triétnico na costa caribenha da Colômbia, a cúmbia espalhou-se no século XX como linguagem musical comum da América Latina."
+      "pt": "Encontro triétnico na costa caribenha da Colômbia, a cúmbia espalhou-se no século XX como linguagem musical comum da América Latina.",
+      "fr": "Rencontre triculturelle le long de la côte caraïbe de la Colombie, la cumbia s'est répandue au XXe siècle pour devenir la musique de danse vernaculaire commune de l'Amérique latine.",
+      "de": "Als trikulturelle Begegnung entlang der kolumbianischen Karibikküste verbreitete sich Cumbia im 20. Jahrhundert und wurde zur gemeinsamen einheimischen Tanzmusik Lateinamerikas.",
+      "it": "Un incontro triculturale lungo la costa caraibica della Colombia, la cumbia si è diffusa nel XX secolo fino a diventare la musica da ballo vernacolare condivisa dell'America Latina.",
+      "ru": "Встреча трех культур на карибском побережье Колумбии, кумбия распространилась в 20 веке и стала общей народной танцевальной музыкой Латинской Америки.",
+      "uk": "Зустріч трьох культур уздовж узбережжя Карибського моря в Колумбії, кумбія поширилася в 20 столітті, щоб стати спільною народною танцювальною музикою Латинської Америки.",
+      "tr": "Kolombiya'nın Karayip kıyılarında üç kültürlü bir karşılaşma olan cumbia, 20. yüzyılda yayılarak Latin Amerika'nın ortak yerel dans müziği haline geldi.",
+      "hu": "A kolumbiai Karib-tenger partja mentén háromkultúrális találkozás, a cumbia a 20. században terjedt el, és Latin-Amerika közös népies tánczenéjévé vált.",
+      "nb": "Et trekulturelt møte langs Colombias karibiske kyst, cumbia spredte seg på 1900-tallet til å bli Latin-Amerikas felles folkelige dansemusikk."
     },
     "instruments": [
       {
@@ -506,13 +1009,29 @@
           "ro": "Tambor Llamador",
           "en": "Llamador Drum",
           "es": "Tambor Llamador",
-          "pt": "Tambor Llamador"
+          "pt": "Tambor Llamador",
+          "fr": "Tambour Lamador",
+          "de": "Lalamador-Trommel",
+          "it": "Tamburo Llamador",
+          "ru": "Ламадор Драм",
+          "uk": "Ламадор барабан",
+          "tr": "Llamador Davul",
+          "hu": "Llamador dob",
+          "nb": "Llamador tromme"
         },
         "role": {
           "ro": "Bate constant pe contratimp, acționând ca metronomul gravitațional al cumbiei.",
           "en": "Strikes steadily on every off-beat, acting as the rhythmic anchor of traditional cumbia.",
           "es": "Golpea sin tregua a contratiempo, funcionando como ancla rítmica de la cumbia.",
-          "pt": "Marca firmemente cada contratempo, servindo de âncora rítmica da cúmbia."
+          "pt": "Marca firmemente cada contratempo, servindo de âncora rítmica da cúmbia.",
+          "fr": "Frappe régulièrement à chaque contre-temps, agissant comme l'ancre rythmique de la cumbia traditionnelle.",
+          "de": "Schlägt gleichmäßig bei jedem Off-Beat zu und fungiert als rhythmischer Anker der traditionellen Cumbia.",
+          "it": "Colpisce costantemente ogni fuori tempo, agendo come l'ancora ritmica della cumbia tradizionale.",
+          "ru": "Устойчиво ударяет по каждой нестандартной доле, действуя как ритмический якорь традиционной кумбии.",
+          "uk": "Стабільно вражає кожен нерівний ритм, діючи як ритмічний якір традиційної кумбії.",
+          "tr": "Geleneksel cumbia'nın ritmik dayanağı görevi görerek her sıra dışı vuruşta istikrarlı bir şekilde vurur.",
+          "hu": "Folyamatosan üt minden más ütemben, a hagyományos cumbia ritmikus horgonyjaként működik.",
+          "nb": "Slår jevnt og trutt på hver off-beat, og fungerer som det rytmiske ankeret til tradisjonell cumbia."
         },
         "isCore": true
       },
@@ -522,13 +1041,29 @@
           "ro": "Tambor Alegre",
           "en": "Tambor Alegre",
           "es": "Tambor Alegre",
-          "pt": "Tambor Alegre"
+          "pt": "Tambor Alegre",
+          "fr": "Tambor Alegre",
+          "de": "Tambor Alegre",
+          "it": "Tambor Alegre",
+          "ru": "Тамбор Алегре",
+          "uk": "Тамбор Алегре",
+          "tr": "Tambor Alegre",
+          "hu": "Tambor Alegre",
+          "nb": "Tambor Alegre"
         },
         "role": {
           "ro": "Dialoghează liber și improvizează fraze sincopate peste pulsul llamador-ului.",
           "en": "Converses melodically with the vocalist and improvises syncopated fills over the llamador.",
           "es": "Dialoga e improvisa frases sincopadas en respuesta al canto y al llamador.",
-          "pt": "Dialoga e improvisa frases sincopadas sobre a base do llamador."
+          "pt": "Dialoga e improvisa frases sincopadas sobre a base do llamador.",
+          "fr": "Converse mélodiquement avec le chanteur et improvise des remplissages syncopés sur le llamador.",
+          "de": "Unterhält sich melodisch mit dem Sänger und improvisiert synkopierte Fills über dem Llamador.",
+          "it": "Dialoga melodicamente con il cantante e improvvisa fill sincopati sul llamador.",
+          "ru": "Мелодично беседует с вокалистом и импровизирует синкопированные вставки под ламадор.",
+          "uk": "Мелодійно розмовляє з вокалістом і імпровізує синкоповані заповнення над ламадором.",
+          "tr": "Vokalistle melodik bir şekilde konuşuyor ve lamadorun üzerinde senkoplu dolgular doğaçlama yapıyor.",
+          "hu": "Dallamosan beszélget az énekessel, és szinkronizált töltelékeket improvizál a lámador fölött.",
+          "nb": "Samtaler melodisk med vokalisten og improviserer synkoperte filler over lamadoren."
         },
         "isCore": true
       },
@@ -538,13 +1073,29 @@
           "ro": "Gaita / Acordeon",
           "en": "Gaita Flute / Accordion",
           "es": "Gaita / Acordeón",
-          "pt": "Flauta Gaita / Acordeão"
+          "pt": "Flauta Gaita / Acordeão",
+          "fr": "Gaita Flûte / Accordéon",
+          "de": "Gaita-Flöte / Akkordeon",
+          "it": "Gaita Flauto / Fisarmonica",
+          "ru": "Гаита Флейта / Аккордеон",
+          "uk": "Гайта Флейта / Акордеон",
+          "tr": "Gaita Flüt / Akordeon",
+          "hu": "Gaita fuvola / harmonika",
+          "nb": "Gaita Fløyte / Trekkspill"
         },
         "role": {
           "ro": "Poartă melodiile ancestrale din trestie de cactus (gaita) sau versiunile urbane pe acordeon.",
           "en": "Voiced by ancestral cactus-stem gaita flutes in folk ensembles or diatonic accordion in coastal bands.",
           "es": "Interpreta las melodías en gaitas ancestrales de cardón o en acordeón diatónico.",
-          "pt": "Traz as melodias em flautas gaitas ancestrais ou no acordeão diatônico."
+          "pt": "Traz as melodias em flautas gaitas ancestrais ou no acordeão diatônico.",
+          "fr": "Exprimé par des flûtes gaita ancestrales en tiges de cactus dans des ensembles folkloriques ou par un accordéon diatonique dans des groupes côtiers.",
+          "de": "In Folk-Ensembles wird sie von den Gaita-Flöten der Vorfahren aus Kaktusstämmen oder in Küstenorchestern von einem diatonischen Akkordeon geäußert.",
+          "it": "Doppiato da ancestrali flauti gaita con steli di cactus negli ensemble folk o dalla fisarmonica diatonica nelle bande costiere.",
+          "ru": "Озвучивается на старинных гайта-флейтах на стебле кактуса в народных ансамблях или на диатоническом аккордеоне в прибрежных оркестрах.",
+          "uk": "Озвучується стародавніми флейтами гайти із стебла кактуса у фольклорних ансамблях або діатонічним акордеоном у прибережних гуртах.",
+          "tr": "Halk topluluklarında atalardan kalma kaktüs saplı gaita flütleri veya kıyı bantlarında diyatonik akordeon tarafından seslendirilir.",
+          "hu": "Ősi kaktuszszárú gaita furulyák a népi együttesekben vagy diatonikus harmonika parti zenekarokban.",
+          "nb": "Stemmet av forfedres kaktus-stamme gaita-fløyter i folkeensembler eller diatonisk trekkspill i kystband."
         },
         "isCore": true
       },
@@ -554,18 +1105,37 @@
           "ro": "Guache / Maracas",
           "en": "Guache Shaker",
           "es": "Guache",
-          "pt": "Guache"
+          "pt": "Guache",
+          "fr": "Shaker guache",
+          "de": "Guache-Shaker",
+          "it": "Guache Shaker",
+          "ru": "Гуаш шейкер",
+          "uk": "Гуаш Шейкер",
+          "tr": "Guaj Çalkalayıcı",
+          "hu": "Guache Shaker",
+          "nb": "Guache Shaker"
         },
         "role": {
           "ro": "Completează spectrul înalt cu un foșnet continuu ce imită pașii de dans.",
           "en": "Adds crisp percussive shimmer mirroring the dancers' shuffling footwork.",
           "es": "Aporta un brillo continuo que evoca el roce de los pies al bailar.",
-          "pt": "Acrescenta um brilho contínuo que acompanha o arrastar dos passos."
+          "pt": "Acrescenta um brilho contínuo que acompanha o arrastar dos passos.",
+          "fr": "Ajoute des reflets percussifs nets reflétant le jeu de jambes aléatoire des danseurs.",
+          "de": "Fügt einen knackigen perkussiven Schimmer hinzu, der die schlurfende Beinarbeit der Tänzer widerspiegelt.",
+          "it": "Aggiunge un brillante scintillio percussivo che rispecchia il gioco di gambe strascicato dei ballerini.",
+          "ru": "Добавляет четкое перкуссионное мерцание, отражающее шаркающую работу ног танцоров.",
+          "uk": "Додає чітке перкусійне мерехтіння, що відображає рух ніг танцюристів.",
+          "tr": "Dansçıların ayak hareketlerini yansıtan canlı, vurmalı bir ışıltı ekler.",
+          "hu": "Éles, ütős csillogást ad hozzá, tükrözve a táncosok csoszogó lábmunkáját.",
+          "nb": "Legger til skarp perkussiv skimmer som speiler dansernes stokkende fotarbeid."
         },
         "isCore": false
       }
     ],
-    "featuredArtistIds": ["toto_la_momposina"]
+    "featuredArtistIds": [
+      "toto_la_momposina",
+      "shakira"
+    ]
   },
   {
     "id": "bossa_nova",
@@ -573,20 +1143,44 @@
       "ro": "Bossa Nova",
       "en": "Bossa Nova",
       "es": "Bossa Nova",
-      "pt": "Bossa Nova"
+      "pt": "Bossa Nova",
+      "fr": "Bossa Nova",
+      "de": "Bossa Nova",
+      "it": "Bossa Nova",
+      "ru": "Босса Нова",
+      "uk": "боса-нова",
+      "tr": "Bossa Nova",
+      "hu": "Bossa Nova",
+      "nb": "Bossa Nova"
     },
     "region": "brazil",
     "regionLabel": {
       "ro": "Brazilia",
       "en": "Brazil",
       "es": "Brasil",
-      "pt": "Brasil"
+      "pt": "Brasil",
+      "fr": "Brésil",
+      "de": "Brasilien",
+      "it": "Brasile",
+      "ru": "Бразилия",
+      "uk": "Бразилія",
+      "tr": "Brezilya",
+      "hu": "Brazília",
+      "nb": "Brasil"
     },
     "originCountry": {
       "ro": "Brazilia",
       "en": "Brazil",
       "es": "Brasil",
-      "pt": "Brasil"
+      "pt": "Brasil",
+      "fr": "Brésil",
+      "de": "Brasilien",
+      "it": "Brasile",
+      "ru": "Бразилия",
+      "uk": "Бразилія",
+      "tr": "Brezilya",
+      "hu": "Brazília",
+      "nb": "Brasil"
     },
     "originCity": "Rio de Janeiro",
     "coordinates": {
@@ -605,45 +1199,98 @@
           "ro": "Samba Carioca",
           "en": "Carioca Samba",
           "es": "Samba Carioca",
-          "pt": "Samba Carioca"
+          "pt": "Samba Carioca",
+          "fr": "Carioca Samba",
+          "de": "Carioca-Samba",
+          "it": "Samba Carioca",
+          "ru": "Кариока Самба",
+          "uk": "Каріока Самба",
+          "tr": "Carioca Samba",
+          "hu": "Carioca Samba",
+          "nb": "Carioca Samba"
         },
         {
           "ro": "Cool Jazz",
           "en": "Cool Jazz Harmony",
           "es": "Armonía Cool Jazz",
-          "pt": "Harmonia Cool Jazz"
+          "pt": "Harmonia Cool Jazz",
+          "fr": "Harmonie Cool Jazz",
+          "de": "Coole Jazz-Harmonie",
+          "it": "Raffinata armonia jazz",
+          "ru": "Крутая джазовая гармония",
+          "uk": "Крута джазова гармонія",
+          "tr": "Harika Caz Armonisi",
+          "hu": "Cool Jazz Harmony",
+          "nb": "Kul Jazz Harmony"
         },
         {
           "ro": "Batida de Chitară",
           "en": "Violão Batida",
           "es": "Batida de Guitarra",
-          "pt": "Batida de Violão"
+          "pt": "Batida de Violão",
+          "fr": "Violão Batida",
+          "de": "Violão Batida",
+          "it": "Violao Batida",
+          "ru": "Виолан Батида",
+          "uk": "Віолан Батіда",
+          "tr": "Violão Batida",
+          "hu": "Violão Batida",
+          "nb": "Violão Batida"
         }
       ],
       "formula": {
         "ro": "Samba + Cool Jazz = Bossa Nova",
         "en": "Samba + Cool Jazz = Bossa Nova",
         "es": "Samba + Cool Jazz = Bossa Nova",
-        "pt": "Samba + Cool Jazz = Bossa Nova"
+        "pt": "Samba + Cool Jazz = Bossa Nova",
+        "fr": "Samba + Cool Jazz = Bossa Nova",
+        "de": "Samba + Cool Jazz = Bossa Nova",
+        "it": "Samba + Cool Jazz = Bossa Nova",
+        "ru": "Самба + Крутой джаз = Босса Нова",
+        "uk": "Самба + Cool Jazz = Bossa Nova",
+        "tr": "Samba + Harika Caz = Bossa Nova",
+        "hu": "Samba + Cool Jazz = Bossa Nova",
+        "nb": "Samba + Cool Jazz = Bossa Nova"
       }
     },
     "beatPattern": {
       "steps": 4,
       "label": "1 - [and] - 2 - [and]",
-      "accents": [1, 3],
-      "pauseBeats": [2]
+      "accents": [
+        1,
+        3
+      ],
+      "pauseBeats": [
+        2
+      ]
     },
     "rhythmicFeel": {
       "ro": "Sincopă subtilă și șoptită, în care degetul mare al chitaristului imită toba surdo, iar acordurile plutesc înaintea timpului.",
       "en": "Whispered, understated syncopation where the guitarist's thumb emulates a samba surdo while extended jazz chords anticipate the beat.",
       "es": "Síncopa sutil y susurrada donde el pulgar del guitarrista imita al surdo de samba mientras los acordes jazzísticos se anticipan al pulso.",
-      "pt": "Síncopa sutil e intimista em que o polegar do violonista emula o surdo do samba enquanto acordes sofisticados antecipam o tempo."
+      "pt": "Síncopa sutil e intimista em que o polegar do violonista emula o surdo do samba enquanto acordes sofisticados antecipam o tempo.",
+      "fr": "Syncope murmurée et discrète où le pouce du guitariste imite un surdo de samba tandis que de longs accords de jazz anticipent le rythme.",
+      "de": "Geflüsterte, dezente Synkope, bei der der Daumen des Gitarristen eine Samba-Surdo nachahmt, während ausgedehnte Jazz-Akkorde den Takt vorwegnehmen.",
+      "it": "Sincope sussurrata e discreta in cui il pollice del chitarrista emula un samba surdo mentre estesi accordi jazz anticipano il ritmo.",
+      "ru": "Шепот, сдержанная синкопа, когда большой палец гитариста имитирует сурдо самбы, а расширенные джазовые аккорды предвосхищают ритм.",
+      "uk": "Шепіт, стримана синкопа, коли великий палець гітариста імітує сурдо самби, а розширені джазові акорди передчувають ритм.",
+      "tr": "Gitaristin başparmağının samba surdo'yu taklit ettiği, genişletilmiş caz akorlarının ritmi önceden tahmin ettiği, fısıldayan, abartısız senkop.",
+      "hu": "Suttogó, visszafogott szinkronizálás, ahol a gitáros hüvelykujja szamba surdót emulál, míg a kiterjesztett jazz akkordok előrevetítik az ütemet.",
+      "nb": "Hvisket, undervurdert synkopering der gitaristens tommel emulerer et sambasurdo mens utvidede jazzakkorder forutser beatet."
     },
     "culturalContext": {
       "ro": "Apărută în apartamentele din Copacabana și Ipanema la finalul anilor '50, bossa nova a condensat întreaga școală de percuție a sambei pe o singură chitară clasică.",
       "en": "Emerging from Copacabana and Ipanema apartments in the late 1950s, bossa nova distilled an entire samba percussion section onto a single nylon-string guitar.",
       "es": "Nacida en apartamentos de Copacabana e Ipanema a fines de los 50, la bossa nova destiló toda una batería de samba en una sola guitarra clásica.",
-      "pt": "Nascida em apartamentos de Copacabana e Ipanema no fim dos anos 50, a bossa nova condensou toda a batucada do samba em um único violão."
+      "pt": "Nascida em apartamentos de Copacabana e Ipanema no fim dos anos 50, a bossa nova condensou toda a batucada do samba em um único violão.",
+      "fr": "Émergeant des appartements de Copacabana et d'Ipanema à la fin des années 1950, la bossa nova distillait toute une section de percussions samba sur une seule guitare à cordes de nylon.",
+      "de": "Bossa Nova entstand Ende der 1950er-Jahre in den Wohnungen in Copacabana und Ipanema und destillierte eine ganze Samba-Percussion-Sektion auf eine einzige Gitarre mit Nylonsaiten.",
+      "it": "Emersa dagli appartamenti di Copacabana e Ipanema alla fine degli anni '50, la bossa nova ha distillato un'intera sezione di percussioni di samba su un'unica chitarra con corde di nylon.",
+      "ru": "Покинув квартиры Копакабаны и Ипанемы в конце 1950-х, боссанова перенесла всю секцию ударных самбы на одну гитару с нейлоновыми струнами.",
+      "uk": "З’явившись наприкінці 1950-х із квартир Копакабани та Іпанема, боса-нова переклала цілу секцію перкусії самби на одну гітару з нейлоновими струнами.",
+      "tr": "1950'lerin sonlarında Copacabana ve Ipanema apartmanlarından ortaya çıkan bossa nova, samba perküsyon bölümünün tamamını tek bir naylon telli gitara aktardı.",
+      "hu": "Az 1950-es évek végén a Copacabana és az Ipanema lakásokból előkerült bossa nova egy teljes szamba ütős szekciót desztillált egyetlen nylonhúros gitárra.",
+      "nb": "Bossa nova kom frem fra leilighetene i Copacabana og Ipanema på slutten av 1950-tallet, og destillerte en hel samba-slagverkseksjon på en enkelt nylonstrengsgitar."
     },
     "instruments": [
       {
@@ -652,13 +1299,29 @@
           "ro": "Chitară Clasică (Violão)",
           "en": "Nylon-String Guitar",
           "es": "Guitarra Clásica",
-          "pt": "Violão"
+          "pt": "Violão",
+          "fr": "Guitare à cordes en nylon",
+          "de": "Gitarre mit Nylonsaiten",
+          "it": "Chitarra con corde di nylon",
+          "ru": "Гитара с нейлоновыми струнами",
+          "uk": "Гітара з нейлоновими струнами",
+          "tr": "Naylon Telli Gitar",
+          "hu": "Nylon-húros gitár",
+          "nb": "Nylonstrenggitar"
         },
         "role": {
           "ro": "Îmbină basul binar al sambei (degetul mare) cu acorduri sincopate de septimă și nonă.",
           "en": "Combines a steady thumb bass pulse with syncopated ninth and thirteenth chord voicings.",
           "es": "Combina el bajo constante del pulgar con acordes sincopados de séptima y novena.",
-          "pt": "Une o baixo firme do polegar a acordes sincopados com sétimas e nonas."
+          "pt": "Une o baixo firme do polegar a acordes sincopados com sétimas e nonas.",
+          "fr": "Combine une impulsion de basse constante avec des voix syncopées de neuvième et treizième accords.",
+          "de": "Kombiniert einen gleichmäßigen Daumen-Bass-Puls mit synkopierten neunten und dreizehnten Akkordstimmen.",
+          "it": "Combina un impulso costante del basso del pollice con le voci sincopate degli accordi di nona e tredicesima.",
+          "ru": "Сочетает в себе устойчивый импульс баса большого пальца с синкопированным звучанием девятого и тринадцатого аккордов.",
+          "uk": "Поєднує рівномірний басовий пульс великого пальця з синкопованим дев’ятим і тринадцятим акордами.",
+          "tr": "Sabit bir başparmak bas darbesini senkoplu dokuzuncu ve on üçüncü akor sesleriyle birleştirir.",
+          "hu": "Egyesíti az egyenletes hüvelykujj basszusimpulzust a kilencedik és tizenharmadik akkord szinkronhangjával.",
+          "nb": "Kombinerer en jevn tommelbasspuls med synkoperte 9. og 13. akkordstemmer."
         },
         "isCore": true
       },
@@ -668,13 +1331,29 @@
           "ro": "Tobe cu Mături (Vassourinhas)",
           "en": "Brushed Snare & Rim",
           "es": "Batería con Escobillas",
-          "pt": "Bateria com Vassourinhas"
+          "pt": "Bateria com Vassourinhas",
+          "fr": "Caisse claire et bord brossés",
+          "de": "Gebürstete Snare und Rim",
+          "it": "Rullante e bordo spazzolati",
+          "ru": "Матовый малый барабан и ободок",
+          "uk": "Матовий малий барабан і обід",
+          "tr": "Fırçalanmış Trampet ve Jant",
+          "hu": "Szálcsiszolt Snare & Rim",
+          "nb": "Børstet snare og kant"
         },
         "role": {
           "ro": "Bate un tipar de clave braziliană pe ramă (aro) cu o delicatețe aerisită.",
           "en": "Traces a feather-light samba rim-click pattern with delicate snare brushes.",
           "es": "Traza un patrón de samba sutil en el aro y la caja con escobillas.",
-          "pt": "Desenha uma levada leve de samba no aro e na caixa com vassourinhas."
+          "pt": "Desenha uma levada leve de samba no aro e na caixa com vassourinhas.",
+          "fr": "Trace un motif rim-click samba léger comme une plume avec des pinceaux de caisse claire délicats.",
+          "de": "Zeichnet ein federleichtes Samba-Rim-Click-Muster mit zarten Snare-Bürsen nach.",
+          "it": "Traccia un leggerissimo pattern di rim-click samba con delicate spazzole per rullante.",
+          "ru": "Нарисуйте легкий, как перышко, рисунок самбы с помощью изящных кистей малого барабана.",
+          "uk": "Легкий, наче пір’їнка, візерунок із клацанням у формі самби з делікатними пензлями.",
+          "tr": "Narin trampet fırçalarıyla tüy kadar hafif bir samba kenar tıklama desenini izler.",
+          "hu": "Finom pergőkefékkel nyomon követi a pehelykönnyű szamba perem-kattintási mintát.",
+          "nb": "Sporer et fjærlett samba-kantklikkmønster med delikate snarebørster."
         },
         "isCore": true
       },
@@ -684,18 +1363,324 @@
           "ro": "Contrabas",
           "en": "Upright Bass",
           "es": "Contrabajo",
-          "pt": "Contrabaixo"
+          "pt": "Contrabaixo",
+          "fr": "Contrebasse",
+          "de": "Kontrabass",
+          "it": "Basso verticale",
+          "ru": "Вертикальный бас",
+          "uk": "Вертикальний бас",
+          "tr": "Dik Bas",
+          "hu": "Upright Bass",
+          "nb": "Oppreist bass"
         },
         "role": {
           "ro": "Întărește pulsația calmă de 2/4 în registrul grav fără a încărca spațiul.",
           "en": "Grounds the relaxed 2/4 heartbeat with warm, minimalist root-fifth motion.",
           "es": "Sostiene el latido sereno de 2/4 en el registro grave sin recargar el espacio.",
-          "pt": "Sustenta a pulsação serena em 2/4 no registro grave com leveza."
+          "pt": "Sustenta a pulsação serena em 2/4 no registro grave com leveza.",
+          "fr": "Ancre le rythme cardiaque détendu des 2/4 avec un mouvement de cinquième racine chaleureux et minimaliste.",
+          "de": "Erdet den entspannten 2/4-Herzschlag mit einer warmen, minimalistischen Grundquintbewegung.",
+          "it": "Radica il battito cardiaco rilassato in 2/4 con un movimento caldo e minimalista della fondamentale quinta.",
+          "ru": "Заземляет расслабленное сердцебиение на 2/4 теплыми, минималистичными движениями основной квинты.",
+          "uk": "Урівноважує розслаблене серцебиття 2/4 з теплим, мінімалістичним рухом кореневої квінти.",
+          "tr": "Rahat 2/4 kalp atışını sıcak, minimalist kök beşinci hareketle topraklar.",
+          "hu": "Meleg, minimalista gyökér-ötödik mozdulatokkal földeli a nyugodt 2/4-es szívverést.",
+          "nb": "Jorder den avslappede 2/4 hjerterytmen med varm, minimalistisk rot-femte-bevegelse."
         },
         "isCore": false
       }
     ],
-    "featuredArtistIds": ["joao_gilberto"]
+    "featuredArtistIds": [
+      "joao_gilberto"
+    ]
+  },
+  {
+    "id": "sertanejo",
+    "name": {
+      "ro": "Sertanejo Universitário",
+      "en": "Sertanejo Universitário",
+      "es": "Sertanejo Universitario",
+      "pt": "Sertanejo Universitário",
+      "fr": "Université de Sertanejo",
+      "de": "Sertanejo Universitário",
+      "it": "Sertanejo Universitário",
+      "ru": "Университет Сертанехо",
+      "uk": "Університет Сертанехо",
+      "tr": "Sertanejo Üniversitesi",
+      "hu": "Sertanejo Universitário",
+      "nb": "Sertanejo Universitário"
+    },
+    "region": "brazil",
+    "regionLabel": {
+      "ro": "Brazilia",
+      "en": "Brazil",
+      "es": "Brasil",
+      "pt": "Brasil",
+      "fr": "Brésil",
+      "de": "Brasilien",
+      "it": "Brasile",
+      "ru": "Бразилия",
+      "uk": "Бразилія",
+      "tr": "Brezilya",
+      "hu": "Brazília",
+      "nb": "Brasil"
+    },
+    "originCountry": {
+      "ro": "Brazilia (Goiás / Paraná)",
+      "en": "Brazil (Goiás / Paraná)",
+      "es": "Brasil (Goiás / Paraná)",
+      "pt": "Brasil (Goiás / Paraná)",
+      "fr": "Brésil (Goiás / Paraná)",
+      "de": "Brasilien (Goiás / Paraná)",
+      "it": "Brasile (Goiás/Paraná)",
+      "ru": "Бразилия (Гойас/Парана)",
+      "uk": "Бразилія (Гояс / Парана)",
+      "tr": "Brezilya (Goiás / Paraná)",
+      "hu": "Brazília (Goiás / Paraná)",
+      "nb": "Brasil (Goiás / Paraná)"
+    },
+    "originCity": "Goiânia / Londrina",
+    "coordinates": {
+      "lat": -16.68,
+      "lng": -49.26
+    },
+    "originDecade": 2000,
+    "eraSpan": "2005–present",
+    "bpmMin": 105,
+    "bpmMax": 140,
+    "bpmDefault": 122,
+    "timeSignature": "2/4",
+    "rhythmicDna": {
+      "ingredients": [
+        {
+          "ro": "Moda de Viola Caipira",
+          "en": "Caipira Moda de Viola",
+          "es": "Moda de Viola Caipira",
+          "pt": "Moda de Viola Caipira",
+          "fr": "Caipira Moda de Viola",
+          "de": "Caipira Moda de Viola",
+          "it": "Caipira Moda de Viola",
+          "ru": "Кайпира Мода де Виола",
+          "uk": "Кайпіра Мода де Віола",
+          "tr": "Caipira Moda de Viyola",
+          "hu": "Caipira Moda de Viola",
+          "nb": "Caipira Moda de Viola"
+        },
+        {
+          "ro": "Puls Vanerão & Arrocha",
+          "en": "Vanerão & Arrocha Pulse",
+          "es": "Pulso Vanerão y Arrocha",
+          "pt": "Pulso Vanerão e Arrocha",
+          "fr": "Vanerão & Arrocha Pulse",
+          "de": "Vanerão & Arrocha Pulse",
+          "it": "Vanerão e Arrocha Pulse",
+          "ru": "Ванеран и Арроша Пульс",
+          "uk": "Vanerão & Arrocha Pulse",
+          "tr": "Vanerão ve Arrocha Nabzı",
+          "hu": "Vanerão & Arrocha Pulse",
+          "nb": "Vanerão og Arrocha Pulse"
+        },
+        {
+          "ro": "Energie Pop de Festival",
+          "en": "Arena Pop Energy",
+          "es": "Energía Pop de Festival",
+          "pt": "Energia Pop de Festival",
+          "fr": "Arena Pop Énergie",
+          "de": "Arena-Pop-Energie",
+          "it": "Arena Pop Energia",
+          "ru": "Арена Поп Энергия",
+          "uk": "Arena Pop Energy",
+          "tr": "Arena Pop Enerjisi",
+          "hu": "Aréna Pop Energy",
+          "nb": "Arena Pop Energy"
+        }
+      ],
+      "formula": {
+        "ro": "Viola Caipira + Sanfona + Arrocha = Sertanejo",
+        "en": "Viola Caipira + Sanfona + Arrocha = Sertanejo",
+        "es": "Viola Caipira + Acordeón + Arrocha = Sertanejo",
+        "pt": "Viola Caipira + Sanfona + Arrocha = Sertanejo",
+        "fr": "Viola Caipira + Sanfona + Arrocha = Sertanejo",
+        "de": "Viola Caipira + Sanfona + Arrocha = Sertanejo",
+        "it": "Viola Caipira + Sanfona + Arrocha = Sertanejo",
+        "ru": "Виола Кайпира + Санфона + Арроша = Сертанехо",
+        "uk": "Віола Кайпіра + Санфона + Арроча = Сертанехо",
+        "tr": "Viola Caipira + Sanfona + Arrocha = Sertanejo",
+        "hu": "Viola Caipira + Sanfona + Arrocha = Sertanejo",
+        "nb": "Viola Caipira + Sanfona + Arrocha = Sertanejo"
+      }
+    },
+    "beatPattern": {
+      "steps": 4,
+      "label": "1-2-3-4 (Vanerão Bounce)",
+      "accents": [
+        1,
+        3
+      ],
+      "pauseBeats": []
+    },
+    "rhythmicFeel": {
+      "ro": "Puls binar dansant (vanerão sau arrocha) condus de acordeonul sanfona și chitara acustică, cu refrene colective de stadion.",
+      "en": "Upbeat duple-meter bounce (vanerão or arrocha) propelled by bright sanfona accordion riffs and stadium-ready acoustic strumming.",
+      "es": "Pulso binario bailable (vanerão o arrocha) impulsado por el acordeón sanfona y guitarras acústicas de estadio.",
+      "pt": "Pulso binário dançante (vanerão ou arrocha) conduzido por riffs brilhantes de sanfona e violão acústico de arena.",
+      "fr": "Un rebond optimiste de deux mètres (vanerão ou arrocha) propulsé par des riffs d'accordéon sanfona brillants et des grattements acoustiques prêts pour le stade.",
+      "de": "Beschwingter Zweitakt-Bounce (Vanerão oder Arrocha), angetrieben durch helle Sanfona-Akkordeonriffs und stadiontaugliches akustisches Geklimper.",
+      "it": "Rimbalzo ottimistico di due metri (vanerão o arrocha) spinto da brillanti riff di fisarmonica sanfona e strimpellate acustiche pronte per lo stadio.",
+      "ru": "Оптимистичный двухметровый отскок (ванеран или арроша), подкрепленный яркими риффами аккордеона санфоны и готовым к стадионному акустическому игре.",
+      "uk": "Бадьорий подвійний стрибок (vanerão або arrocha) під впливом яскравих санфонових акордеонних рифів і акустичної гри на стадіоні.",
+      "tr": "Parlak sanfona akordeon riffleri ve stadyuma hazır akustik tıngırdamalarla desteklenen neşeli çift metreli sıçrama (vanerão veya arrocha).",
+      "hu": "Lenyűgöző duplaméteres ugrálás (vanerão vagy arrocha), amelyet ragyogó sanfona harmonikariffek és stadionkész akusztikus pengetés hajt.",
+      "nb": "Upbeat duple-meter sprett (vanerão eller arrocha) drevet av klare sanfona-trekkspillriff og stadionklar akustisk klimring."
+    },
+    "culturalContext": {
+      "ro": "Evoluat din muzica rurală caipira a interiorului Braziliei și modernizat în mediile universitare la mijlocul anilor 2000, sertanejo universitário a devenit cel mai ascultat gen comercial din Brazilia.",
+      "en": "Evolving from rural caipira folk music of Brazil's interior and modernized on college campuses in the mid-2000s, sertanejo universitário became Brazil's dominant popular genre.",
+      "es": "Evolucionado desde la música rural caipira del interior de Brasil y modernizado en entornos universitarios en los 2000, el sertanejo universitario se volvió el género más popular del país.",
+      "pt": "Evoluído da música caipira do interior do Brasil e modernizado no circuito universitário em meados dos anos 2000, o sertanejo universitário tornou-se o gênero mais popular do país.",
+      "fr": "Issu de la musique folklorique rurale caipira de l'intérieur du Brésil et modernisé sur les campus universitaires au milieu des années 2000, le sertanejo universitário est devenu le genre populaire dominant du Brésil.",
+      "de": "Sertanejo universitário entwickelte sich aus der ländlichen Caipira-Volksmusik des Landesinneren Brasiliens und wurde Mitte der 2000er Jahre auf dem Universitätsgelände modernisiert. Es wurde zum dominierenden populären Genre Brasiliens.",
+      "it": "Evolutosi dalla musica popolare caipira rurale dell'interno del Brasile e modernizzato nei campus universitari a metà degli anni 2000, il sertanejo universitário è diventato il genere popolare dominante in Brasile.",
+      "ru": "Развившись из сельской народной музыки кайпиры во внутренних районах Бразилии и модернизированной в студенческих городках в середине 2000-х годов, sertanejo universitário стал доминирующим популярным жанром в Бразилии.",
+      "uk": "Розвинувшись із сільської народної музики кайпіра внутрішньої Бразилії та модернізованої в університетських містечках у середині 2000-х років, sertanejo universitário став домінуючим популярним жанром у Бразилії.",
+      "tr": "Brezilya'nın iç kesimlerindeki kırsal caipira halk müziğinden gelişen ve 2000'li yılların ortalarında üniversite kampüslerinde modernize edilen sertanejo universitário, Brezilya'nın baskın popüler türü haline geldi.",
+      "hu": "A brazíliai vidéki caipira népzenéből fejlődött, és a 2000-es évek közepén a főiskolai campusokon modernizálódott, a sertanejo universitário Brazília domináns népszerű műfaja lett.",
+      "nb": "Etter å ha utviklet seg fra landlig caipira-folkemusikk i Brasils indre og modernisert på høyskoler på midten av 2000-tallet, ble sertanejo universitário Brasils dominerende populære sjanger."
+    },
+    "instruments": [
+      {
+        "id": "sanfona",
+        "name": {
+          "ro": "Sanfona (Acordeon Brazilian)",
+          "en": "Sanfona Accordion",
+          "es": "Sanfona (Acordeón)",
+          "pt": "Sanfona",
+          "fr": "Accordéon Sanfona",
+          "de": "Sanfona-Akkordeon",
+          "it": "Fisarmonica Sanfona",
+          "ru": "Санфона Аккордеон",
+          "uk": "Акордеон Санфона",
+          "tr": "Sanfona Akordeon",
+          "hu": "Sanfona harmonika",
+          "nb": "Sanfona trekkspill"
+        },
+        "role": {
+          "ro": "Conduce temele melodice principale și introduce riff-urile contagioase de dans.",
+          "en": "Leads the signature melodic hooks and drives the infectious dancefloor refrains.",
+          "es": "Conduce los ganchos melódicos principales e impulsa los estribillos bailables.",
+          "pt": "Conduz os ganchos melódicos principais e impulsiona os refrões dançantes.",
+          "fr": "Dirige les refrains mélodiques emblématiques et entraîne les refrains contagieux du dancefloor.",
+          "de": "Leitet die charakteristischen melodischen Hooks und treibt die mitreißenden Dancefloor-Refrains voran.",
+          "it": "Dirige i caratteristici ritornelli melodici e guida i contagiosi ritornelli della pista da ballo.",
+          "ru": "Включает фирменные мелодичные зацепки и зажигательные припевы танцпола.",
+          "uk": "Керує фірмовими мелодичними звучаннями та драйвами заразливих рефренів на танцполі.",
+          "tr": "İmza niteliğindeki melodik kancalara liderlik ediyor ve bulaşıcı dans pisti nakaratlarını yönlendiriyor.",
+          "hu": "Vezeti a jellegzetes dallamos horgokat és hajtja a fertőző táncparkett refréneket.",
+          "nb": "Leder de signaturmelodiske krokene og driver de smittende refrengene på dansegulvet."
+        },
+        "isCore": true
+      },
+      {
+        "id": "viola_caipira",
+        "name": {
+          "ro": "Viola Caipira (10 corzi)",
+          "en": "10-String Viola Caipira",
+          "es": "Viola Caipira",
+          "pt": "Viola Caipira",
+          "fr": "Alto Caipira 10 cordes",
+          "de": "10-saitige Viola Caipira",
+          "it": "Viola Caipira 10 corde",
+          "ru": "10-струнная альтовая кайпира",
+          "uk": "10-струнна Віола Кайпіра",
+          "tr": "10 Telli Viola Caipira",
+          "hu": "10 húros brácsa Caipira",
+          "nb": "10-strengs bratsj Caipira"
+        },
+        "role": {
+          "ro": "Chitară tradițională braziliană cu cinci perechi de corzi care păstrează timbrul metalic rural al genului.",
+          "en": "Traditional ten-string Brazilian guitar preserving the genre's bright metallic countryside resonance.",
+          "es": "Guitarra tradicional brasileña de diez cuerdas que conserva la sonoridad rural metálica del género.",
+          "pt": "Violão tradicional brasileiro de dez cordas que preserva a sonoridade metálica rural do gênero.",
+          "fr": "Guitare brésilienne traditionnelle à dix cordes préservant la résonance campagnarde métallique brillante du genre.",
+          "de": "Traditionelle zehnsaitige brasilianische Gitarre, die den hellen, metallischen Country-Resonanz des Genres beibehält.",
+          "it": "Tradizionale chitarra brasiliana a dieci corde che preserva la brillante risonanza metallica della campagna del genere.",
+          "ru": "Традиционная десятиструнная бразильская гитара, сохраняющая яркий металлический резонанс этого жанра.",
+          "uk": "Традиційна десятиструнна бразильська гітара, що зберігає яскравий металевий сільський резонанс жанру.",
+          "tr": "Türün parlak metalik kırsal rezonansını koruyan geleneksel on telli Brezilya gitarı.",
+          "hu": "Hagyományos, tízhúros brazil gitár, amely megőrzi a műfaj fényes fémes vidéki rezonanciáját.",
+          "nb": "Tradisjonell ti-strengs brasiliansk gitar som bevarer sjangerens lyse metalliske landskapsresonans."
+        },
+        "isCore": true
+      },
+      {
+        "id": "percussao_arrocha",
+        "name": {
+          "ro": "Percuție Arrocha & Tobă",
+          "en": "Arrocha Kit & Percussion",
+          "es": "Percusión Arrocha y Batería",
+          "pt": "Bateria & Percussão Arrocha",
+          "fr": "Arrocha Kit & Percussions",
+          "de": "Arrocha Kit & Percussion",
+          "it": "Kit Arrocha e percussioni",
+          "ru": "Комплект Арроша и перкуссия",
+          "uk": "Комплект і перкусія Arrocha",
+          "tr": "Arrocha Kiti ve Perküsyon",
+          "hu": "Arrocha Kit & Percussion",
+          "nb": "Arrocha-sett og perkusjon"
+        },
+        "role": {
+          "ro": "Combină toba mare de festival cu accente sincopate de arrocha din nord-estul Braziliei.",
+          "en": "Blends punchy festival drums with syncopated arrocha percussion patterns from northeastern Brazil.",
+          "es": "Combina batería de concierto con acentos sincopados de arrocha del noreste brasileño.",
+          "pt": "Combina bateria de festival com acentos sincopados de arrocha vindos do Nordeste brasileiro.",
+          "fr": "Mélange des tambours de festival percutants avec des motifs de percussions arrocha syncopés du nord-est du Brésil.",
+          "de": "Kombiniert druckvolle Festivaltrommeln mit synkopierten Arrocha-Percussion-Mustern aus dem Nordosten Brasiliens.",
+          "it": "Unisce tamburi da festival incisivi con pattern di percussioni arrocha sincopate del nord-est del Brasile.",
+          "ru": "Сочетает в себе энергичные фестивальные барабаны с синкопированными перкуссионными паттернами арроша из северо-восточной Бразилии.",
+          "uk": "Поєднує пронизливі фестивальні барабани з синкопованими візерунками перкусії арроча з північного сходу Бразилії.",
+          "tr": "Güçlü festival davullarını kuzeydoğu Brezilya'dan senkoplu arrocha perküsyon desenleriyle harmanlıyor.",
+          "hu": "Az ütős fesztiváldobokat ötvözi Brazília északkeleti részének szinkronizált arrocha ütőhangszereivel.",
+          "nb": "Blander slagkraftige festivaltrommer med synkoperte arrocha-slagmønstre fra det nordøstlige Brasil."
+        },
+        "isCore": true
+      },
+      {
+        "id": "electric_bass_sertanejo",
+        "name": {
+          "ro": "Bas Electric",
+          "en": "Electric Bass",
+          "es": "Bajo Eléctrico",
+          "pt": "Baixo Elétrico",
+          "fr": "Basse électrique",
+          "de": "E-Bass",
+          "it": "Basso elettrico",
+          "ru": "Электрический бас",
+          "uk": "Електричний бас",
+          "tr": "Elektrik Bas",
+          "hu": "Elektromos basszusgitár",
+          "nb": "Elektrisk bass"
+        },
+        "role": {
+          "ro": "Sprijină balansul ritmic pe timpii 1 și 3 în aranjamentele live.",
+          "en": "Anchors the upbeat bounce on beats 1 and 3 in high-energy live arrangements.",
+          "es": "Sostiene el vaivén rítmico en los tiempos 1 y 3 en arreglos en vivo.",
+          "pt": "Sustenta o balanço rítmico nos tempos 1 e 3 em arranjos ao vivo.",
+          "fr": "Ancre le rebond optimiste des temps 1 et 3 dans des arrangements live énergiques.",
+          "de": "Verankert den optimistischen Schwung auf den Beats 1 und 3 in energiegeladenen Live-Arrangements.",
+          "it": "Ancora il rimbalzo ottimista sui tempi 1 e 3 negli arrangiamenti live ad alta energia.",
+          "ru": "Закрепляет оптимистичный отскок в первой и третьей долях в энергичных живых аранжировках.",
+          "uk": "Закріплює бадьорий стрибок на дотах 1 і 3 у енергійних живих аранжуваннях.",
+          "tr": "Yüksek enerjili canlı düzenlemelerde 1. ve 3. vuruşlardaki iyimser sıçramayı sabitler.",
+          "hu": "Rögzíti a lendületes ugrálást az 1. és 3. ütemen nagy energiájú élő rendezésekben.",
+          "nb": "Forankrer den positive sprett på takt 1 og 3 i høyenergiske livearrangementer."
+        },
+        "isCore": false
+      }
+    ],
+    "featuredArtistIds": [
+      "michel_telo",
+      "gusttavo_lima"
+    ]
   },
   {
     "id": "reggaeton",
@@ -703,20 +1688,44 @@
       "ro": "Reggaeton",
       "en": "Reggaeton",
       "es": "Reguetón",
-      "pt": "Reggaeton"
+      "pt": "Reggaeton",
+      "fr": "Reggaeton",
+      "de": "Reggaeton",
+      "it": "Reggaeton",
+      "ru": "Реггетон",
+      "uk": "реггетон",
+      "tr": "Reggaeton",
+      "hu": "Reggaeton",
+      "nb": "Reggaeton"
     },
     "region": "caribbean",
     "regionLabel": {
       "ro": "Caraibe",
       "en": "Caribbean",
       "es": "Caribe",
-      "pt": "Caribe"
+      "pt": "Caribe",
+      "fr": "Caraïbes",
+      "de": "Karibik",
+      "it": "caraibico",
+      "ru": "Карибский бассейн",
+      "uk": "Карибський басейн",
+      "tr": "Karayipler",
+      "hu": "Karib-térség",
+      "nb": "Karibien"
     },
     "originCountry": {
       "ro": "Puerto Rico / Panama",
       "en": "Puerto Rico / Panama",
       "es": "Puerto Rico / Panamá",
-      "pt": "Porto Rico / Panamá"
+      "pt": "Porto Rico / Panamá",
+      "fr": "Porto Rico / Panama",
+      "de": "Puerto Rico / Panama",
+      "it": "Porto Rico/Panama",
+      "ru": "Пуэрто-Рико / Панама",
+      "uk": "Пуерто-Ріко / Панама",
+      "tr": "Porto Riko / Panama",
+      "hu": "Puerto Rico / Panama",
+      "nb": "Puerto Rico / Panama"
     },
     "originCity": "San Juan",
     "coordinates": {
@@ -735,45 +1744,98 @@
           "ro": "Dancehall Dem Bow",
           "en": "Jamaican Dancehall",
           "es": "Dancehall Jamaicano",
-          "pt": "Dancehall Jamaicano"
+          "pt": "Dancehall Jamaicano",
+          "fr": "Salle de danse jamaïcaine",
+          "de": "Jamaikanischer Dancehall",
+          "it": "Dancehall giamaicano",
+          "ru": "Ямайский танцевальный зал",
+          "uk": "Ямайський танцювальний зал",
+          "tr": "Jamaika Dans Salonu",
+          "hu": "Jamaicai Dancehall",
+          "nb": "Jamaicansk dansehall"
         },
         {
           "ro": "Hip-Hop",
           "en": "Hip-Hop Cadence",
           "es": "Cadencia Hip-Hop",
-          "pt": "Cadência Hip-Hop"
+          "pt": "Cadência Hip-Hop",
+          "fr": "Cadence hip-hop",
+          "de": "Hip-Hop-Trittfrequenz",
+          "it": "Cadenza dell'hip-hop",
+          "ru": "Хип-хоп ритм",
+          "uk": "Хіп-хоп каденція",
+          "tr": "Hip-Hop Ritmi",
+          "hu": "Hip-hop ütem",
+          "nb": "Hip-Hop Cadence"
         },
         {
           "ro": "Bomba și Plena",
           "en": "Puerto Rican Bomba",
           "es": "Bomba y Plena",
-          "pt": "Bomba e Plena"
+          "pt": "Bomba e Plena",
+          "fr": "Bomba portoricaine",
+          "de": "Puertoricanische Bomba",
+          "it": "Bomba portoricana",
+          "ru": "Пуэрториканская бомба",
+          "uk": "Пуерториканська бомба",
+          "tr": "Porto Riko Bombası",
+          "hu": "Puerto Ricó-i Bomba",
+          "nb": "Puerto Rica Bomba"
         }
       ],
       "formula": {
         "ro": "Dancehall Dem Bow + Hip-Hop + Bomba = Reggaeton",
         "en": "Dancehall Dem Bow + Hip-Hop + Bomba = Reggaeton",
         "es": "Dancehall Dem Bow + Hip-Hop + Bomba = Reguetón",
-        "pt": "Dancehall Dem Bow + Hip-Hop + Bomba = Reggaeton"
+        "pt": "Dancehall Dem Bow + Hip-Hop + Bomba = Reggaeton",
+        "fr": "Dancehall Dem Bow + Hip-Hop + Bomba = Reggaeton",
+        "de": "Dancehall Dem Bow + Hip-Hop + Bomba = Reggaeton",
+        "it": "Dancehall Dem Bow + Hip-Hop + Bomba = Reggaeton",
+        "ru": "Dancehall Dem Bow + Хип-Хоп + Бомба = Реггетон",
+        "uk": "Dancehall Dem Bow + Hip-Hop + Bomba = Reggaeton",
+        "tr": "Dancehall Dem Bow + Hip-Hop + Bomba = Reggaeton",
+        "hu": "Dancehall Dem Bow + Hip-Hop + Bomba = Reggaeton",
+        "nb": "Dancehall Dem Bow + Hip-Hop + Bomba = Reggaeton"
       }
     },
     "beatPattern": {
       "steps": 8,
       "label": "1 [.] . [a] 2 [.] & [.] (Dembow 3+3+2)",
-      "accents": [1, 4, 5, 7],
+      "accents": [
+        1,
+        4,
+        5,
+        7
+      ],
       "pauseBeats": []
     },
     "rhythmicFeel": {
       "ro": "Tiparul „dembow” (3+3+2) îmbină toba mare pe fiecare timp cu o lovitură de premier sincopată, creând un balans gravitațional imediat recunoscut.",
       "en": "The iconic 3+3+2 dembow groove locks a four-on-the-floor kick against a sharp, off-grid snare snap.",
       "es": "El patrón dembow (3+3+2) cruza un bombo constante a negras con un golpe sincopado de caja inconfundible.",
-      "pt": "O padrão dembow (3+3+2) cruza um bumbo constante nos tempos fortes com uma caixa sincopada inconfundível."
+      "pt": "O padrão dembow (3+3+2) cruza um bumbo constante nos tempos fortes com uma caixa sincopada inconfundível.",
+      "fr": "L'emblématique rainure dembow 3+3+2 verrouille un coup de pied à quatre contre un claquement de caisse claire hors grille.",
+      "de": "Der ikonische 3+3+2-Dembow-Groove sperrt einen Four-on-the-Floor-Kick gegen einen scharfen Off-Grid-Snare-Snap.",
+      "it": "L'iconico groove del dembow 3+3+2 blocca un calcio a quattro sul pavimento contro uno schiocco tagliente e fuori dalla griglia.",
+      "ru": "Легендарная канавка 3+3+2 фиксирует удар «четыре на полу» и резкий удар малого барабана вне сетки.",
+      "uk": "Культова канавка для дембоу 3+3+2 блокує удар чотирма на підлозі проти гострого удару малого барабана поза сіткою.",
+      "tr": "İkonik 3+3+2 dembow oluğu, yerde dörtlü bir vuruşu keskin, ızgaradan bağımsız bir trampet vuruşuna karşı kilitler.",
+      "hu": "Az ikonikus 3+3+2 dembow horony egy négyes padlón végzett rúgást rögzít egy éles, rácson kívüli pergő csattanással szemben.",
+      "nb": "Det ikoniske 3+3+2 dembow-sporet låser et spark fra fire på gulvet mot en skarp snare-klikk utenfor rutenettet."
     },
     "culturalContext": {
       "ro": "Evoluat din reggae-ul în spaniolă din Panama și scena underground din San Juan a anilor '90, reggaetonul a transformat ritmul dembow într-un limbaj pop planetar.",
       "en": "Evolving from Panamanian reggae en español and 1990s San Juan underground tapes, reggaeton turned the dembow rhythm into a global pop force.",
       "es": "Nacido del reggae en español panameño y los casetes underground de San Juan en los 90, el reguetón convirtió el dembow en fuerza pop global.",
-      "pt": "Nascido do reggae em espanhol do Panamá e da cena underground de San Juan nos anos 90, o reggaeton transformou o dembow em potência pop global."
+      "pt": "Nascido do reggae em espanhol do Panamá e da cena underground de San Juan nos anos 90, o reggaeton transformou o dembow em potência pop global.",
+      "fr": "Issu du reggae en espagnol panaméen et des bandes underground de San Juan des années 1990, le reggaeton a transformé le rythme dembow en une force pop mondiale.",
+      "de": "Reggaeton entwickelte sich aus dem panamaischen Reggae en Español und den San Juan Underground-Tapes der 1990er Jahre und verwandelte den Dembow-Rhythmus in eine globale Pop-Kraft.",
+      "it": "Evolundosi dal reggae en español panamense e dai nastri underground di San Juan degli anni '90, il reggaeton ha trasformato il ritmo del dembow in una forza pop globale.",
+      "ru": "Развившись из панамского регги на испанском языке и андерграундных записей Сан-Хуана 1990-х годов, реггетон превратил ритм дембоу в глобальную поп-музыку.",
+      "uk": "Розвиваючись із панамського реггі en español та андеграундних записів Сан-Хуана 1990-х років, реггетон перетворив ритм дембоу на світову поп-силу.",
+      "tr": "Panama reggae en español ve 1990'ların San Juan yeraltı kasetlerinden gelişen reggaeton, dembow ritmini küresel bir pop gücüne dönüştürdü.",
+      "hu": "A panamai reggae en españolból és az 1990-es évek San Juan-i underground kazettáiból fejlődő reggaeton a dembow ritmust globális poperővé változtatta.",
+      "nb": "Reggaeton utviklet seg fra panamansk reggae en español og San Juan underjordiske kassetter fra 1990-tallet, og gjorde dembow-rytmen til en global popkraft."
     },
     "instruments": [
       {
@@ -782,13 +1844,29 @@
           "ro": "Tobă Mare (Kick Dembow)",
           "en": "Dembow Kick",
           "es": "Bombo Dembow",
-          "pt": "Bumbo Dembow"
+          "pt": "Bumbo Dembow",
+          "fr": "Coup de pied de Dembow",
+          "de": "Dembow-Kick",
+          "it": "Calcio di Dembow",
+          "ru": "Дембовский удар",
+          "uk": "Удар Дембоу",
+          "tr": "Dembow Tekmesi",
+          "hu": "Dembow Kick",
+          "nb": "Dembow Kick"
         },
         "role": {
           "ro": "Bate ferm pe fiecare pătrime, furnizând greutatea constantă a ritmului.",
           "en": "Strikes solidly on every quarter note, providing the relentless physical pulse.",
           "es": "Golpea con firmeza en cada negra, sosteniendo el peso constante del ritmo.",
-          "pt": "Marca firmemente cada semínima, garantindo o peso constante do ritmo."
+          "pt": "Marca firmemente cada semínima, garantindo o peso constante do ritmo.",
+          "fr": "Frappe solidement sur chaque noire, fournissant une pulsation physique implacable.",
+          "de": "Schlägt jede Viertelnote solide an und sorgt für den unerbittlichen körperlichen Puls.",
+          "it": "Colpisce con forza su ogni nota da un quarto, fornendo un implacabile impulso fisico.",
+          "ru": "Твердо бьет каждую четвертную ноту, обеспечивая неустанный физический пульс.",
+          "uk": "Надійно б'є на кожній чверті, забезпечуючи невпинний фізичний пульс.",
+          "tr": "Her çeyrek notada sağlam bir vuruş yaparak amansız bir fiziksel nabız sağlıyor.",
+          "hu": "Minden negyed hangon szilárdan üt, biztosítva a könyörtelen fizikai pulzust.",
+          "nb": "Slår solid på hver kvart tone, og gir den nådeløse fysiske pulsen."
         },
         "isCore": true
       },
@@ -798,13 +1876,29 @@
           "ro": "Premier Sincopat (Snare 3+3+2)",
           "en": "Syncopated Dembow Snare",
           "es": "Caja Sincopada (3+3+2)",
-          "pt": "Caixa Sincopada (3+3+2)"
+          "pt": "Caixa Sincopada (3+3+2)",
+          "fr": "Caisse claire Dembow syncopée",
+          "de": "Synkopierte Dembow-Snare",
+          "it": "Rullante Dembow sincopato",
+          "ru": "Синкопированная дембоу-ловушка",
+          "uk": "Синкопована пастка Дембоу",
+          "tr": "Senkoplu Dembow Tuzağı",
+          "hu": "Syncopated Dembow Snare",
+          "nb": "Synkopert Dembow Snare"
         },
         "role": {
           "ro": "Plasează loviturile pe subdiviziunile 4 și 7 (din 8), generând tensiunea tresillo.",
           "en": "Hits the asymmetric tresillo subdivisions against the steady kick to create the dembow bounce.",
           "es": "Coloca los golpes sobre la subdivisión tresillo frente al bombo recto.",
-          "pt": "Posiciona os ataques na subdivisão tresillo em contraste com o bumbo reto."
+          "pt": "Posiciona os ataques na subdivisão tresillo em contraste com o bumbo reto.",
+          "fr": "Frappe les subdivisions asymétriques du tresillo contre le coup de pied régulier pour créer le rebond du dembow.",
+          "de": "Trifft die asymmetrischen Tresillo-Unterteilungen gegen den Steady Kick, um den Dembow-Bounce zu erzeugen.",
+          "it": "Colpisce le suddivisioni asimmetriche del tresillo contro il calcio costante per creare il rimbalzo del dembow.",
+          "ru": "Ударяет по асимметричным частям тресильо против устойчивого удара ногой, создавая отскок дембоу.",
+          "uk": "Б’є по асиметричним підрозділам тресільо проти рівномірного удару, щоб створити відскок у дембоу.",
+          "tr": "Dembow sıçramasını oluşturmak için sabit vuruşa karşı asimetrik tresillo alt bölümlerine vurur.",
+          "hu": "Eltalálja az aszimmetrikus tresillo felosztást az egyenletes rúgás ellen, hogy létrehozza a dembow pattogást.",
+          "nb": "Treffer de asymmetriske tresillo-underavdelingene mot det jevne sparket for å skape debow-sprett."
         },
         "isCore": true
       },
@@ -814,18 +1908,42 @@
           "ro": "Sub-bas Sintetic",
           "en": "Sub-Synth Bass",
           "es": "Bajo Sintético",
-          "pt": "Subgrave Sintético"
+          "pt": "Subgrave Sintético",
+          "fr": "Basse sous-synth",
+          "de": "Sub-Synth-Bass",
+          "it": "Sub-basso sintetizzato",
+          "ru": "Суб-синтезаторный бас",
+          "uk": "Субсинтезатор Бас",
+          "tr": "Alt Synth Bas",
+          "hu": "Sub-szinti basszusgitár",
+          "nb": "Sub-synth bass"
         },
         "role": {
           "ro": "Întărește accentele dembow prin note grave scurte și melodii minimale.",
           "en": "Reinforces the dembow accents with deep sub-frequency stabs.",
           "es": "Refuerza los acentos del dembow con líneas graves profundas y minimalistas.",
-          "pt": "Reforça os acentos do dembow com linhas graves profundas e diretas."
+          "pt": "Reforça os acentos do dembow com linhas graves profundas e diretas.",
+          "fr": "Renforce les accents dembow avec des coups de sous-fréquence profonds.",
+          "de": "Verstärkt die Dembow-Akzente mit tiefen Subfrequenzstichen.",
+          "it": "Rinforza gli accenti del dembow con colpi profondi nelle sub-frequenze.",
+          "ru": "Усиливает акценты дембов глубокими субчастотными ударами.",
+          "uk": "Підсилює акценти дембо за допомогою глибоких ударів підчастот.",
+          "tr": "Dembow aksanlarını derin alt frekans vuruşlarıyla güçlendirir.",
+          "hu": "Mély szubfrekvenciás szúrásokkal erősíti a dembow hangsúlyokat.",
+          "nb": "Forsterker dembow-aksentene med dype underfrekvensstikk."
         },
         "isCore": false
       }
     ],
-    "featuredArtistIds": ["tego_calderon"]
+    "featuredArtistIds": [
+      "tego_calderon",
+      "daddy_yankee",
+      "bad_bunny",
+      "karol_g",
+      "shakira",
+      "maluma",
+      "j_balvin"
+    ]
   },
   {
     "id": "tango",
@@ -833,24 +1951,48 @@
       "ro": "Tango",
       "en": "Tango",
       "es": "Tango",
-      "pt": "Tango"
+      "pt": "Tango",
+      "fr": "Tango",
+      "de": "Tango",
+      "it": "Tango",
+      "ru": "Танго",
+      "uk": "Танго",
+      "tr": "Tango",
+      "hu": "Tangó",
+      "nb": "Tango"
     },
     "region": "rio_de_la_plata",
     "regionLabel": {
       "ro": "Río de la Plata",
       "en": "Río de la Plata",
       "es": "Río de la Plata",
-      "pt": "Rio da Prata"
+      "pt": "Rio da Prata",
+      "fr": "Rio de la Plata",
+      "de": "Río de la Plata",
+      "it": "Rio de la Plata",
+      "ru": "Рио-де-ла-Плата",
+      "uk": "Ріо-де-ла-Плата",
+      "tr": "Rio de la Plata",
+      "hu": "Río de la Plata",
+      "nb": "Río de la Plata"
     },
     "originCountry": {
       "ro": "Argentina / Uruguay",
       "en": "Argentina / Uruguay",
       "es": "Argentina / Uruguay",
-      "pt": "Argentina / Uruguai"
+      "pt": "Argentina / Uruguai",
+      "fr": "Argentine / Uruguay",
+      "de": "Argentinien / Uruguay",
+      "it": "Argentina/Uruguay",
+      "ru": "Аргентина / Уругвай",
+      "uk": "Аргентина / Уругвай",
+      "tr": "Arjantin / Uruguay",
+      "hu": "Argentína / Uruguay",
+      "nb": "Argentina / Uruguay"
     },
     "originCity": "Buenos Aires / Montevideo",
     "coordinates": {
-      "lat": -34.60,
+      "lat": -34.6,
       "lng": -58.38
     },
     "originDecade": 1880,
@@ -865,45 +2007,96 @@
           "ro": "Milonga și Candombe",
           "en": "Milonga & Candombe",
           "es": "Milonga y Candombe",
-          "pt": "Milonga e Candombe"
+          "pt": "Milonga e Candombe",
+          "fr": "Milonga et Candombe",
+          "de": "Milonga & Candombe",
+          "it": "Milonga e Candombe",
+          "ru": "Милонга и Кандомбе",
+          "uk": "Мілонга і Кандомбе",
+          "tr": "Milonga ve Candombe",
+          "hu": "Milonga és Candombe",
+          "nb": "Milonga og Candombe"
         },
         {
           "ro": "Habanera",
           "en": "Cuban Habanera",
           "es": "Habanera",
-          "pt": "Habanera"
+          "pt": "Habanera",
+          "fr": "Habanera cubaine",
+          "de": "Kubanische Habanera",
+          "it": "Habanera cubana",
+          "ru": "Кубинская Хабанера",
+          "uk": "Кубинська хабанера",
+          "tr": "Küba Habanera",
+          "hu": "Kubai Habanera",
+          "nb": "cubansk Habanera"
         },
         {
           "ro": "Polifonie Europeană",
           "en": "European Chamber Harmony",
           "es": "Armonía de Cámara Europea",
-          "pt": "Harmonia de Câmara Europeia"
+          "pt": "Harmonia de Câmara Europeia",
+          "fr": "Harmonie de la Chambre européenne",
+          "de": "Europäische Kammerharmonie",
+          "it": "Armonia della Camera Europea",
+          "ru": "Европейская камерная гармония",
+          "uk": "Європейська камерна гармонія",
+          "tr": "Avrupa Oda Uyumu",
+          "hu": "Európai Kamara Harmónia",
+          "nb": "European Chamber Harmony"
         }
       ],
       "formula": {
         "ro": "Milonga + Habanera + Bandoneón = Tango",
         "en": "Milonga + Habanera + Bandoneón = Tango",
         "es": "Milonga + Habanera + Bandoneón = Tango",
-        "pt": "Milonga + Habanera + Bandoneón = Tango"
+        "pt": "Milonga + Habanera + Bandoneón = Tango",
+        "fr": "Milonga + Habanera + Bandonéon = Tango",
+        "de": "Milonga + Habanera + Bandoneón = Tango",
+        "it": "Milonga + Habanera + Bandoneón = Tango",
+        "ru": "Милонга + Хабанера + Бандонеон = Танго",
+        "uk": "Мілонга + Хабанера + Бандонеон = Танго",
+        "tr": "Milonga + Habanera + Bandoneon = Tango",
+        "hu": "Milonga + Habanera + Bandoneón = Tango",
+        "nb": "Milonga + Habanera + Bandoneón = Tango"
       }
     },
     "beatPattern": {
       "steps": 4,
       "label": "1 - 2 - 3 - 4 (Marcato en 4)",
-      "accents": [1, 3],
+      "accents": [
+        1,
+        3
+      ],
       "pauseBeats": []
     },
     "rhythmicFeel": {
       "ro": "Mers dramatic „marcato” pe patru timpi cu suspensii expresive, accente tăioase de bandoneón și linii grave de contrabas.",
       "en": "Dramatic four-beat marcato drive punctuated by rubato phrasing, razor-sharp bandoneón bellows, and bowed contrabass.",
       "es": "Pulso dramático en marcato de cuatro tiempos con rubatos expresivos, fuelle cortante de bandoneón y arrastre de contrabajo.",
-      "pt": "Pulso dramático em marcato de quatro tempos com rubatos expressivos, fole cortante de bandoneón e contrabaixo."
+      "pt": "Pulso dramático em marcato de quatro tempos com rubatos expressivos, fole cortante de bandoneón e contrabaixo.",
+      "fr": "Un entraînement marcato dramatique à quatre temps ponctué par un phrasé rubato, des soufflets de bandonéon acérés comme des rasoirs et une contrebasse courbée.",
+      "de": "Dramatischer Viertakt-Marcato-Antrieb, unterbrochen von Rubato-Phrasierung, messerscharfem Bandoneón-Balg und gestrichenem Kontrabass.",
+      "it": "Drammatico drive marcato a quattro movimenti punteggiato da fraseggio rubato, soffietti di bandoneón affilatissimi e contrabbasso ad arco.",
+      "ru": "Драматический четырехтактный маркато-драйв, перемежающийся фразировкой рубато, острыми как бритва мехами бандонеона и смычковым контрабасом.",
+      "uk": "Драматичний чотиритактний драйв маркито, який переривається фразуванням рубато, гострими як бритва міхами бандонеону та смичковим контрабасом.",
+      "tr": "Rubato cümleleri, jilet gibi keskin bandoneon körükleri ve kavisli kontrbasla noktalanan dramatik dört vuruşlu marcato sesi.",
+      "hu": "Drámai, négy ütemű marcato-hajtás rubato kifejezésekkel, borotvaéles bandoneón fújtatókkal és meghajló kontrabasszussal.",
+      "nb": "Dramatisk firetakts marcato-drive preget av rubato-frasering, sylskarp bandoneón-belg og bøyd kontrabass."
     },
     "culturalContext": {
       "ro": "Născut în porturile și cartierele muncitorești din Buenos Aires și Montevideo la sfârșitul secolului al XIX-lea, tangoul a transformat melancolia imigrației într-o artă orchestrală rafinată.",
       "en": "Born in the port tenements of Buenos Aires and Montevideo in the 1880s, tango distilled working-class longing and Afro-Rioplatense syncopation into chamber-level drama.",
       "es": "Nacido en los barrios portuarios de Buenos Aires y Montevideo a fines del siglo XIX, el tango transformó la nostalgia inmigrante en drama orquestal.",
-      "pt": "Nascido nos bairros portuários de Buenos Aires e Montevidéu no fim do século XIX, o tango transformou a nostalgia imigrante em drama orquestral."
+      "pt": "Nascido nos bairros portuários de Buenos Aires e Montevidéu no fim do século XIX, o tango transformou a nostalgia imigrante em drama orquestral.",
+      "fr": "Né dans les immeubles portuaires de Buenos Aires et de Montevideo dans les années 1880, le tango a distillé le désir de la classe ouvrière et la syncope afro-rioplatense en un drame de chambre.",
+      "de": "Der Tango wurde in den 1880er Jahren in den Hafenvierteln von Buenos Aires und Montevideo geboren und destillierte die Sehnsucht der Arbeiterklasse und Afro-Rioplatense-Synkopen in ein Kammerdrama.",
+      "it": "Nato nei caseggiati portuali di Buenos Aires e Montevideo nel 1880, il tango distillava i desideri della classe operaia e la sincope afro-rioplatense in un dramma da camera.",
+      "ru": "Танго, зародившееся в портовых многоквартирных домах Буэнос-Айреса и Монтевидео в 1880-х годах, превратило тоску рабочего класса и афро-риоплатенсские синкопы в драму камерного уровня.",
+      "uk": "Танго, народжене в портових багатоквартирних будинках Буенос-Айреса та Монтевідео у 1880-х роках, перетворило тугу робітничого класу та синкопи афро-ріоплатенсе в драму камерного рівня.",
+      "tr": "1880'lerde Buenos Aires ve Montevideo'nun liman apartmanlarında doğan tango, işçi sınıfının özlemini ve Afro-Rioplatense senkopunu oda düzeyinde dramaya dönüştürdü.",
+      "hu": "Az 1880-as években Buenos Aires és Montevideo kikötői bérházaiban született tangó a munkásosztály vágyakozását és az afro-rioplatensei szinkront kamaraszintű drámává.",
+      "nb": "Tango ble født i havneleilighetene i Buenos Aires og Montevideo på 1880-tallet, og destillerte arbeiderklassens lengsel og afro-rioplatense synkopering til drama på kammernivå."
     },
     "instruments": [
       {
@@ -912,13 +2105,29 @@
           "ro": "Bandoneón",
           "en": "Bandoneón",
           "es": "Bandoneón",
-          "pt": "Bandoneón"
+          "pt": "Bandoneón",
+          "fr": "Bandonéon",
+          "de": "Bandoneón",
+          "it": "Bandoneón",
+          "ru": "Бандонеон",
+          "uk": "Бандонеон",
+          "tr": "Bandoneon",
+          "hu": "Bandoneón",
+          "nb": "Bandoneón"
         },
         "role": {
           "ro": "Vocea respiratorie a tangoului, capabilă atât de atacuri staccato, cât și de fraze melancolice legato.",
           "en": "The breathing soul of tango, shifting instantaneously from percussive staccato stabs to weeping legato lines.",
           "es": "La voz respiratoria del tango, capaz de pasar del staccato percusivo al fraseo melancólico.",
-          "pt": "A voz respiratória do tango, alternando entre ataques staccato percussivos e frases líricas."
+          "pt": "A voz respiratória do tango, alternando entre ataques staccato percussivos e frases líricas.",
+          "fr": "L'âme respirante du tango, passant instantanément de coups saccadés percussifs à des lignes legato pleurantes.",
+          "de": "Die atmende Seele des Tangos, die augenblicklich von perkussiven Staccato-Stichen zu weinenden Legato-Linien wechselt.",
+          "it": "L'anima pulsante del tango, che passa istantaneamente da colpi staccati percussivi a linee legate piangenti.",
+          "ru": "Дышащая душа танго, мгновенно переходящая от ударных стаккато к плачущим линиям легато.",
+          "uk": "Дихаюча душа танго, що миттєво переходить від ударних ударів стаккато до плачучих ліній легато.",
+          "tr": "Tangonun nefes alan ruhu, vurmalı kesik kesik vuruşlardan ağlayan legato dizelere anında geçiş yapıyor.",
+          "hu": "A tangó lélegző lelke, amely az ütős staccato szúrásokról azonnal átvált a síró legato-sorokra.",
+          "nb": "Tangoens pustende sjel, skifter øyeblikkelig fra perkussive staccato-stikk til gråtende legato-linjer."
         },
         "isCore": true
       },
@@ -928,13 +2137,29 @@
           "ro": "Contrabas",
           "en": "Contrabass",
           "es": "Contrabajo",
-          "pt": "Contrabaixo"
+          "pt": "Contrabaixo",
+          "fr": "Contrebasse",
+          "de": "Kontrabass",
+          "it": "Contrabbasso",
+          "ru": "Контрабас",
+          "uk": "Контрабас",
+          "tr": "Kontrbas",
+          "hu": "Nagybőgő",
+          "nb": "Kontrabass"
         },
         "role": {
           "ro": "Execută marcato-ul grav și glissando-ul caracteristic („arrastre”) înaintea timpului 1.",
           "en": "Anchors the marcato pulse and delivers the signature 'arrastre' slide into beat one.",
           "es": "Sostiene el marcato grave y ejecuta el arrastre característico hacia el primer tiempo.",
-          "pt": "Sustenta o marcato grave e executa o arrasto característico antes do primeiro tempo."
+          "pt": "Sustenta o marcato grave e executa o arrasto característico antes do primeiro tempo.",
+          "fr": "Ancre le pouls du marcato et délivre la diapositive signature « arrastre » dans le premier temps.",
+          "de": "Verankert den Marcato-Puls und liefert den charakteristischen „Arrastre“-Slide in Schlag eins.",
+          "it": "Ancora l'impulso marcato e fornisce la caratteristica diapositiva \"arrastre\" nel primo battito.",
+          "ru": "Закрепляет пульс Маркато и вносит фирменный слайд «arrastre» в первую долю.",
+          "uk": "Закріплює пульс маркито та доставляє фірмовий ковзання «arrastre» в першу долю.",
+          "tr": "Marcato nabzını sabitler ve birinci vuruşa imza niteliğindeki 'arrastre' slaytını iletir.",
+          "hu": "Rögzíti a marcato impulzust, és a jellegzetes „arrastre” csúsztatást egy ütembe adja.",
+          "nb": "Forankrer marcato-pulsen og leverer signaturen 'arrastre'-slide til takt ett."
         },
         "isCore": true
       },
@@ -944,18 +2169,37 @@
           "ro": "Pian",
           "en": "Tango Piano",
           "es": "Piano",
-          "pt": "Piano"
+          "pt": "Piano",
+          "fr": "Tango-Piano",
+          "de": "Tango-Klavier",
+          "it": "Pianoforte Tango",
+          "ru": "Танго Фортепиано",
+          "uk": "Танго фортепіано",
+          "tr": "Tango Piyano",
+          "hu": "Tangó zongora",
+          "nb": "Tango Piano"
         },
         "role": {
           "ro": "Articulează accentele ritmice sincopate (3-3-2) și susține structura armonică.",
           "en": "Drives crisp 3-3-2 rhythmic accents and dramatic harmonic punctuation.",
           "es": "Articula acentos rítmicos sincopados (3-3-2) y sostiene el armazón armónico.",
-          "pt": "Articula acentos rítmicos sincopados (3-3-2) e sustenta a estrutura harmônica."
+          "pt": "Articula acentos rítmicos sincopados (3-3-2) e sustenta a estrutura harmônica.",
+          "fr": "Produit des accents rythmiques 3-3-2 nets et une ponctuation harmonique dramatique.",
+          "de": "Sorgt für klare 3-3-2-Rhythmusakzente und dramatische harmonische Interpunktion.",
+          "it": "Produce accenti ritmici 3-3-2 nitidi e una punteggiatura armonica drammatica.",
+          "ru": "Управляет четкими ритмическими акцентами 3-3-2 и драматической гармонической пунктуацией.",
+          "uk": "Створює чіткі ритмічні акценти 3-3-2 і драматичну гармонійну пунктуацію.",
+          "tr": "Canlı 3-3-2 ritmik vurguları ve etkileyici harmonik noktalama işaretlerini destekler.",
+          "hu": "Éles 3-3-2 ritmikus hangsúlyokat és drámai harmonikus írásjeleket hajt.",
+          "nb": "Driver skarpe 3-3-2 rytmiske aksenter og dramatisk harmonisk tegnsetting."
         },
         "isCore": false
       }
     ],
-    "featuredArtistIds": ["carlos_gardel", "astor_piazzolla"]
+    "featuredArtistIds": [
+      "carlos_gardel",
+      "astor_piazzolla"
+    ]
   },
   {
     "id": "corridos_tumbados",
@@ -963,20 +2207,44 @@
       "ro": "Corridos Tumbados",
       "en": "Corridos Tumbados",
       "es": "Corridos Tumbados",
-      "pt": "Corridos Tumbados"
+      "pt": "Corridos Tumbados",
+      "fr": "Corridos Tumbados",
+      "de": "Corridos Tumbados",
+      "it": "Corridos Tumbados",
+      "ru": "Корридос Тумбадос",
+      "uk": "Коррідос ​​Тумбадос",
+      "tr": "Corridos Tumbados",
+      "hu": "Corridos Tumbados",
+      "nb": "Corridos Tumbados"
     },
     "region": "mexico",
     "regionLabel": {
       "ro": "Mexic",
       "en": "Mexico",
       "es": "México",
-      "pt": "México"
+      "pt": "México",
+      "fr": "Mexique",
+      "de": "Mexiko",
+      "it": "Messico",
+      "ru": "Мексика",
+      "uk": "Мексика",
+      "tr": "Meksika",
+      "hu": "Mexikó",
+      "nb": "Mexico"
     },
     "originCountry": {
       "ro": "Mexic",
       "en": "Mexico",
       "es": "México",
-      "pt": "México"
+      "pt": "México",
+      "fr": "Mexique",
+      "de": "Mexiko",
+      "it": "Messico",
+      "ru": "Мексика",
+      "uk": "Мексика",
+      "tr": "Meksika",
+      "hu": "Mexikó",
+      "nb": "Mexico"
     },
     "originCity": "Hermosillo / Culiacán",
     "coordinates": {
@@ -995,45 +2263,99 @@
           "ro": "Sierreño / Corrido Clasic",
           "en": "Sierreño & Corrido",
           "es": "Sierreño y Corrido",
-          "pt": "Sierreño e Corrido"
+          "pt": "Sierreño e Corrido",
+          "fr": "Sierreño et Corrido",
+          "de": "Sierreño & Corrido",
+          "it": "Sierreño e Corrido",
+          "ru": "Сьерреньо и Корридо",
+          "uk": "Sierreño & Corrido",
+          "tr": "Sierreño ve Corrido",
+          "hu": "Sierreño és Corrido",
+          "nb": "Sierraño og Corrido"
         },
         {
           "ro": "Trap / Hip-Hop",
           "en": "Trap Cadence",
           "es": "Cadencia Trap",
-          "pt": "Cadência Trap"
+          "pt": "Cadência Trap",
+          "fr": "Cadence des pièges",
+          "de": "Trap-Trittfrequenz",
+          "it": "Cadenza della trappola",
+          "ru": "Каденс ловушки",
+          "uk": "Trap Cadence",
+          "tr": "Tuzak Ritmi",
+          "hu": "Csapda Cadence",
+          "nb": "Trap Cadence"
         },
         {
           "ro": "Alămuri Banda",
           "en": "Banda Brass",
           "es": "Metales de Banda",
-          "pt": "Metais de Banda"
+          "pt": "Metais de Banda",
+          "fr": "Banda Laiton",
+          "de": "Banda Brass",
+          "it": "Banda Ottone",
+          "ru": "Банда Брасс",
+          "uk": "Banda Brass",
+          "tr": "Banda Pirinç",
+          "hu": "Banda Brass",
+          "nb": "Banda Messing"
         }
       ],
       "formula": {
         "ro": "Sierreño + Trap + Tololoche = Corridos Tumbados",
         "en": "Sierreño + Trap + Tololoche = Corridos Tumbados",
         "es": "Sierreño + Trap + Tololoche = Corridos Tumbados",
-        "pt": "Sierreño + Trap + Tololoche = Corridos Tumbados"
+        "pt": "Sierreño + Trap + Tololoche = Corridos Tumbados",
+        "fr": "Sierreño + Piège + Tololoche = Corridos Tumbados",
+        "de": "Sierreño + Trap + Tololoche = Corridos Tumbados",
+        "it": "Sierreño + Trap + Tololoche = Corridos Tumbados",
+        "ru": "Сьерреньо + Ловушка + Тололоче = Корридос Тумбадос",
+        "uk": "Sierreño + Trap + Tololoche = Corridos Tumbados",
+        "tr": "Sierreño + Trap + Tololoche = Corridos Tumbados",
+        "hu": "Sierreño + Trap + Tololoche = Corridos Tumbados",
+        "nb": "Sierreño + Trap + Tololoche = Corridos Tumbados"
       }
     },
     "beatPattern": {
       "steps": 6,
       "label": "1 - [2] - 3 - 4 - [5] - 6 (Vals 3/4 & 6/8)",
-      "accents": [1, 3, 5],
-      "pauseBeats": [2]
+      "accents": [
+        1,
+        3,
+        5
+      ],
+      "pauseBeats": [
+        2
+      ]
     },
     "rhythmicFeel": {
       "ro": "Balans ternar (3/4 și 6/8) unde basul acustic tololoche și virtuozitatea pe requinto cu 12 corzi întâlnesc frazarea relaxată de trap.",
       "en": "Acoustic 3/4 and 6/8 waltz-corrido swing pairing rapid twelve-string requinto runs and slapped tololoche bass with laid-back trap phrasing.",
       "es": "Vaivén ternario en 3/4 y 6/8 donde el chicoteo del tololoche y el requinto de doce cuerdas se cruzan con el fraseo trap.",
-      "pt": "Balanço ternário em 3/4 e 6/8 onde o contrabaixo tololoche e o requinto de doze cordas encontram o fraseado trap."
+      "pt": "Balanço ternário em 3/4 e 6/8 onde o contrabaixo tololoche e o requinto de doze cordas encontram o fraseado trap.",
+      "fr": "Swing de valse-corrido acoustique 3/4 et 6/8 associant des courses rapides de requinto à douze cordes et des basses tololoche giflées avec un phrasé trap décontracté.",
+      "de": "Akustischer 3/4- und 6/8-Walzer-Corrido-Swing, gepaart mit schnellen zwölfsaitigen Requinto-Läufen und geslapptem Tololoche-Bass mit entspannter Trap-Phrasierung.",
+      "it": "Swing acustico di valzer-corrido in 3/4 e 6/8 che abbina rapidi requinto a dodici corde e bassi tololoche schiaffeggiati con fraseggi trap rilassati.",
+      "ru": "Акустический свинг вальса-корридо размером 3/4 и 6/8, сочетающий в себе быстрые двенадцатиструнные реквино и ударный бас тололоче с непринужденной трэп-фразировкой.",
+      "uk": "Акустичний 3/4 і 6/8 вальс-корідо свінг, що поєднує стрімкі дванадцятиструнні реквінто та хльопаючий бас тололоче з невимушеним трепом.",
+      "tr": "Akustik 3/4 ve 6/8 vals-corrido swing eşlemesi, hızlı on iki telli requinto koşuları ve tokatlı tololoche bas ile rahat trap cümleleri.",
+      "hu": "Akusztikus, 3/4-es és 6/8-as keringős-korridós swing párosítva a gyors, tizenkét húros requinto-futamokkal és a pofozkodó tololoche basszussal, laza trap kifejezésekkel.",
+      "nb": "Akustisk 3/4 og 6/8 vals-korrido swing paring raske tolv-strengs requinto løp og slappet tololoche bass med tilbakelent trap frasering."
     },
     "culturalContext": {
       "ro": "Apărute la sfârșitul anilor 2010 între nordul Mexicului și diaspora din California, corridos tumbados au reactualizat balada narativă mexicană fără percuție electronică, mizând pe instrumente acustice.",
       "en": "Emerging in the late 2010s between northern Mexico and California, corridos tumbados reinvented the Mexican narrative ballad by fusing urban swagger with purely acoustic sierreño strings.",
       "es": "Surgidos a fines de los 2010 entre el norte de México y California, los corridos tumbados renovaron la balada mexicana con estética urbana e instrumentación acústica.",
-      "pt": "Surgidos no fim dos anos 2010 entre o norte do México e a Califórnia, os corridos tumbados reinventaram a balada mexicana com estética urbana e cordas acústicas."
+      "pt": "Surgidos no fim dos anos 2010 entre o norte do México e a Califórnia, os corridos tumbados reinventaram a balada mexicana com estética urbana e cordas acústicas.",
+      "fr": "Apparus à la fin des années 2010 entre le nord du Mexique et la Californie, les corridos tumbados ont réinventé la ballade narrative mexicaine en fusionnant l'audace urbaine avec des cordes sierreño purement acoustiques.",
+      "de": "Corridos tumbados entstanden Ende der 2010er Jahre zwischen Nordmexiko und Kalifornien und erfanden die mexikanische Erzählballade neu, indem sie urbane Prahlerei mit rein akustischen Sierraño-Streichern verbanden.",
+      "it": "Emersi alla fine degli anni 2010 tra il Messico settentrionale e la California, i corridos tumbados hanno reinventato la ballata narrativa messicana fondendo la spavalderia urbana con archi sierreño puramente acustici.",
+      "ru": "Появившиеся в конце 2010-х годов между северной Мексикой и Калифорнией, corridos tumbados заново изобрели мексиканскую повествовательную балладу, соединив городскую развязность с чисто акустическими струнными сьерреньо.",
+      "uk": "З’явившись наприкінці 2010-х між північною Мексикою та Каліфорнією, corridos tumbados переосмислили мексиканську оповідну баладу, поєднавши міську пихатість із суто акустичними струнними сиєрреньо.",
+      "tr": "2010'ların sonlarında Kuzey Meksika ve Kaliforniya arasında ortaya çıkan corridos tumbados, kentsel havalılığı tamamen akustik sierreño yaylılarla birleştirerek Meksika anlatı baladını yeniden icat etti.",
+      "hu": "A 2010-es évek végén Mexikó északi része és Kalifornia között kialakult corridos tumbados újra feltalálta a mexikói narratív balladát azáltal, hogy a városi hangulatot tisztán akusztikus sierreño vonósokkal ötvözte.",
+      "nb": "Corridos tumbados dukket opp på slutten av 2010-tallet mellom Nord-Mexico og California, og gjenoppfant den meksikanske narrative balladen ved å smelte sammen urban swagger med rent akustiske sierreño-strenger."
     },
     "instruments": [
       {
@@ -1042,13 +2364,29 @@
           "ro": "Requinto (12 Corzi)",
           "en": "12-String Requinto",
           "es": "Requinto Docerola",
-          "pt": "Requinto de 12 Cordas"
+          "pt": "Requinto de 12 Cordas",
+          "fr": "Requinto 12 cordes",
+          "de": "12-saitiges Requinto",
+          "it": "Requinto a 12 corde",
+          "ru": "12-струнная Реквинто",
+          "uk": "12-струнний реквінто",
+          "tr": "12 Telli Requinto",
+          "hu": "12 húros requintó",
+          "nb": "12-strengs Requinto"
         },
         "role": {
           "ro": "Execută pasaje melodice rapide, ornamente și riff-uri introductive strălucitoare.",
           "en": "Plays agile, double-coursed melodic runs and shimmering intro hooks.",
           "es": "Interpreta escalas ágiles y adornos brillantes con sus doce cuerdas.",
-          "pt": "Executa escalas rápidas e ornamentos brilhantes em doze cordas."
+          "pt": "Executa escalas rápidas e ornamentos brilhantes em doze cordas.",
+          "fr": "Joue des pistes mélodiques agiles à double parcours et des crochets d'introduction chatoyants.",
+          "de": "Spielt agile, zweistimmige Melodieläufe und schillernde Intro-Hooks.",
+          "it": "Riproduce agili percorsi melodici a doppio corso e scintillanti hook introduttivi.",
+          "ru": "Исполняет подвижные, двухголосные мелодии и блестящие вступительные фрагменты.",
+          "uk": "Грає спритні, подвійні мелодійні пробіги та мерехтливі вступні хуки.",
+          "tr": "Çevik, çift yönlü melodik koşular ve parıldayan giriş kancaları çalar.",
+          "hu": "Agilis, kétmenetes dallamfutamokat és csillogó bevezető horgokat játszik le.",
+          "nb": "Spiller smidige, dobbeltrettede melodiske løp og skimrende introhooks."
         },
         "isCore": true
       },
@@ -1058,13 +2396,29 @@
           "ro": "Tololoche",
           "en": "Tololoche Bass",
           "es": "Tololoche",
-          "pt": "Tololoche"
+          "pt": "Tololoche",
+          "fr": "Basse Tololoche",
+          "de": "Tololoche-Bass",
+          "it": "Basso Tololoche",
+          "ru": "Тололоче Бас",
+          "uk": "Тололоче Бас",
+          "tr": "Tololoche Bas",
+          "hu": "Tololoche basszusgitár",
+          "nb": "Tololoche bass"
         },
         "role": {
           "ro": "Contrabas acustic ciupit și lovit percussiv („chicoteo”) pe primul și al treilea timp.",
           "en": "Acoustic upright bass plucked and percussively slapped ('chicoteo') to drive the 3/4 bounce.",
           "es": "Contrabajo acústico pulsado y chicoteado que impulsa el ritmo ternario.",
-          "pt": "Contrabaixo acústico tocado com estalo percussivo que conduz o pulso ternário."
+          "pt": "Contrabaixo acústico tocado com estalo percussivo que conduz o pulso ternário.",
+          "fr": "Contrebasse acoustique pincée et giflée de manière percussive (« chicoteo ») pour faire rebondir les 3/4.",
+          "de": "Akustischer Kontrabass, gezupft und perkussiv geklatscht („chicoteo“), um den 3/4-Sprung voranzutreiben.",
+          "it": "Il contrabbasso acustico pizzicato e schiaffeggiato in modo percussivo (\"chicoteo\") per guidare il rimbalzo di 3/4.",
+          "ru": "Акустический контрабас, щипаемый и ударяющий («чикотео»), обеспечивает отскок 3/4.",
+          "uk": "Акустичний вертикальний бас із щипками та перкусією («чікотео»), щоб забезпечити відскок 3/4.",
+          "tr": "Akustik dik bas, 3/4 sıçramayı sağlamak için çalındı ​​ve vurmalı olarak tokatlandı ('chicoteo').",
+          "hu": "Akusztikus, egyenes basszus pengető és ütős pofon (\"chicoteo\"), hogy növelje a 3/4-es visszapattanást.",
+          "nb": "Akustisk oppreist bass plukket og perkussivt slått ('chicoteo') for å drive 3/4-spretten."
         },
         "isCore": true
       },
@@ -1074,18 +2428,37 @@
           "ro": "Trombon / Charcheta",
           "en": "Trombone / Charcheta",
           "es": "Trombón / Charcheta",
-          "pt": "Trombone / Charcheta"
+          "pt": "Trombone / Charcheta",
+          "fr": "Trombone / Charcheta",
+          "de": "Posaune / Charcheta",
+          "it": "Trombone/Charcheta",
+          "ru": "Тромбон / Чарчета",
+          "uk": "Тромбон / Чарчета",
+          "tr": "Trombon / Charcheta",
+          "hu": "Harsona / Charcheta",
+          "nb": "Trombone / Charcheta"
         },
         "role": {
           "ro": "Adaugă răspunsuri grave de suflători inspirate din tradiția banda sinaloense.",
           "en": "Delivers punchy brass counter-lines rooted in Sinaloa's banda tradition.",
           "es": "Aporta respuestas contundentes de alientos propias de la banda sinaloense.",
-          "pt": "Acrescenta respostas graves de sopros herdadas da banda sinaloense."
+          "pt": "Acrescenta respostas graves de sopros herdadas da banda sinaloense.",
+          "fr": "Offre des contre-lignes en laiton percutantes ancrées dans la tradition banda de Sinaloa.",
+          "de": "Liefert kraftvolle Gegenlinien aus Blechbläsern, die in der Banda-Tradition von Sinaloa verwurzelt sind.",
+          "it": "Fornisce incisive controlinee di ottoni radicate nella tradizione della banda di Sinaloa.",
+          "ru": "Создает энергичные медные контрлинии, основанные на традициях банда Синалоа.",
+          "uk": "Забезпечує пронизливі латунні контрлінії, вкорінені в традиції банди Сіналоа.",
+          "tr": "Sinaloa'nın banda geleneğine dayanan güçlü pirinç karşı çizgiler sunar.",
+          "hu": "A Sinaloa banda hagyományában gyökerező, ütős sárgaréz ellenvonalakat ad.",
+          "nb": "Leverer slagkraftige motlinjer i messing forankret i Sinaloas bandatradisjon."
         },
         "isCore": false
       }
     ],
-    "featuredArtistIds": ["natanael_cano", "peso_pluma"]
+    "featuredArtistIds": [
+      "natanael_cano",
+      "peso_pluma"
+    ]
   },
   {
     "id": "nuevo_flamenco",
@@ -1093,20 +2466,44 @@
       "ro": "Nuevo Flamenco",
       "en": "Nuevo Flamenco",
       "es": "Nuevo Flamenco",
-      "pt": "Nuevo Flamenco"
+      "pt": "Nuevo Flamenco",
+      "fr": "Nouveau flamenco",
+      "de": "Nuevo Flamenco",
+      "it": "Nuovo Flamenco",
+      "ru": "Нуэво Фламенко",
+      "uk": "Нуево фламенко",
+      "tr": "Nuevo Flamenko",
+      "hu": "Új flamenco",
+      "nb": "Nuevo Flamenco"
     },
     "region": "spain",
     "regionLabel": {
       "ro": "Spania",
       "en": "Spain",
       "es": "España",
-      "pt": "Espanha"
+      "pt": "Espanha",
+      "fr": "Espagne",
+      "de": "Spanien",
+      "it": "Spagna",
+      "ru": "Испания",
+      "uk": "Іспанія",
+      "tr": "İspanya",
+      "hu": "Spanyolország",
+      "nb": "Spania"
     },
     "originCountry": {
       "ro": "Spania",
       "en": "Spain",
       "es": "España",
-      "pt": "Espanha"
+      "pt": "Espanha",
+      "fr": "Espagne",
+      "de": "Spanien",
+      "it": "Spagna",
+      "ru": "Испания",
+      "uk": "Іспанія",
+      "tr": "İspanya",
+      "hu": "Spanyolország",
+      "nb": "Spania"
     },
     "originCity": "Andalucía / Madrid",
     "coordinates": {
@@ -1125,45 +2522,101 @@
           "ro": "Compás Andaluz",
           "en": "Andalusian Compás",
           "es": "Compás Andaluz",
-          "pt": "Compás Andaluz"
+          "pt": "Compás Andaluz",
+          "fr": "Compás andalou",
+          "de": "Andalusische Compás",
+          "it": "Compás andaluso",
+          "ru": "Андалузский компас",
+          "uk": "Андалузький Compás",
+          "tr": "Endülüs Compás'ı",
+          "hu": "Andalúz Compás",
+          "nb": "Andalusisk Compás"
         },
         {
           "ro": "Cajón Afro-Peruvian",
           "en": "Afro-Peruvian Cajón",
           "es": "Cajón Afroperuano",
-          "pt": "Cajón Afro-Peruano"
+          "pt": "Cajón Afro-Peruano",
+          "fr": "Cajón afro-péruvien",
+          "de": "Afro-peruanischer Cajón",
+          "it": "Cajón afro-peruviano",
+          "ru": "Афро-перуанский кахон",
+          "uk": "Афро-перуанський Кахон",
+          "tr": "Afro-Perulu Cajón",
+          "hu": "Afro-perui Cajón",
+          "nb": "Afro-peruansk Cajón"
         },
         {
           "ro": "Jazz și Pop Urban",
           "en": "Jazz & Urban Pop",
           "es": "Jazz y Pop Urbano",
-          "pt": "Jazz e Pop Urbano"
+          "pt": "Jazz e Pop Urbano",
+          "fr": "Jazz et pop urbaine",
+          "de": "Jazz & Urban Pop",
+          "it": "Jazz e pop urbano",
+          "ru": "Джаз и урбан-поп",
+          "uk": "Джаз і міський поп",
+          "tr": "Caz ve Şehir Popu",
+          "hu": "Jazz és városi pop",
+          "nb": "Jazz og urban pop"
         }
       ],
       "formula": {
         "ro": "Chitară Flamenco + Cajón + Palmas = Nuevo Flamenco",
         "en": "Flamenco Guitar + Cajón + Palmas = Nuevo Flamenco",
         "es": "Guitarra Flamenca + Cajón + Palmas = Nuevo Flamenco",
-        "pt": "Violão Flamenco + Cajón + Palmas = Nuevo Flamenco"
+        "pt": "Violão Flamenco + Cajón + Palmas = Nuevo Flamenco",
+        "fr": "Guitare Flamenco + Cajón + Palmas = Nuevo Flamenco",
+        "de": "Flamencogitarre + Cajón + Palmas = Nuevo Flamenco",
+        "it": "Chitarra Flamenco + Cajón + Palmas = Nuevo Flamenco",
+        "ru": "Гитара фламенко + Кахон + Пальмас = Нуэво Фламенко",
+        "uk": "Гітара фламенко + Кахон + Пальмас = Нуево фламенко",
+        "tr": "Flamenko Gitarı + Cajón + Palmas = Nuevo Flamenko",
+        "hu": "Flamenco gitár + Cajón + Palmas = Nuevo Flamenco",
+        "nb": "Flamencogitar + Cajón + Palmas = Nuevo Flamenco"
       }
     },
     "beatPattern": {
       "steps": 8,
       "label": "1 - 2 - [3] - 4 - 5 - [6] - 7 - 8 (Tangos / Rumba)",
-      "accents": [1, 4, 5, 7],
-      "pauseBeats": [3, 6]
+      "accents": [
+        1,
+        4,
+        5,
+        7
+      ],
+      "pauseBeats": [
+        3,
+        6
+      ]
     },
     "rhythmicFeel": {
       "ro": "Fuziune între compás-ul andaluz, bătăile syncopate de palmas și cutia de rezonanță a cajón-ului adus din Peru de Paco de Lucía.",
       "en": "Interlocking Andalusian compás driven by crisp handclaps (palmas), wooden cajón bass-slap grooves, and virtuosic rasgueado guitar.",
       "es": "Compás andaluz en diálogo con palmas sincopadas, el golpe seco del cajón peruano y el rasgueo virtuoso de la guitarra.",
-      "pt": "Compás andaluz em diálogo com palmas sincopadas, a batida seca do cajón e o rasgueado virtuoso da guitarra flamenca."
+      "pt": "Compás andaluz em diálogo com palmas sincopadas, a batida seca do cajón e o rasgueado virtuoso da guitarra flamenca.",
+      "fr": "Compás andalou imbriqués animés par des claquements de mains nets (palmas), des grooves de basse-slap de cajón en bois et une guitare rasgueado virtuose.",
+      "de": "Ineinandergreifende andalusische Compás, angetrieben von knackigen Handklatschen (Palmas), hölzernen Cajón-Bass-Slap-Grooves und virtuoser Rasgueado-Gitarre.",
+      "it": "Compás andalusi intrecciati guidati da battiti di mani (palme), groove di basso cajón in legno e chitarra rasgueado virtuosistica.",
+      "ru": "Переплетающиеся андалузские компа, управляемые четкими хлопками в ладоши (пальмы), деревянными басовыми канавками кахона и виртуозной гитарой расгеадо.",
+      "uk": "Взаємозв’язок андалузьких компасів із чіткими плесканнями в долоні (palmas), дерев’яними басовими ударами кахон і віртуозною гітарою расгеадо.",
+      "tr": "Keskin el alkışları (palmas), ahşap cajon bas tokat olukları ve virtüöz rasgueado gitarıyla yönlendirilen birbirine kenetlenen Endülüs compá'ları.",
+      "hu": "Összefonódó andalúz kompászok, melyeket éles kézcsapások (tenyér), fa cajón basszus-slap groove-ok és virtuóz rasgueado gitár hajt.",
+      "nb": "Sammenhengende andalusiske kompaer drevet av skarpe håndklapp (palmas), cajón bass-slap-spor i tre og virtuos rasgueado-gitar."
     },
     "culturalContext": {
       "ro": "Inaugurat în anii '70 de Paco de Lucía și Camarón de la Isla prin integrarea cajón-ului peruvian și a jazzului, nuevo flamenco a cunoscut o nouă renaștere globală în anii 2010.",
       "en": "Pioneered in the 1970s by Paco de Lucía and Camarón de la Isla—who adopted the Peruvian cajón and jazz harmony—nuevo flamenco surged again in the 2010s through avant-garde pop.",
       "es": "Inaugurado en los 70 por Paco de Lucía y Camarón al incorporar el cajón peruano y el jazz, el nuevo flamenco vivió un nuevo auge global en los 2010.",
-      "pt": "Inaugurado nos anos 70 por Paco de Lucía e Camarón ao incorporar o cajón peruano e o jazz, o nuevo flamenco ganhou nova onda global nos anos 2010."
+      "pt": "Inaugurado nos anos 70 por Paco de Lucía e Camarón ao incorporar o cajón peruano e o jazz, o nuevo flamenco ganhou nova onda global nos anos 2010.",
+      "fr": "Lancé dans les années 1970 par Paco de Lucía et Camarón de la Isla, qui ont adopté le cajón péruvien et l'harmonie du jazz, le nuevo flamenco a de nouveau connu un essor dans les années 2010 grâce à la pop d'avant-garde.",
+      "de": "Der Nuevo Flamenco wurde in den 1970er Jahren von Paco de Lucía und Camarón de la Isla ins Leben gerufen, die den peruanischen Cajón und die Jazzharmonik übernahmen. In den 2010er Jahren erlebte er durch den Avantgarde-Pop erneut einen Aufschwung.",
+      "it": "Lanciato negli anni '70 da Paco de Lucía e Camarón de la Isla, che adottarono il cajón peruviano e l'armonia jazz, il nuevo flamenco è risorto negli anni 2010 attraverso il pop d'avanguardia.",
+      "ru": "Впервые созданное в 1970-х годах Пако де Люсией и Камароном де ла Исла, которые переняли перуанский кахон и джазовую гармонию, нуэво-фламенко снова приобрело популярность в 2010-х годах благодаря авангардной поп-музыке.",
+      "uk": "Започатковане в 1970-х роках Пако де Лусіа та Камарон де ла Ісла, які перейняли перуанський кахон і джазову гармонію, нуево-фламенко знову почало розвиватися в 2010-х роках через авангардний поп.",
+      "tr": "1970'lerde Perulu cajon ve caz armonisini benimseyen Paco de Lucía ve Camarón de la Isla'nın öncülüğünü yaptığı nuevo flamenko, 2010'larda avangard pop aracılığıyla yeniden yükselişe geçti.",
+      "hu": "Az 1970-es években Paco de Lucía és Camarón de la Isla – akik átvették a perui cajón és a jazz harmóniáját – úttörőként a nuevo flamenco a 2010-es években ismét fellángolt az avantgarde pop révén.",
+      "nb": "Pioneret på 1970-tallet av Paco de Lucía og Camarón de la Isla - som adopterte den peruanske cajón- og jazzharmonien - nuevo-flamencoen økte igjen på 2010-tallet gjennom avantgardepop."
     },
     "instruments": [
       {
@@ -1172,13 +2625,29 @@
           "ro": "Cajón Flamenco",
           "en": "Cajón",
           "es": "Cajón",
-          "pt": "Cajón"
+          "pt": "Cajón",
+          "fr": "Cajón",
+          "de": "Cajón",
+          "it": "Cajon",
+          "ru": "Кахон",
+          "uk": "Cajón",
+          "tr": "Cajón",
+          "hu": "Cajón",
+          "nb": "Cajón"
         },
         "role": {
           "ro": "Cutie de lemn percutată care separă lovitura gravă centrală de pocnetul metalic al marginii.",
           "en": "Wooden box drum separating deep central bass thumps from crisp upper-edge snare slaps.",
           "es": "Caja de madera que distingue el grave central del chasquido agudo en el borde.",
-          "pt": "Caixa percussiva de madeira que alterna grave central e estalo agudo na borda."
+          "pt": "Caixa percussiva de madeira que alterna grave central e estalo agudo na borda.",
+          "fr": "Tambour en bois séparant les coups de basse centraux profonds des claquements nets de la caisse claire sur le bord supérieur.",
+          "de": "Holzkastentrommel, die tiefe zentrale Bassschläge von knackigen Snare-Slaps am oberen Rand trennt.",
+          "it": "Tamburo a scatola di legno che separa i colpi profondi dei bassi centrali dai colpi netti del rullante sul bordo superiore.",
+          "ru": "Деревянный коробчатый барабан, отделяющий глубокие центральные басовые удары от четких ударов малого барабана по верхним краям.",
+          "uk": "Дерев'яний коробчатий барабан, що відокремлює глибокі центральні басові удари від чітких верхніх країв малого барабана.",
+          "tr": "Derin merkezi bas seslerini üst kenardaki net trampet seslerinden ayıran ahşap kutu davul.",
+          "hu": "Fadobozos dob, amely elválasztja a mély középső basszushangokat az éles felső szélű pergőpofonoktól.",
+          "nb": "Trebokstromme som skiller dype sentrale bassdunk fra skarpe skarpe skarpe smeller i øvre kant."
         },
         "isCore": true
       },
@@ -1188,13 +2657,29 @@
           "ro": "Palmas (Aplauze Ritmice)",
           "en": "Palmas",
           "es": "Palmas",
-          "pt": "Palmas"
+          "pt": "Palmas",
+          "fr": "Palmas",
+          "de": "Palmas",
+          "it": "Palmas",
+          "ru": "Пальмас",
+          "uk": "Пальмас",
+          "tr": "Palmas",
+          "hu": "Palmas",
+          "nb": "Palmas"
         },
         "role": {
           "ro": "Aplauze sincronizate (secas sau sordas) ce marchează contratimpii compás-ului.",
           "en": "Interlocking rhythmic handclaps accenting the off-beats and phrase turnarounds.",
           "es": "Palmas secas o sordas que marcan los acentos y contratiempos del compás.",
-          "pt": "Palmas secas ou abafadas que acentuam os contratempos do compás."
+          "pt": "Palmas secas ou abafadas que acentuam os contratempos do compás.",
+          "fr": "Des claquements de mains rythmés entrelacés accentuant les contre-temps et les retournements de phrases.",
+          "de": "Ineinandergreifende rhythmische Händeklatschen betonen die Off-Beats und Phrasenwechsel.",
+          "it": "Battiti di mani ritmici intrecciati che accentuano i ritmi insoliti e i cambi di frase.",
+          "ru": "Переплетающиеся ритмичные хлопки в ладоши, подчеркивающие нестандартные доли и повороты фраз.",
+          "uk": "Взаємозв’язані ритмічні плескання в долоні, що підкреслюють нерівні ритми та повороти фраз.",
+          "tr": "Birbirine kenetlenen ritmik el alkışları, sıra dışı vuruşları ve cümle dönüşlerini vurguluyor.",
+          "hu": "Egymásba illeszkedő, ritmikus tapsok, amelyek kiemelik az elütő ütemeket és a frázisfordulatokat.",
+          "nb": "Sammenlåsende rytmiske håndklapp som fremhever off-beats og vendinger fra frase."
         },
         "isCore": true
       },
@@ -1204,17 +2689,36 @@
           "ro": "Chitară Flamenco",
           "en": "Flamenco Guitar",
           "es": "Guitarra Flamenca",
-          "pt": "Guitarra Flamenca"
+          "pt": "Guitarra Flamenca",
+          "fr": "Guitare flamenco",
+          "de": "Flamenco-Gitarre",
+          "it": "Chitarra flamenca",
+          "ru": "Фламенко Гитара",
+          "uk": "Гітара фламенко",
+          "tr": "Flamenko Gitarı",
+          "hu": "Flamenco gitár",
+          "nb": "Flamenco gitar"
         },
         "role": {
           "ro": "Combină tehnici de rasgueado percutiv cu picado rapid și armonii modale frigiâne.",
           "en": "Blends percussive rasgueado strums with rapid picado lines and Phrygian harmonies.",
           "es": "Combina rasgueos percusivos con picados veloces y armonías modales.",
-          "pt": "Combina rasgueados percussivos com picados ágeis e harmonias modais."
+          "pt": "Combina rasgueados percussivos com picados ágeis e harmonias modais.",
+          "fr": "Mélange des grattements percussifs de rasgueado avec des lignes de picado rapides et des harmonies phrygiennes.",
+          "de": "Verbindet perkussive Rasgueado-Klänge mit schnellen Picado-Linien und phrygischen Harmonien.",
+          "it": "Unisce strimpellate rasgueado percussive con linee rapide di picado e armonie frigie.",
+          "ru": "Сочетает в себе ударные звуки расгеадо, быстрые линии пикадо и фригийские гармонии.",
+          "uk": "Поєднує ударні струни расгеадо зі стрімкими лініями пікадо та фригійськими гармоніями.",
+          "tr": "Vurmalı rasgueado tınılarını hızlı pikado çizgileri ve Frig armonileriyle harmanlıyor.",
+          "hu": "Az ütős rasgueado ütéseket gyors picado vonalakkal és fríg harmóniákkal ötvözi.",
+          "nb": "Blander perkussive rasgueado-strommer med raske picado-linjer og frygiske harmonier."
         },
         "isCore": true
       }
     ],
-    "featuredArtistIds": ["paco_de_lucia", "rosalia"]
+    "featuredArtistIds": [
+      "paco_de_lucia",
+      "rosalia"
+    ]
   }
 ]

@@ -53,5 +53,6 @@
   "languageLabel": "Limbă",
   "toggleThemeTooltip": "Comută Hârtie de Arhivă / Cărbune Cald",
   "testBothRhythms": "Testează Ambele Ritmuri",
-  "stopRhythm": "Oprește Ritmul"
+  "stopRhythm": "Oprește Ritmul",
+  "artistsYearsNote": "Anii indică debutul muzical (și anul decesului, unde este cazul), nu anul nașterii."
 }
