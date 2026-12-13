@@ -78,7 +78,7 @@ void main() {
         .map((e) => Artist.fromJson(e as Map<String, dynamic>))
         .toList();
 
-    expect(artists.length, 23);
+    expect(artists.length, 60);
     for (final artist in artists) {
       expect(artist.name.trim(), isNotEmpty);
       _expectAllLocalesNonEmpty(artist.originCountry, '${artist.id}.originCountry');

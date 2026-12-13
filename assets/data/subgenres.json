@@ -292,7 +292,11 @@
     "featuredArtistIds": [
       "celia_cruz",
       "marc_anthony",
-      "maluma"
+      "maluma",
+      "hector_lavoe",
+      "ruben_blades",
+      "willie_colon",
+      "tito_puente"
     ]
   },
   {
@@ -589,7 +593,9 @@
       "aventura",
       "juan_luis_guerra",
       "romeo_santos",
-      "prince_royce"
+      "prince_royce",
+      "manuel_turizo",
+      "monchy_y_alexandra"
     ]
   },
   {
@@ -846,7 +852,11 @@
       }
     ],
     "featuredArtistIds": [
-      "juan_luis_guerra"
+      "juan_luis_guerra",
+      "elvis_crespo",
+      "wilfrido_vargas",
+      "olga_tanon",
+      "milly_quezada"
     ]
   },
   {
@@ -1134,7 +1144,12 @@
     ],
     "featuredArtistIds": [
       "toto_la_momposina",
-      "shakira"
+      "shakira",
+      "los_angeles_azules",
+      "juanes",
+      "carlos_vives",
+      "selena",
+      "celso_pina"
     ]
   },
   {
@@ -1391,7 +1406,12 @@
       }
     ],
     "featuredArtistIds": [
-      "joao_gilberto"
+      "joao_gilberto",
+      "antonio_carlos_jobim",
+      "elis_regina",
+      "luis_miguel",
+      "astrud_gilberto",
+      "vinicius_de_moraes"
     ]
   },
   {
@@ -1679,7 +1699,11 @@
     ],
     "featuredArtistIds": [
       "michel_telo",
-      "gusttavo_lima"
+      "gusttavo_lima",
+      "marilia_mendonca",
+      "zeze_di_camargo_luciano",
+      "jorge_e_mateus",
+      "henrique_e_juliano"
     ]
   },
   {
@@ -1942,7 +1966,12 @@
       "karol_g",
       "shakira",
       "maluma",
-      "j_balvin"
+      "j_balvin",
+      "anitta",
+      "rauw_alejandro",
+      "manuel_turizo",
+      "feid",
+      "don_omar"
     ]
   },
   {
@@ -2198,7 +2227,10 @@
     ],
     "featuredArtistIds": [
       "carlos_gardel",
-      "astor_piazzolla"
+      "astor_piazzolla",
+      "anibal_troilo",
+      "gotan_project",
+      "osvaldo_pugliese"
     ]
   },
   {
@@ -2457,7 +2489,10 @@
     ],
     "featuredArtistIds": [
       "natanael_cano",
-      "peso_pluma"
+      "peso_pluma",
+      "junior_h",
+      "fuerza_regida",
+      "grupo_frontera"
     ]
   },
   {
@@ -2718,7 +2753,10 @@
     ],
     "featuredArtistIds": [
       "paco_de_lucia",
-      "rosalia"
+      "rosalia",
+      "camaron_de_la_isla",
+      "gipsy_kings",
+      "nina_pastori"
     ]
   }
 ]
