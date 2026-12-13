@@ -232,9 +232,8 @@ class _LatinIndexShellState extends State<LatinIndexShell> {
           onOpenArtist: _openArtistProfile,
         ),
         RhythmLabScreen(
-          catalog: widget.catalog,
-          selectedSubgenreId: _selectedSubgenreId,
-          rhythmEngine: widget.rhythmEngine,
+          subgenres: widget.catalog.subgenres,
+          initialSubgenreId: _selectedSubgenreId,
           onSelectSubgenre: (id) => setState(() => _selectedSubgenreId = id),
         ),
         CompareScreen(
